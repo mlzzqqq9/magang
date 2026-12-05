@@ -1,0 +1,19 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import HubHero from '../../components/HubHero.astro';
+import { Download, FileText } from 'lucide';
+import { templates, portal, crumb } from '../../portal';
+---
+<Layout title="Template Dokumen PKL dan Magang | magang.web.id" description="Unduh checklist persiapan berkas PKL, template logbook harian CSV, dan kerangka laporan untuk siswa SMK serta mahasiswa." crumbs={[crumb(portal.panduan),crumb(portal.dokumen)]} kind="CollectionPage">
+  <HubHero eyebrow="DOKUMEN PKL" title="Template yang siap kamu isi." description="Unduh template untuk persiapan, pencatatan aktivitas, dan laporan. Sesuaikan isi dan format akhir dengan ketentuan sekolah atau kampus." icon={FileText} />
+  <section class="wrap portal-section">
+    <h2>Unduh dokumen</h2>
+    <ul class="document-list">
+      {templates.map(t=><li><div><span class="card-label">{t.audience}</span><h3>{t.name}</h3><p>{t.detail}</p></div><a class="button button-outline" href={'/template/'+t.file} download aria-label={'Unduh '+t.name+' dalam format '+t.format}><Download size={18} /> Unduh {t.format}</a></li>)}
+    </ul>
+  </section>
+  <section class="wrap portal-band">
+    <div><h2>Mulai dari catatan harian</h2><p>Lihat contoh mengisi tugas, kendala, hasil, dan tindak lanjut.</p></div>
+    <a class="button button-lime" href="/blog/menulis-logbook-magang/">Baca Panduan Logbook</a>
+  </section>
+</Layout>

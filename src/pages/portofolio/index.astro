@@ -1,0 +1,101 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import HubHero from '../../components/HubHero.astro';
+import LinkCards from '../../components/LinkCards.astro';
+import { FolderKanban, CheckCircle2, ArrowUpRight } from 'lucide';
+import { brand, programs, teachingPortfolio } from '../../content';
+import { projects, portal, crumb } from '../../portal';
+
+const cards = projects.map((p) => {
+  const program = programs.find((program) => program.slug === p.bidang)!;
+  return {
+    title: p.title,
+    path: '/portofolio/' + p.slug + '/',
+    detail: p.intro,
+    label: program.short + ' · ' + p.category,
+    icon: program.icon,
+    color: program.color,
+    key: p.bidang,
+  };
+});
+---
+<Layout
+  title="Portofolio Pengajaran, Kursus, Seminar & Proyek Magang | magang.web.id"
+  description="Bukti nyata pengajaran PKL/magang, kursus internal, seminar di sekolah/kampus, serta contoh proyek peserta per jurusan di CV. Saudagar Kaya Abadi Malang."
+  crumbs={[crumb(portal.portofolio)]}
+  kind="CollectionPage"
+  items={cards}
+>
+  <HubHero
+    eyebrow="PORTOFOLIO DUDI & KARYA PESERTA"
+    title="Mengajar, melatih, dan berkarya nyata."
+    description={`Di ${brand.company} (bagian dari ${brand.parentName}), peserta PKL dan magang dibimbing langsung lewat mentoring proyek nyata, kelas kursus skill, hingga kolaborasi seminar.`}
+    icon={FolderKanban}
+  />
+
+  <section class="wrap portal-section">
+    <span class="eyebrow">AKTIVITAS PENGAJARAN DUDI</span>
+    <h2>Bukti pengajaran, kursus internal &amp; seminar kami</h2>
+    <p class="section-subcopy">Kami tidak hanya menerima anak magang untuk bekerja rutin, tetapi aktif membekali mereka dengan ilmu praktis yang relevan di dunia industri.</p>
+    <div class="teaching-grid" style="margin-top: 24px;">
+      {teachingPortfolio.map((item) => (
+        <article class:list={['teaching-card', item.color]}>
+          <div class="teaching-thumb">
+            <img src={item.image} alt={item.title} width="640" height="400" loading="lazy" />
+            <span class="teaching-stat">{item.stats}</span>
+          </div>
+          <div class="teaching-body">
+            <span class="teaching-badge">{item.badge}</span>
+            <h3>{item.title}</h3>
+            <p>{item.summary}</p>
+            <ul>
+              {item.highlights.map((pt) => (
+                <li><CheckCircle2 size={16} aria-hidden="true" /> <span>{pt}</span></li>
+              ))}
+            </ul>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="wrap portal-section" style="padding-top: 12px;">
+    <span class="eyebrow">PORTOFOLIO PROYEK PER JURUSAN</span>
+    <h2>Contoh proyek &amp; studi kasus peserta</h2>
+    <div id="portfolio-filter" class="filter-row" role="group" aria-label="Filter bidang portofolio" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">Semua</button>
+      {programs.map((p) => <button type="button" data-filter={p.slug} aria-pressed="false">{p.short}</button>)}
+    </div>
+    <p id="portfolio-count" class="sr-only" aria-live="polite"></p>
+    <LinkCards cards={cards} id="portfolio-grid" />
+  </section>
+
+  <section class="wrap portal-band">
+    <div>
+      <h2>Ingin sekolah atau kampusmu berkolaborasi seminar atau PKL?</h2>
+      <p>Hubungi tim {brand.company} untuk penempatan siswa PKL, magang mahasiswa, maupun undangan seminar/workshop.</p>
+    </div>
+    <div class="actions">
+      <a class="button button-lime" href="/daftar/">Daftar PKL / Magang <ArrowUpRight size={19} /></a>
+      <a class="button button-outline" href="/kontak/">Hubungi Kami</a>
+    </div>
+  </section>
+</Layout>
+<script>
+  const filters = document.querySelector<HTMLElement>('#portfolio-filter');
+  const count = document.querySelector<HTMLElement>('#portfolio-count');
+  const cards = [...document.querySelectorAll<HTMLElement>('#portfolio-grid > li')];
+  if (filters && count && cards.length) {
+    filters.hidden = false;
+    filters.addEventListener('click', (event) => {
+      const target = (event.target as HTMLElement).closest('button');
+      if (!target) return;
+      const field = target.dataset.filter;
+      filters.querySelectorAll('button').forEach((button) => button.setAttribute('aria-pressed', String(button === target)));
+      cards.forEach((card) => {
+        card.hidden = field !== 'all' && card.dataset.field !== field;
+      });
+      count.textContent = cards.filter((card) => !card.hidden).length + ' proyek ditampilkan.';
+    });
+  }
+</script>

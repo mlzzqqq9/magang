@@ -1,0 +1,269 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import HubHero from '../../components/HubHero.astro';
+import LinkCards from '../../components/LinkCards.astro';
+import {
+  BookOpen,
+  ClipboardList,
+  FileText,
+  MapPin,
+  NotebookPen,
+  Route,
+  CheckCircle2,
+  Clock,
+  Award,
+  AlertCircle,
+  GraduationCap,
+  BriefcaseBusiness,
+  ArrowUpRight,
+  MessageCircle,
+} from 'lucide';
+import { brand, dailyRoutine, divisions, programs, whatsapp } from '../../content';
+import { portal, crumb } from '../../portal';
+
+const cards = [
+  { title: 'Blog & Artikel Magang', path: portal.blog.path, detail: '12+ artikel praktis mulai dari memilih jurusan, SEO, foto produk, hingga sidang PKL.', icon: NotebookPen, color: 'lilac' },
+  { title: 'Dokumen & Template PKL', path: portal.dokumen.path, detail: 'Unduh checklist berkas, template logbook harian (CSV), dan kerangka laporan magang.', icon: FileText, color: 'mint' },
+  { title: 'Aktivitas Harian Magang', path: portal.aktivitas.path, detail: 'Lihat alur kegiatan dari minggu onboarding, proyek nyata, hingga evaluasi akhir.', icon: Route, color: 'peach' },
+  { title: 'Panduan Peserta Luar Kota', path: '/panduan-peserta-luar-kota/', detail: 'Tips memilih kos, rute harian, dan persiapan bagi peserta dari luar Kota Malang.', icon: MapPin, color: 'blue' },
+  { title: 'Formulir Pengajuan Magang', path: '/daftar/', detail: 'Siapkan data jurusan & periode lalu kirim pengajuan resmi lewat WhatsApp.', icon: ClipboardList, color: 'yellow' },
+];
+
+const registrationSteps = [
+  {
+    step: '01',
+    title: 'Pilih Jurusan & Pahami 3 Divisi',
+    desc: 'Pelajari halaman jurusanmu (RPL, DKV, BDP, Informatika, TKJ, atau Perkantoran) agar tahu tugas nyata yang akan dikerjakan di CV. Saudagar Kaya Abadi.',
+  },
+  {
+    step: '02',
+    title: 'Cek Kuota Periode via WhatsApp',
+    desc: 'Kirim data sekolah/kampus, jurusan, jumlah peserta, serta tanggal mulai dan selesai melalui halaman Daftar Magang untuk memastikan kuota divisi tersedia.',
+  },
+  {
+    step: '03',
+    title: 'Kirim Surat Pengantar & Portofolio',
+    desc: 'Setelah kuota dikonfirmasi, kirimkan surat pengantar resmi dari sekolah/kampus, CV ringkas, dan contoh karya/tugas (jika ada).',
+  },
+  {
+    step: '04',
+    title: 'Surat Balasan Penerimaan & Onboarding',
+    desc: 'Tim kami menerbitkan surat penerimaan untuk diserahkan ke sekolah/kampus. Pada hari pertama, kamu mengikuti sesi pengenalan divisi, mentor, dan aturan kerja.',
+  },
+];
+
+const scheduleItems = dailyRoutine.map((item) => [
+  item.time,
+  `${item.title} — ${item.detail}`,
+]);
+
+const evaluationCriteria = [
+  ['Kedisiplinan & Kehadiran (25%)', 'Ketepatan waktu hadir, kepatuhan izin, serta sikap profesional di lingkungan kerja.'],
+  ['Kualitas Proyek & Skill Teknis (35%)', 'Ketelitian hasil kerja, kemampuan menerima revisi, dan perkembangan skill selama periode magang.'],
+  ['Inisiatif & Kerja Sama Tim (20%)', 'Keaktifan bertanya, membantu kolaborasi lintas divisi, dan komunikasi yang santun.'],
+  ['Logbook & Laporan Akhir (20%)', 'Kelengkapan catatan jurnal harian dan kerapian dokumentasi portofolio akhir.'],
+];
+---
+<Layout
+  title="Panduan Lengkap Magang dan PKL di Malang — CV. Saudagar Kaya Abadi | magang.web.id"
+  description="Panduan super lengkap PKL SMK dan magang mahasiswa di CV. Saudagar Kaya Abadi (pkldisaka.id): alur daftar, 3 divisi, syarat berkas, jadwal harian, tata tertib, penilaian, hingga sertifikat."
+  crumbs={[crumb(portal.panduan)]}
+  kind="CollectionPage"
+  items={cards}
+>
+  <HubHero
+    eyebrow="PUSAT PANDUAN LENGKAP PKL & MAGANG"
+    title="Semua yang perlu kamu tahu sebelum & selama magang."
+    description={`Panduan lengkap menjalani PKL siswa SMK dan magang mahasiswa di ${brand.company} (bagian dari ${brand.parentName}), Cemorokandang, Kota Malang.`}
+    icon={BookOpen}
+  >
+    <div class="guide-toc-pills">
+      <a href="#divisi">1. Tiga Divisi</a>
+      <a href="#alur-daftar">2. Alur Daftar</a>
+      <a href="#syarat-berkas">3. Syarat &amp; Berkas</a>
+      <a href="#jadwal-kurikulum">4. Jadwal &amp; Kurikulum</a>
+      <a href="#tata-tertib">5. Tata Tertib &amp; Nilai</a>
+      <a href="#tips-sukses">6. Tips Sukses</a>
+      <a href="#sumber-panduan">7. Dokumen &amp; Tautan</a>
+    </div>
+  </HubHero>
+
+  <!-- BAGIAN 1: MENGENAL 3 DIVISI -->
+  <section id="divisi" class="wrap guide-section">
+    <span class="eyebrow">BAGIAN 1 · LINGKUNGAN KERJA DUDI</span>
+    <h2>Mengenal 3 Divisi di {brand.company}</h2>
+    <p class="guide-intro">
+      {brand.company} bergerak di bidang penyediaan <strong>souvenir dan merchandise corporate</strong>. Agar peserta PKL dan magang mendapatkan pengalaman yang benar-benar relevan dengan jurusannya, seluruh kegiatan kerja terbagi ke dalam 3 divisi utama:
+    </p>
+    <div class="guide-division-grid">
+      {divisions.map((div) => (
+        <article class:list={['guide-div-card', div.color]}>
+          <div class="division-head">
+            <span class="program-icon"><div.icon size={24} /></span>
+            <div>
+              <span class="division-num">DIVISI {div.number}</span>
+              <h3>{div.name}</h3>
+            </div>
+          </div>
+          <p>{div.description}</p>
+          <ul class="division-tags">
+            {div.highlights.map((h) => (
+              <li><CheckCircle2 size={15} aria-hidden="true" /> {h}</li>
+            ))}
+          </ul>
+        </article>
+      ))}
+    </div>
+    <div class="guide-jurusan-bar">
+      <span>Lihat rincian tugas per jurusan:</span>
+      {programs.map((p) => (
+        <a href={'/program/' + p.slug + '/'}>{p.short}</a>
+      ))}
+    </div>
+  </section>
+
+  <!-- BAGIAN 2: ALUR LENGKAP PENDAFTARAN -->
+  <section id="alur-daftar" class="wrap guide-section">
+    <span class="eyebrow">BAGIAN 2 · PROSEDUR PENGAJUAN</span>
+    <h2>Alur Lengkap Pendaftaran PKL &amp; Magang</h2>
+    <p class="guide-intro">Proses pengajuan dibuat sederhana dan transparan. Sebaiknya ajukan 1–2 bulan sebelum tanggal mulai agar kuota divisimu aman.</p>
+    <div class="guide-steps-grid">
+      {registrationSteps.map((item) => (
+        <article class="guide-step-card">
+          <span class="guide-step-num">{item.step}</span>
+          <h3>{item.title}</h3>
+          <p>{item.desc}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <!-- BAGIAN 3: SYARAT, DOKUMEN & PERLENGKAPAN -->
+  <section id="syarat-berkas" class="wrap guide-section">
+    <span class="eyebrow">BAGIAN 3 · PERSIAPAN ADMINISTRASI</span>
+    <h2>Syarat, Dokumen &amp; Perlengkapan Wajib</h2>
+    <div class="guide-compare-grid">
+      <article class="guide-box lilac">
+        <div class="guide-box-head"><GraduationCap size={24} /> <h3>Untuk Siswa SMK (PKL / Prakerin)</h3></div>
+        <ul class="check-list">
+          <li><CheckCircle2 size={17} aria-hidden="true" /> <span>Surat pengantar PKL resmi dari sekolah (individu atau kelompok).</span></li>
+          <li><CheckCircle2 size={17} aria-hidden="true" /> <span>Informasi lengkap periode mulai &amp; selesai sesuai kalender sekolah.</span></li>
+          <li><CheckCircle2 size={17} aria-hidden="true" /> <span>Buku jurnal/logbook dan lembar penilaian resmi dari koordinator PKL.</span></li>
+          <li><CheckCircle2 size={17} aria-hidden="true" /> <span>Kontak guru pembimbing untuk koordinasi monitoring &amp; penjemputan.</span></li>
+          <li><CheckCircle2 size={17} aria-hidden="true" /> <span>Laptop pribadi + charger (sangat disarankan untuk jurusan RPL, DKV, BDP, TKJ).</span></li>
+        </ul>
+      </article>
+      <article class="guide-box mint">
+        <div class="guide-box-head"><BriefcaseBusiness size={24} /> <h3>Untuk Mahasiswa (Magang / KP)</h3></div>
+        <ul class="check-list">
+          <li><CheckCircle2 size={17} aria-hidden="true" /> <span>Surat pengantar magang / Kerja Praktik resmi dari fakultas atau prodi.</span></li>
+          <li><CheckCircle2 size={17} aria-hidden="true" /> <span>CV ringkas (1 halaman) yang mencantumkan keahlian &amp; kontak aktif.</span></li>
+          <li><CheckCircle2 size={17} aria-hidden="true" /> <span>Portofolio 1–3 proyek kuliah atau organisasi (PDF atau tautan web/Drive).</span></li>
+          <li><CheckCircle2 size={17} aria-hidden="true" /> <span>Rincian target SKS, jam minimal magang, serta format rubrik penilaian kampus.</span></li>
+          <li><CheckCircle2 size={17} aria-hidden="true" /> <span>Laptop pribadi dengan software dasar sesuai bidang yang dipilih.</span></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- BAGIAN 4: JADWAL HARIAN & KURIKULUM PEMBIMBINGAN -->
+  <section id="jadwal-kurikulum" class="wrap guide-section">
+    <span class="eyebrow">BAGIAN 4 · RITME BELAJAR &amp; KURSUS INTERNAL</span>
+    <h2>Jadwal Harian &amp; Tahapan Pembimbingan</h2>
+    <div class="guide-two-col">
+      <div class="guide-panel">
+        <h3><Clock size={20} aria-hidden="true" /> Jam Kerja &amp; Alur Harian (Senin–Jumat)</h3>
+        <ol class="schedule-list">
+          {scheduleItems.map(([time, desc]) => (
+            <li>
+              <span class="schedule-time">{time}</span>
+              <span>{desc}</span>
+            </li>
+          ))}
+        </ol>
+      </div>
+      <div class="guide-panel">
+        <h3><BookOpen size={20} aria-hidden="true" /> Tahapan Kurikulum Selama Periode PKL</h3>
+        <ul class="phase-list">
+          <li>
+            <strong>Minggu 1–2 · Onboarding &amp; Materi Dasar</strong>
+            <p>Pengenalan produk souvenir corporate, standar kerja 3 divisi, SOP komunikasi, serta pelatihan tools utama sesuai jurusan.</p>
+          </li>
+          <li>
+            <strong>Bulan 1–2 · Praktik Proyek &amp; Kelas Kursus Internal</strong>
+            <p>Mulai menangani proyek nyata (website/SEO, foto &amp; video produk, desain mockup, atau manajemen order &amp; QC) disertai kelas skill mingguan.</p>
+          </li>
+          <li>
+            <strong>Bulan Akhir · Proyek Mandiri, Evaluasi &amp; Sertifikasi</strong>
+            <p>Penyelesaian portofolio utama, review laporan PKL bersama mentor, pengisian nilai institusi, dan penyerahan sertifikat resmi.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAGIAN 5: TATA TERTIB, PENILAIAN & SERTIFIKAT -->
+  <section id="tata-tertib" class="wrap guide-section">
+    <span class="eyebrow">BAGIAN 5 · STANDAR PROFESIONAL</span>
+    <h2>Tata Tertib, Penilaian &amp; Ketentuan Sertifikat</h2>
+    <div class="guide-two-col">
+      <div class="guide-panel">
+        <h3><AlertCircle size={20} aria-hidden="true" /> Tata Tertib Dasar di Lingkungan DUDI</h3>
+        <ul class="check-list">
+          <li><CheckCircle2 size={17} aria-hidden="true" /> <span>Hadir tepat waktu sesuai jam kerja ({brand.hours}) dan wajib lapor jika berhalangan hadir.</span></li>
+          <li><CheckCircle2 size={17} aria-hidden="true" /> <span>Berpakaian rapi, sopan, dan mengenakan sepatu tertutup (seragam sekolah atau smart casual).</span></li>
+          <li><CheckCircle2 size={17} aria-hidden="true" /> <span>Menjaga kerahasiaan data klien, harga penawaran, serta akun digital perusahaan.</span></li>
+          <li><CheckCircle2 size={17} aria-hidden="true" /> <span>Menjaga kebersihan meja kerja, studio foto, dan area produksi setelah digunakan.</span></li>
+          <li><CheckCircle2 size={17} aria-hidden="true" /> <span>Mengisi logbook harian secara rutin dan jujur setiap selesai bekerja.</span></li>
+        </ul>
+      </div>
+      <div class="guide-panel">
+        <h3><Award size={20} aria-hidden="true" /> Komponen Penilaian &amp; Sertifikat</h3>
+        <p style="margin-bottom: 14px; color: var(--muted);">Peserta yang menuntaskan periode magang dengan baik berhak memperoleh nilai resmi sekolah/kampus dan sertifikat dari <strong>{brand.company}</strong> berdasarkan 4 aspek:</p>
+        <ul class="eval-list">
+          {evaluationCriteria.map(([label, desc]) => (
+            <li>
+              <strong>{label}</strong>
+              <span>{desc}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAGIAN 6: TIPS SUKSES -->
+  <section id="tips-sukses" class="wrap guide-section">
+    <div class="guide-tips-band">
+      <div>
+        <span class="eyebrow cta-eyebrow">BAGIAN 6 · TIPS DARI MENTOR</span>
+        <h2>5 Kebiasaan yang Bikin Anak PKL Cepat Berkembang</h2>
+      </div>
+      <ol class="guide-tips-list">
+        <li><strong>Aktif mencatat setiap arahan:</strong> Jangan mengandalkan ingatan saja. Bawa buku catatan atau pakai aplikasi notes saat briefing.</li>
+        <li><strong>Berani bertanya dengan membawa solusi awal:</strong> Jelaskan apa yang sudah kamu coba sebelum meminta bantuan mentor.</li>
+        <li><strong>Dokumentasikan proses karyamu:</strong> Simpan tangkapan layar before-after untuk bahan laporan akhir dan portofolio melamar kerja.</li>
+        <li><strong>Manfaatkan kelas kursus &amp; seminar internal:</strong> Serap ilmu lintas divisi agar wawasan bisnismu luas.</li>
+        <li><strong>Cicil laporan PKL sejak bulan kedua:</strong> Jangan menunggu minggu terakhir agar revisi berjalan tenang.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- BAGIAN 7: SUMBER PANDUAN & DOKUMEN -->
+  <section id="sumber-panduan" class="wrap portal-section">
+    <span class="eyebrow">BAGIAN 7 · AKSES CEPAT</span>
+    <h2>Dokumen, template &amp; panduan lanjutan</h2>
+    <LinkCards cards={cards} />
+  </section>
+
+  <section class="wrap portal-band">
+    <div>
+      <h2>Masih ada hal yang ingin ditanyakan?</h2>
+      <p>Konsultasikan jadwal, kuota jurusan, atau syarat dari sekolah/kampusmu langsung bersama tim kami.</p>
+    </div>
+    <div class="actions">
+      <a class="button button-lime" href="/daftar/">Ajukan Magang <ArrowUpRight size={19} /></a>
+      <a class="button button-outline" href={whatsapp()}><MessageCircle size={18} /> Chat WhatsApp</a>
+    </div>
+  </section>
+</Layout>

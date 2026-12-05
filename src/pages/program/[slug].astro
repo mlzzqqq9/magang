@@ -1,0 +1,132 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { ArrowUpRight, CheckCircle2, Wrench, Award, ClipboardCheck, Layers3, MessageCircle } from 'lucide';
+import { brand, programs, whatsapp } from '../../content';
+import { projects, portal, crumb } from '../../portal';
+
+export function getStaticPaths() {
+  return programs.map((program) => ({ params: { slug: program.slug }, props: { program } }));
+}
+
+const { program } = Astro.props;
+const project = projects.find((item) => item.bidang === program.slug);
+const path = '/program/' + program.slug + '/';
+const title = 'Magang dan PKL ' + program.short + ' di Malang';
+---
+<Layout
+  title={title + ' — ' + brand.company + ' | magang.web.id'}
+  description={program.summary}
+  crumbs={[crumb(portal.program), [program.short, path]]}
+>
+  <section class="wrap program-hero-wrap">
+    <div class:list={['program-hero-card', 'program-hero-with-photo', program.color]}>
+      <div class="program-hero-copy">
+        <div class="program-hero-head">
+          <span class="program-icon"><program.icon size={30} /></span>
+          <div>
+            <span class="program-div-pill">{program.division}</span>
+            <h1>{title}</h1>
+          </div>
+        </div>
+        <p class="program-hero-lede">
+          {program.name !== program.short && <strong>{program.name}. </strong>}
+          {program.summary}
+        </p>
+        <div class="program-meta-bar">
+          <span><strong>Cocok untuk:</strong> {program.profile}</span>
+          <span><strong>Lokasi DUDI:</strong> {brand.company}, Cemorokandang, Malang</span>
+        </div>
+        <div class="actions">
+          <a class="button button-lime" href={'/daftar/?bidang=' + program.slug}>Ajukan Magang {program.short} <ArrowUpRight size={19} /></a>
+          <a class="button button-outline" href={whatsapp('Halo, saya dari jurusan ' + program.short + ' dan ingin mengecek kuota PKL/magang di CV. Saudagar Kaya Abadi.')}>
+            <MessageCircle size={18} /> Cek Kuota {program.short}
+          </a>
+        </div>
+      </div>
+      <figure class="program-hero-photo">
+        <img src={program.image} alt={program.imageAlt} width="800" height="450" fetchpriority="high" />
+      </figure>
+    </div>
+  </section>
+
+  <article class="wrap program-detail-grid">
+    <div class="program-detail-main">
+      <section class="detail-block">
+        <span class="eyebrow">AKTIVITAS NYATA DI DUDI</span>
+        <h2>Kalau PKL jurusan {program.short} di sini, ngapain aja?</h2>
+        <p>
+          Di <strong>{brand.company}</strong> (perusahaan penyedia souvenir &amp; merchandise corporate bagian dari <strong>{brand.parentName}</strong>), peserta jurusan {program.short} ditempatkan di <strong>{program.division}</strong>. Berikut gambaran tugas harian dan mingguan yang akan kamu jalani:
+        </p>
+        <ul class="check-list">
+          {program.dailyTasks.map((task) => (
+            <li><CheckCircle2 size={19} aria-hidden="true" /> <span>{task}</span></li>
+          ))}
+        </ul>
+      </section>
+
+      <section class="detail-block">
+        <span class="eyebrow">CONTOH STUDI KASUS</span>
+        <h2>Contoh penugasan selama periode PKL</h2>
+        <p>Gunakan daftar contoh berikut untuk berdiskusi dengan guru pembimbing atau dosen sebelum menyepakati rencana magang:</p>
+        <ol class="numbered-list">
+          {program.examples.map((item) => (
+            <li>{item}</li>
+          ))}
+        </ol>
+      </section>
+
+      <section class="detail-block">
+        <span class="eyebrow">TARGET HASIL</span>
+        <h2>Output &amp; portofolio yang kamu bawa pulang</h2>
+        <ul class="check-list">
+          {program.outcomes.map((out) => (
+            <li><Award size={19} aria-hidden="true" /> <span>{out}</span></li>
+          ))}
+        </ul>
+      </section>
+
+      <section class="detail-block prep-callout">
+        <div class="prep-head"><ClipboardCheck size={22} aria-hidden="true" /> <h2>Apa yang perlu dipersiapkan sebelum masuk?</h2></div>
+        <p>{program.prep}</p>
+      </section>
+    </div>
+
+    <aside class="program-detail-side">
+      <div class="side-box">
+        <h3><Wrench size={18} aria-hidden="true" /> Tools &amp; Skill yang Dipelajari</h3>
+        <div class="tool-chips">
+          {program.tools.map((tool) => (
+            <span class="tool-chip">{tool}</span>
+          ))}
+        </div>
+      </div>
+
+      {project && (
+        <div class:list={['side-box', 'side-project', program.color]}>
+          <span class="eyebrow">CONTOH PROYEK {program.short.toUpperCase()}</span>
+          <h3>{project.title}</h3>
+          <p>{project.intro}</p>
+          <a class="text-link" href={'/portofolio/' + project.slug + '/'}>Lihat Brief &amp; Hasil Proyek →</a>
+        </div>
+      )}
+
+      <div class="side-box side-cta">
+        <h3><Layers3 size={18} aria-hidden="true" /> Siap bergabung?</h3>
+        <p>Gratis biaya pendaftaran, dibimbing mentor praktisi, plus kelas skill internal dan sertifikat resmi.</p>
+        <a class="button button-lime" href={'/daftar/?bidang=' + program.slug}>Daftar Jurusan {program.short} <ArrowUpRight size={18} /></a>
+      </div>
+    </aside>
+  </article>
+
+  <section class="wrap program-others">
+    <h2>Jelajahi jurusan &amp; divisi lainnya</h2>
+    <div class="mini-grid">
+      {programs.filter((item) => item.slug !== program.slug).map((item) => (
+        <a class={item.color} href={'/program/' + item.slug + '/'}>
+          <strong>{item.short}</strong>
+          <span>{item.division}</span>
+        </a>
+      ))}
+    </div>
+  </section>
+</Layout>

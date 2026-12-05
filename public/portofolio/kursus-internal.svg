@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="t-kursus-internal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c5090"/>
+      <stop offset="100%" stop-color="#0f2a4d"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#t-kursus-internal)"/>
+  <circle cx="540" cy="80" r="115" fill="#c8e1ff" opacity="0.16"/>
+  <rect x="36" y="36" width="210" height="34" rx="17" fill="#c8e1ff"/>
+  <text x="54" y="58" font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#1c1533">KURSUS &amp; KELAS</text>
+  <text x="36" y="218" font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" fill="#ffffff">Kursus SEO, Website, Foto</text>
+  <text x="36" y="258" font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" fill="#ffffff">Produk &amp; Desain Kemasan</text>
+  <text x="36" y="356" font-family="Plus Jakarta Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#c8e1ff">CV. Saudagar Kaya Abadi · pkldisaka.id</text>
+</svg>

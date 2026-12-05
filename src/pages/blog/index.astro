@@ -1,0 +1,45 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import HubHero from '../../components/HubHero.astro';
+import BlogGrid from '../../components/BlogGrid.astro';
+import { NotebookPen } from 'lucide';
+import { articles, portal, crumb } from '../../portal';
+
+const PER_PAGE = 9;
+const currentPage = 1;
+const totalPages = Math.max(1, Math.ceil(articles.length / PER_PAGE));
+const pageArticles = articles.slice(0, PER_PAGE);
+const items = pageArticles.map((a) => ({ title: a.title, path: '/blog/' + a.slug + '/' }));
+---
+<Layout
+  title="Blog Magang dan PKL untuk Siswa SMK dan Mahasiswa | magang.web.id"
+  description="Kumpulan artikel panduan PKL dan magang di Malang: memilih jurusan, Digital Marketing, DKV/Multimedia, Produksi, berkas PKL, logbook, hingga tips sidang."
+  crumbs={[crumb(portal.blog)]}
+  kind="CollectionPage"
+  items={items}
+>
+  <HubHero
+    eyebrow="BLOG MAGANG & PKL"
+    title="Artikel & panduan praktis dari persiapan sampai lulus."
+    description="Temukan wawasan dunia kerja nyata di CV. Saudagar Kaya Abadi, tips memilih jurusan, belajar SEO & foto produk, hingga panduan laporan PKL."
+    icon={NotebookPen}
+  />
+
+  <section class="wrap portal-section">
+    <h2>Artikel Terbaru</h2>
+    <BlogGrid
+      articles={pageArticles}
+      currentPage={currentPage}
+      totalPages={totalPages}
+      totalCount={articles.length}
+    />
+  </section>
+
+  <section class="wrap portal-band">
+    <div>
+      <h2>Butuh template siap pakai untuk PKL?</h2>
+      <p>Unduh checklist berkas, template logbook harian (CSV), dan kerangka laporan magang secara gratis.</p>
+    </div>
+    <a class="button button-lime" href="/dokumen-pkl/">Lihat Dokumen PKL</a>
+  </section>
+</Layout>

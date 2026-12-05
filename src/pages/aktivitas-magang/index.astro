@@ -1,0 +1,67 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import HubHero from '../../components/HubHero.astro';
+import { ClipboardCheck, ListChecks, Presentation, Route, Target } from 'lucide';
+import { brand, dailyRoutine } from '../../content';
+import { portal, crumb } from '../../portal';
+
+const stages = [
+  { title: 'Sebelum mulai & orientasi', detail: 'Diskusikan tujuan belajar, jadwal, serta aturan dokumentasi. Ikuti pengenalan budaya kerja 3 divisi di hari pertama.', icon: Target, color: 'lilac' },
+  { title: 'Menerima brief & materi', detail: 'Catat target proyek harian saat briefing pagi, ikuti materi/kursus internal, dan tanyakan hal yang belum jelas ke mentor.', icon: ListChecks, color: 'blue' },
+  { title: 'Eksekusi proyek & laporan harian', detail: 'Kerjakan tugas divisi hingga 15.45 WIB, terima masukan revisi, lalu kirim laporan progres harian di grup setiap pulang.', icon: ClipboardCheck, color: 'mint' },
+  { title: 'Evaluasi & merangkum laporan', detail: 'Susun laporan akhir PKL dan portofolio karya dari catatan harianmu untuk dipresentasikan ke sekolah atau kampus.', icon: Presentation, color: 'peach' },
+];
+---
+<Layout
+  title="Aktivitas Harian dan Tahapan Magang di Malang | magang.web.id"
+  description="Alur lengkap aktivitas harian peserta PKL dan magang di CV. Saudagar Kaya Abadi Malang: absen masuk, dzikir pagi, piket, briefing, proyek, istirahat, dzikir petang, hingga laporan harian."
+  crumbs={[crumb(portal.panduan), crumb(portal.aktivitas)]}
+>
+  <HubHero
+    eyebrow="AKTIVITAS MAGANG"
+    title="Rutinitas harian & alur belajar di DUDI."
+    description={`Gambaran lengkap kegiatan harian peserta PKL dan magang di ${brand.company} (Malang) — memadukan disiplin, pembiasaan baik, dan praktik proyek nyata.`}
+    icon={Route}
+  />
+
+  <section class="wrap portal-section">
+    <span class="eyebrow">JADWAL HARIAN (SENIN – JUMAT)</span>
+    <h2>Alur kegiatan dari datang sampai pulang</h2>
+    <ol class="routine-grid" style="margin-top: 22px;">
+      {dailyRoutine.map((item) => (
+        <li class="routine-card">
+          <div class="routine-top">
+            <span class="routine-step">{item.step}</span>
+            <span class="routine-time">{item.time}</span>
+          </div>
+          <h3>{item.title}</h3>
+          <p>{item.detail}</p>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="wrap portal-section" style="padding-top: 8px;">
+    <span class="eyebrow">TAHAPAN SELAMA PERIODE</span>
+    <h2>Alur perkembangan selama magang</h2>
+    <ol class="activity-list">
+      {stages.map((s) => (
+        <li class={s.color}>
+          <span class="program-icon"><s.icon size={24} aria-hidden="true" /></span>
+          <div><h3>{s.title}</h3><p>{s.detail}</p></div>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="wrap portal-band">
+    <div>
+      <h2>Siap ikut merasakan budaya kerja di sini?</h2>
+      <p>Unduh template logbook harian atau langsung cek kuota jurusanmu.</p>
+    </div>
+    <div class="actions">
+      <a class="button button-outline" href="/dokumen-pkl/">Unduh Template</a>
+      <a class="button button-lime" href="/daftar/">Daftar Magang</a>
+    </div>
+  </section>
+</Layout>

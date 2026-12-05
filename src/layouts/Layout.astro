@@ -1,0 +1,254 @@
+---
+import '@fontsource-variable/plus-jakarta-sans';
+import '../styles/site.css';
+import '../styles/portal.css';
+import { ArrowUpRight, Menu, MapPin, Phone, Clock, ExternalLink } from 'lucide';
+import { address, brand, mapUrl, programs } from '../content';
+import { portal } from '../portal';
+
+const {
+  title,
+  headline = title,
+  description,
+  crumbs = [],
+  kind = 'WebPage',
+  items = [],
+  noindex = false,
+  ogImage = '/ruang-magang.webp',
+  ogImageAlt = 'Program Magang dan PKL di CV. Saudagar Kaya Abadi Malang',
+  faqSchema = [],
+} = Astro.props;
+
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const origin = Astro.site!;
+const root = origin.href;
+const person = root + '#author';
+const organization = root + '#organization';
+const parentOrg = brand.parentUrl + '/#organization';
+const website = root + '#website';
+const image = new URL(ogImage, origin).href;
+const itemListId = canonical.href + '#item-list';
+
+const page = {
+  '@type': kind,
+  '@id': canonical.href + (kind === 'Article' ? '#article' : '#page'),
+  name: headline,
+  description,
+  url: canonical.href,
+  isPartOf: { '@id': website },
+  about: { '@id': organization },
+  inLanguage: 'id-ID',
+  ...(kind === 'Article'
+    ? {
+        author: { '@id': person },
+        publisher: { '@id': organization },
+        headline,
+        image,
+        mainEntityOfPage: { '@type': 'WebPage', '@id': canonical.href },
+      }
+    : {}),
+  ...(items.length ? { mainEntity: { '@id': itemListId } } : {}),
+};
+
+const graph = [
+  {
+    '@type': 'Organization',
+    '@id': organization,
+    name: brand.company,
+    alternateName: [brand.name, brand.parentName],
+    url: root,
+    sameAs: [brand.parentUrl],
+    parentOrganization: {
+      '@type': 'Organization',
+      '@id': parentOrg,
+      name: brand.parentName,
+      url: brand.parentUrl,
+    },
+    logo: new URL('/logo.svg', origin).href,
+    telephone: brand.telephone,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: brand.street + ', ' + brand.district,
+      addressLocality: brand.city,
+      addressRegion: brand.region,
+      postalCode: brand.postalCode,
+      addressCountry: 'ID',
+    },
+  },
+  { '@type': 'Person', '@id': person, name: brand.author, worksFor: { '@id': organization } },
+  {
+    '@type': 'WebSite',
+    '@id': website,
+    name: brand.name,
+    url: root,
+    publisher: { '@id': organization },
+    inLanguage: 'id-ID',
+  },
+  page,
+  ...(items.length
+    ? [
+        {
+          '@type': 'ItemList',
+          '@id': itemListId,
+          itemListElement: items.map(({ title, path }: { title: string; path: string }, index: number) => ({
+            '@type': 'ListItem',
+            position: index + 1,
+            name: title,
+            url: new URL(path, origin).href,
+          })),
+        },
+      ]
+    : []),
+  ...(crumbs.length
+    ? [
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [['Beranda', '/'], ...crumbs].map(([name, path], i) => ({
+            '@type': 'ListItem',
+            position: i + 1,
+            name,
+            item: new URL(path, origin).href,
+          })),
+        },
+      ]
+    : []),
+  ...(faqSchema.length
+    ? [
+        {
+          '@type': 'FAQPage',
+          mainEntity: faqSchema.map(([q, a]: [string, string]) => ({
+            '@type': 'Question',
+            name: q,
+            acceptedAnswer: { '@type': 'Answer', text: a },
+          })),
+        },
+      ]
+    : []),
+];
+
+const nav = [portal.program, portal.portofolio, portal.panduan, portal.blog, portal.kontak];
+const current = (path: string) =>
+  Astro.url.pathname === path ? 'page' : Astro.url.pathname.startsWith(path) ? 'location' : undefined;
+---
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <meta name="author" content={brand.author} />
+  <meta name="theme-color" content="#f7f5ff" />
+  <meta name="robots" content={noindex ? 'noindex,follow' : 'index,follow,max-image-preview:large'} />
+  <link rel="canonical" href={canonical.href} />
+  <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+  <meta property="og:type" content={kind === 'Article' ? 'article' : 'website'} />
+  <meta property="og:site_name" content={`${brand.name} · ${brand.parentName}`} />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical.href} />
+  <meta property="og:image" content={image} />
+  <meta property="og:image:alt" content={ogImageAlt} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={image} />
+  <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')} />
+</head>
+<body>
+  <a class="skip" href="#main">Lewati ke konten</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="/" aria-label="magang.web.id, beranda"><img src="/logo.svg" width="40" height="40" alt="" /> <span>magang<span class="wordmark-accent">.web.id</span></span></a>
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        {nav.map(({ label, path }) => <a href={path} aria-current={current(path)}>{label}</a>)}
+      </nav>
+      <a class="button button-purple header-cta" href="/daftar/">Daftar Magang <ArrowUpRight size={19} /></a>
+      <details class="mobile-nav">
+        <summary aria-label="Buka menu"><Menu size={24} /></summary>
+        <nav aria-label="Navigasi seluler">{nav.map(({ label, path }) => <a href={path} aria-current={current(path)}>{label}</a>)}<a href="/daftar/">Daftar Magang</a></nav>
+      </details>
+    </div>
+  </header>
+  <main id="main">
+    {crumbs.length > 0 && <nav class="wrap breadcrumbs" aria-label="Breadcrumb"><a href="/">Beranda</a>{crumbs.map(([name, path], i) => <><span aria-hidden="true">/</span>{i === crumbs.length - 1 ? <span aria-current="page">{name}</span> : <a href={path}>{name}</a>}</>)}</nav>}
+    <slot />
+  </main>
+  <footer class="footer" itemscope itemtype="https://schema.org/Organization">
+    <meta itemprop="name" content={brand.company} />
+    <meta itemprop="url" content={root} />
+    <div class="wrap footer-grid footer-grid-seo">
+      <div class="footer-brand">
+        <a class="wordmark" href="/"><img src="/logo.svg" width="40" height="40" alt="Logo magang.web.id" /><span>magang<span class="wordmark-accent">.web.id</span></span></a>
+        <p class="footer-desc">
+          Portal resmi informasi tempat PKL siswa SMK dan magang mahasiswa di <strong>{brand.company}</strong>, Kota Malang. Meliputi divisi Digital Marketing, DKV/Multimedia, dan Produksi souvenir corporate.
+        </p>
+        <a class="footer-network-badge" href={brand.parentUrl} target="_blank" rel="noopener">
+          <span>Bagian resmi dari <strong>{brand.parentName}</strong></span>
+          <ExternalLink size={15} aria-hidden="true" />
+        </a>
+      </div>
+
+      <nav aria-label="Program Jurusan PKL dan Magang">
+        <h2>Program Jurusan</h2>
+        <ul class="footer-links">
+          {programs.map((p) => (
+            <li><a href={'/program/' + p.slug + '/'}>Magang &amp; PKL {p.short}</a></li>
+          ))}
+          <li><a href="/program/">Semua Bidang Magang</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Panduan dan Sumber Belajar">
+        <h2>Panduan &amp; Informasi</h2>
+        <ul class="footer-links">
+          <li><a href="/panduan/">Pusat Panduan PKL</a></li>
+          <li><a href="/portofolio/">Portofolio, Kursus &amp; Seminar</a></li>
+          <li><a href="/blog/">Blog &amp; Artikel Magang</a></li>
+          <li><a href="/dokumen-pkl/">Unduh Dokumen PKL</a></li>
+          <li><a href="/aktivitas-magang/">Aktivitas Harian Magang</a></li>
+          <li><a href="/tempat-pkl-malang/">Tempat PKL SMK Malang</a></li>
+          <li><a href="/tempat-magang-malang/">Tempat Magang Mahasiswa</a></li>
+          <li><a href="/panduan-peserta-luar-kota/">Panduan Peserta Luar Kota</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-contact">
+        <h2>Lokasi &amp; Kontak DUDI</h2>
+        <p class="footer-company-name"><strong>{brand.company}</strong></p>
+        <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <MapPin size={17} aria-hidden="true" />
+          <span>
+            <span itemprop="streetAddress">{brand.street}, {brand.district}</span>, <span itemprop="addressLocality">{brand.city}</span>, <span itemprop="addressRegion">{brand.region}</span> <span itemprop="postalCode">{brand.postalCode}</span>
+          </span>
+        </address>
+        <a href={'tel:' + brand.telephone} itemprop="telephone"><Phone size={16} aria-hidden="true" /> {brand.displayPhone}</a>
+        <p class="footer-hours"><Clock size={16} aria-hidden="true" /> {brand.hours}</p>
+        <div class="footer-contact-links">
+          <a href={mapUrl} target="_blank" rel="noopener">Google Maps</a>
+          <span aria-hidden="true">·</span>
+          <a href="/kontak/">Kontak</a>
+          <span aria-hidden="true">·</span>
+          <a href="/daftar/">Daftar PKL</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap footer-end">
+      <span>© {new Date().getFullYear()} <strong>magang.web.id</strong> · {brand.company} · Bagian dari <a href={brand.parentUrl} target="_blank" rel="noopener"><strong>{brand.parentName}</strong></a></span>
+      <span>Disusun oleh <strong>{brand.author}</strong> · <a href="/sitemap.xml">Sitemap</a></span>
+    </div>
+  </footer>
+  <script>
+    const mobileMenu = document.querySelector<HTMLDetailsElement>('.mobile-nav');
+    mobileMenu?.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => { mobileMenu.open = false; }));
+    mobileMenu?.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        mobileMenu.open = false;
+        mobileMenu.querySelector('summary')?.focus();
+      }
+    });
+  </script>
+</body>
+</html>

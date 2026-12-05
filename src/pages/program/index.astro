@@ -1,0 +1,65 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import HubHero from '../../components/HubHero.astro';
+import { ArrowUpRight, BriefcaseBusiness, GraduationCap, Layers3 } from 'lucide';
+import { brand, programs } from '../../content';
+import { crumb, portal } from '../../portal';
+
+const items = programs.map((p) => ({ title: p.name, path: '/program/' + p.slug + '/' }));
+---
+<Layout
+  title="Program Magang dan PKL per Jurusan di Malang | magang.web.id"
+  description="Jelajahi bidang RPL, DKV, BDP, Informatika, TKJ, dan Perkantoran untuk magang mahasiswa atau PKL siswa SMK di CV. Saudagar Kaya Abadi, Kota Malang."
+  crumbs={[crumb(portal.program)]}
+  kind="CollectionPage"
+  items={items}
+>
+  <HubHero
+    eyebrow="PROGRAM MAGANG"
+    title="Temukan bidang magangmu."
+    description={`Kenali tugas nyata, divisi penempatan, dan persiapan untuk tiap jurusan di ${brand.company}, Cemorokandang, Kota Malang.`}
+    icon={Layers3}
+  >
+    <div class="actions">
+      <a class="button button-lime" href="/tempat-pkl-malang/"><GraduationCap size={19} /> PKL Siswa SMK</a>
+      <a class="button button-outline" href="/tempat-magang-malang/"><BriefcaseBusiness size={19} /> Magang Mahasiswa</a>
+    </div>
+  </HubHero>
+
+  <section class="wrap portal-section">
+    <h2>Enam pilihan jurusan &amp; divisi</h2>
+    <div class="program-grid program-photo-grid" style="margin-top: 22px;">
+      {programs.map((p) => (
+        <a class:list={['program-card', 'program-photo-card', p.color]} href={'/program/' + p.slug + '/'}>
+          <div class="program-card-media">
+            <img src={p.image} alt={p.imageAlt} width="640" height="360" loading="lazy" />
+            <span class="program-media-badge">{p.division}</span>
+            <span class="program-icon program-media-icon"><p.icon size={22} stroke-width={2.15} /></span>
+          </div>
+          <div class="program-card-body">
+            <div class="program-title-row">
+              <div>
+                <h3>{p.short}</h3>
+                {p.name !== p.short && <span class="program-name">{p.name}</span>}
+              </div>
+              <ArrowUpRight class="program-inline-arrow" size={20} aria-hidden="true" />
+            </div>
+            <p>{p.intro}</p>
+            <span class="program-more">Lihat tugas jurusan {p.short} →</span>
+          </div>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="wrap portal-band">
+    <div>
+      <h2>Sudah memilih bidang?</h2>
+      <p>Lihat contoh proyek atau ajukan jadwal untuk mengecek kuota.</p>
+    </div>
+    <div class="actions">
+      <a class="button button-outline" href="/portofolio/">Portofolio &amp; Seminar</a>
+      <a class="button button-lime" href="/daftar/">Daftar Magang</a>
+    </div>
+  </section>
+</Layout>

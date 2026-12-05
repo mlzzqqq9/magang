@@ -1,0 +1,25 @@
+---
+import { ArrowUpRight, BookOpen } from 'lucide';
+interface Card {
+  title: string;
+  path: string;
+  detail: string;
+  label?: string;
+  color?: string;
+  icon?: typeof BookOpen;
+  key?: string;
+}
+const { cards, id } = Astro.props as {cards:Card[];id?:string};
+---
+<ul class="portal-grid" id={id}>
+  {cards.map(({title,path,detail,label,color='lilac',icon:Icon=BookOpen,key})=>(
+    <li data-field={key}>
+      <a class:list={['portal-card',color]} href={path}>
+        <span class="program-icon"><Icon size={24} stroke-width={2} aria-hidden="true" /></span>
+        {label && <span class="card-label">{label}</span>}
+        <h3>{title}</h3><p>{detail}</p>
+        <ArrowUpRight class="program-arrow" size={20} aria-hidden="true" />
+      </a>
+    </li>
+  ))}
+</ul>

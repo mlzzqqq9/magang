@@ -1,0 +1,80 @@
+---
+import { ArrowRight, Calendar, Clock, ChevronLeft, ChevronRight } from 'lucide';
+import type { Article } from '../portal';
+
+interface Props {
+  articles: Article[];
+  currentPage: number;
+  totalPages: number;
+  totalCount: number;
+}
+
+const { articles, currentPage, totalPages, totalCount } = Astro.props;
+const pageUrl = (p: number) => (p === 1 ? '/blog/' : `/blog/page/${p}/`);
+const pages = Array.from({ length: totalPages }, (_, i) => i + 1);
+---
+<div class="blog-toolbar">
+  <p class="blog-count">
+    Menampilkan <strong>{articles.length}</strong> dari <strong>{totalCount}</strong> artikel · Halaman <strong>{currentPage}</strong> dari <strong>{totalPages}</strong>
+  </p>
+</div>
+
+<ul class="blog-grid">
+  {articles.map((article) => (
+    <li class="blog-card">
+      <a class="blog-card-thumb" href={'/blog/' + article.slug + '/'} aria-label={`Baca ${article.title}`}>
+        <img src={article.thumbnail} alt={article.thumbnailAlt} width="800" height="450" loading="lazy" />
+        <span class="blog-card-cat">{article.category}</span>
+      </a>
+      <div class="blog-card-body">
+        <div class="blog-card-meta">
+          <span><Calendar size={14} aria-hidden="true" /> {article.publishedAt}</span>
+          <span><Clock size={14} aria-hidden="true" /> {article.readTime}</span>
+        </div>
+        <h3>
+          <a href={'/blog/' + article.slug + '/'}>{article.title}</a>
+        </h3>
+        <p class="blog-card-desc">{article.description}</p>
+        <a class="blog-read-more" href={'/blog/' + article.slug + '/'}>
+          Baca Selengkapnya <ArrowRight size={16} aria-hidden="true" />
+        </a>
+      </div>
+    </li>
+  ))}
+</ul>
+
+{totalPages > 1 && (
+  <nav class="pagination" aria-label="Navigasi halaman blog">
+    {currentPage > 1 ? (
+      <a class="page-btn" href={pageUrl(currentPage - 1)} rel="prev">
+        <ChevronLeft size={17} aria-hidden="true" /> Sebelumnya
+      </a>
+    ) : (
+      <span class="page-btn is-disabled" aria-disabled="true">
+        <ChevronLeft size={17} aria-hidden="true" /> Sebelumnya
+      </span>
+    )}
+
+    <div class="page-numbers">
+      {pages.map((num) => (
+        <a
+          class:list={['page-num', num === currentPage && 'is-active']}
+          href={pageUrl(num)}
+          aria-current={num === currentPage ? 'page' : undefined}
+        >
+          {num}
+        </a>
+      ))}
+    </div>
+
+    {currentPage < totalPages ? (
+      <a class="page-btn" href={pageUrl(currentPage + 1)} rel="next">
+        Selanjutnya <ChevronRight size={17} aria-hidden="true" />
+      </a>
+    ) : (
+      <span class="page-btn is-disabled" aria-disabled="true">
+        Selanjutnya <ChevronRight size={17} aria-hidden="true" />
+      </span>
+    )}
+  </nav>
+)}

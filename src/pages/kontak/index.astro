@@ -1,0 +1,16 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import HubHero from '../../components/HubHero.astro';
+import { MapPin, MessageCircle, Phone } from 'lucide';
+import { address, brand, mapUrl, whatsapp } from '../../content';
+import { portal, crumb } from '../../portal';
+---
+<Layout title="Alamat dan Kontak Magang di Cemorokandang Malang | magang.web.id" description="Hubungi magang.web.id untuk pengajuan magang atau PKL di Cemorokandang, Kedungkandang, Kota Malang, Jawa Timur 65138." crumbs={[crumb(portal.kontak)]} kind="ContactPage">
+  <HubHero eyebrow="KONTAK MAGANG" title="Hubungi tim di Malang." description="Untuk cek kuota, jadwal, atau berkas, sebutkan bidang, jenjang, dan periode yang ingin diajukan." icon={MapPin}>
+    <div class="actions"><a class="button button-lime" href={whatsapp()}><MessageCircle size={20} /> Chat WhatsApp</a><a class="button button-outline" href={'tel:'+brand.telephone}><Phone size={19} /> {brand.displayPhone}</a></div>
+  </HubHero>
+  <section class="wrap portal-section contact-panel">
+    <div><h2>Alamat tempat magang</h2><address>{address}</address><a class="text-link" href={mapUrl}><MapPin size={20} /> Buka di Google Maps</a></div>
+    <div><h2>Pengajuan sekolah dan kampus</h2><p>Sertakan nama institusi, jumlah peserta, jurusan, dan periode. Tanyakan ketersediaan sebelum menyepakati jadwal.</p><a class="text-link" href="/daftar/">Lihat Halaman Pengajuan</a></div>
+  </section>
+</Layout>
