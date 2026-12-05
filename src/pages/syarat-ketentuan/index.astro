@@ -1,0 +1,64 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { FileCheck2, MessageCircle } from 'lucide';
+import { brand, whatsapp } from '../../content';
+---
+<Layout
+  title="Syarat dan Ketentuan | magang.web.id"
+  description="Syarat dan ketentuan penggunaan portal informasi PKL dan magang magang.web.id di CV. Saudagar Kaya Abadi Malang."
+  crumbs={[['Syarat & Ketentuan', '/syarat-ketentuan/']]}
+>
+  <article class="wrap inner-page editorial">
+    <span class="eyebrow">SYARAT &amp; KETENTUAN</span>
+    <h1>Syarat dan Ketentuan</h1>
+    <p class="lede">
+      Dengan mengakses portal <strong>{brand.name}</strong> dan mengajukan program PKL atau magang di <strong>{brand.company}</strong> (bagian dari {brand.parentName}), Anda menyetujui ketentuan umum berikut.
+    </p>
+    <p class="byline">Terakhir diperbarui: 5 Desember 2026</p>
+
+    <section>
+      <h2>1. Cakupan Informasi Portal</h2>
+      <p>
+        Seluruh informasi mengenai divisi (Digital Marketing, DKV/Multimedia, dan Produksi), contoh proyek, rutinitas harian, serta panduan di situs ini disediakan sebagai rujukan bagi siswa SMK, mahasiswa, guru pembimbing, dan dosen. Ketersediaan kuota setiap periode tetap mengikuti konfirmasi resmi dari tim {brand.company}.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Pengajuan &amp; Konfirmasi Penempatan</h2>
+      <ul class="article-bullet-list">
+        <li>Pengisian formulir di halaman <a href="/daftar/">Daftar Magang</a> bertujuan untuk mengecek kuota dan menjadwalkan diskusi awal via WhatsApp, bukan merupakan surat penerimaan otomatis.</li>
+        <li>Penempatan resmi berlaku setelah jadwal, divisi, dan surat pengantar dari sekolah atau kampus dikonfirmasi oleh tim {brand.company}.</li>
+        <li>Program PKL dan magang di {brand.company} tidak memungut biaya pendaftaran.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Kerahasiaan Data &amp; Laporan Akademik</h2>
+      <p>
+        Selama menjalankan PKL atau magang, peserta wajib menjaga kerahasiaan data klien, harga internal, dokumen transaksi, dan aset operasional perusahaan. Penggunaan tangkapan layar atau studi kasus proyek untuk laporan sekolah/kampus maupun portofolio pribadi harus mendapat persetujuan pembimbing lapangan (atau menggunakan data simulasi/anonim sesuai arahan).
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Penggunaan Template &amp; Konten</h2>
+      <p>
+        Template berkas di halaman <a href="/dokumen-pkl/">Dokumen PKL</a> dapat diunduh dan disesuaikan secara gratis untuk kebutuhan administrasi PKL/magang siswa maupun mahasiswa. Dilarang menyalahgunakan nama, logo, atau identitas {brand.company} dan {brand.parentName} untuk kepentingan di luar izin tertulis.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Perubahan Ketentuan</h2>
+      <p>
+        {brand.company} dapat memperbarui isi informasi program maupun syarat dan ketentuan ini sewaktu-waktu menyesuaikan kebijakan operasional dan kalender penerimaan peserta.
+      </p>
+      <div class="actions" style="margin-top: 16px;">
+        <a class="button button-lime" href={whatsapp('Halo, saya ingin menanyakan ketentuan program PKL/magang di CV. Saudagar Kaya Abadi.')} target="_blank" rel="noopener">
+          <MessageCircle size={18} aria-hidden="true" /> Tanya Tim via WhatsApp
+        </a>
+        <a class="button button-outline" href="/privasi/">
+          <FileCheck2 size={18} aria-hidden="true" /> Lihat Kebijakan Privasi
+        </a>
+      </div>
+    </section>
+  </article>
+</Layout>

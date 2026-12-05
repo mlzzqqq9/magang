@@ -1,0 +1,68 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { ShieldCheck, MessageCircle } from 'lucide';
+import { address, brand, whatsapp } from '../../content';
+---
+<Layout
+  title="Kebijakan Privasi | magang.web.id"
+  description="Kebijakan privasi portal magang.web.id (CV. Saudagar Kaya Abadi, Malang) mengenai pengelolaan data pengajuan PKL dan magang."
+  crumbs={[['Kebijakan Privasi', '/privasi/']]}
+>
+  <article class="wrap inner-page editorial">
+    <span class="eyebrow">KEBIJAKAN PRIVASI</span>
+    <h1>Kebijakan Privasi</h1>
+    <p class="lede">
+      Halaman ini menjelaskan bagaimana <strong>{brand.name}</strong> yang dikelola oleh <strong>{brand.company}</strong> menangani informasi yang Anda kirimkan saat mengakses portal maupun mengajukan program PKL dan magang.
+    </p>
+    <p class="byline">Terakhir diperbarui: 5 Desember 2026</p>
+
+    <section>
+      <h2>1. Data yang Anda Kirimkan</h2>
+      <p>
+        Saat menggunakan formulir pengajuan di halaman <a href="/daftar/">Daftar Magang</a>, Anda dapat mengisi data seperti nama lengkap, jenjang pendidikan (SMK atau mahasiswa), asal sekolah atau kampus, jurusan, pilihan bidang, serta rencana periode magang.
+      </p>
+      <p>
+        Formulir pada situs ini dirancang untuk menyusun ringkasan pesan dan meneruskannya secara langsung ke layanan WhatsApp resmi {brand.company}. Situs ini tidak menyimpan data isian formulir tersebut ke dalam basis data server publik.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Tujuan Penggunaan Informasi</h2>
+      <p>Informasi yang Anda kirimkan melalui WhatsApp atau berkas pengajuan resmi digunakan semata-mata untuk:</p>
+      <ul class="article-bullet-list">
+        <li>Memeriksa ketersediaan kuota divisi sesuai jurusan dan rencana periode Anda.</li>
+        <li>Berkoordinasi dengan siswa, mahasiswa, guru pembimbing, atau koordinator kampus terkait administrasi PKL/magang.</li>
+        <li>Menyiapkan surat balasan, penjadwalan orientasi, penilaian, dan sertifikat penyelesaian program.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Kerahasiaan &amp; Berkas Administrasi</h2>
+      <p>
+        Berkas seperti CV, surat pengantar sekolah/kampus, maupun portofolio yang dikirimkan kepada tim pembimbing hanya digunakan untuk keperluan seleksi dan administrasi internal {brand.company}. Kami tidak menjual atau membagikan data pribadi peserta kepada pihak ketiga untuk tujuan komersial di luar kepentingan program PKL/magang.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Tautan Eksternal</h2>
+      <p>
+        Beberapa halaman dan artikel blog memuat tautan menuju situs eksternal (seperti Google Maps, WhatsApp, kanal karier perusahaan lain, atau laman resmi institusi pendidikan). Kebijakan privasi pada situs pihak ketiga tersebut berada di luar kendali kami.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Kontak &amp; Permintaan Penghapusan Data</h2>
+      <p>
+        Jika Anda memiliki pertanyaan terkait kebijakan privasi ini atau ingin meminta pembaruan/penghapusan data komunikasi yang pernah dikirimkan, silakan hubungi tim {brand.company} di {address} atau langsung melalui WhatsApp.
+      </p>
+      <div class="actions" style="margin-top: 16px;">
+        <a class="button button-lime" href={whatsapp('Halo, saya ingin bertanya mengenai Kebijakan Privasi di magang.web.id.')} target="_blank" rel="noopener">
+          <MessageCircle size={18} aria-hidden="true" /> Hubungi via WhatsApp
+        </a>
+        <a class="button button-outline" href="/syarat-ketentuan/">
+          <ShieldCheck size={18} aria-hidden="true" /> Baca Syarat &amp; Ketentuan
+        </a>
+      </div>
+    </section>
+  </article>
+</Layout>

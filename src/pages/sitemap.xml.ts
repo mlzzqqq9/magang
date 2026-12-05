@@ -16,6 +16,8 @@ export const GET: APIRoute = ({ site }) => {
       '/tempat-magang-malang/',
       '/panduan-peserta-luar-kota/',
       '/daftar/',
+      '/privasi/',
+      '/syarat-ketentuan/',
       ...Object.values(portal).map(({ path }) => path),
       ...blogPages,
       ...programs.map(({ slug }) => '/program/' + slug + '/'),
