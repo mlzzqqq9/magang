@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import HubHero from '../../components/HubHero.astro';
 import LinkCards from '../../components/LinkCards.astro';
 import { FolderKanban, CheckCircle2, ArrowUpRight } from 'lucide';
-import { brand, programs, teachingPortfolio } from '../../content';
+import { brand, programs, teachingPortfolio, whatsapp } from '../../content';
 import { projects, portal, crumb } from '../../portal';
 
 const cards = projects.map((p) => {
@@ -41,7 +41,7 @@ const cards = projects.map((p) => {
       {teachingPortfolio.map((item) => (
         <article class:list={['teaching-card', item.color]}>
           <div class="teaching-thumb">
-            <img src={item.image} alt={item.title} width="640" height="400" loading="lazy" />
+            <img src={item.image} alt={item.imageAlt} width="1200" height="750" loading="lazy" />
             <span class="teaching-stat">{item.stats}</span>
           </div>
           <div class="teaching-body">
@@ -77,7 +77,7 @@ const cards = projects.map((p) => {
     </div>
     <div class="actions">
       <a class="button button-lime" href="/daftar/">Daftar PKL / Magang <ArrowUpRight size={19} /></a>
-      <a class="button button-outline" href="/kontak/">Hubungi Kami</a>
+      <a class="button button-outline" href={whatsapp('Halo, saya ingin bertanya tentang kolaborasi seminar atau penempatan PKL/magang di CV. Saudagar Kaya Abadi.')} target="_blank" rel="noopener">Hubungi via WhatsApp</a>
     </div>
   </section>
 </Layout>

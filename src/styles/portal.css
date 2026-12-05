@@ -242,6 +242,9 @@
   gap: 44px;
   align-items: start;
 }
+.about-intro-grid > * {
+  min-width: 0;
+}
 .about-title {
   font-size: clamp(32px, 3.8vw, 50px);
   font-weight: 850;
@@ -1541,25 +1544,33 @@
 }
 
 @media (max-width: 760px) {
+  .mobile-swipe-hint {
+    display: block;
+    margin: 0 0 12px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--purple);
+  }
   .aesthetic-collage {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
     gap: 14px;
+    padding-bottom: 10px;
+    scrollbar-width: none;
   }
-  .collage-1,
-  .collage-2,
-  .collage-3,
-  .collage-4,
-  .collage-5,
-  .collage-6,
-  .collage-7,
-  .collage-8,
-  .collage-9 {
-    grid-column: span 1;
-    transform: none;
+  .aesthetic-collage::-webkit-scrollbar {
+    display: none;
   }
-  .collage-1,
-  .collage-9 {
-    grid-column: span 2;
+  .collage-card {
+    flex: 0 0 78%;
+    scroll-snap-align: start;
+    transform: none !important;
+  }
+  .collage-card .collage-media img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
   }
   .teaching-grid,
   .guide-division-grid,
@@ -1704,10 +1715,23 @@
 @media (max-width: 760px) {
   .program-photo-card {
     padding: 0 !important;
+    min-height: 0 !important;
   }
   .program-photo-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 14px;
+  }
+  .program-card-body {
+    padding: 14px 15px 16px;
+  }
+  .about-pills span {
+    font-size: 12.5px;
+    max-width: 100%;
+  }
+  .location-area {
+    font-size: 11px;
+    padding: 6px 12px;
+    text-align: center;
   }
 }
 @media (max-width: 600px) {
@@ -1802,24 +1826,81 @@
 }
 @media (max-width: 760px) {
   .routine-grid {
-    grid-template-columns: 1fr;
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 12px;
+    padding-bottom: 10px;
+    scrollbar-width: none;
+  }
+  .routine-grid::-webkit-scrollbar {
+    display: none;
+  }
+  .routine-card {
+    flex: 0 0 82%;
+    scroll-snap-align: start;
   }
 }
 
 
 /* =========================================================
-   TESTIMONI ALUMNI
+   TESTIMONI ALUMNI (SWIPEABLE CAROUSEL)
    ========================================================= */
+.mobile-swipe-hint {
+  display: none;
+}
 .testi-section {
   background: var(--white);
   border-bottom: 1px solid var(--line);
 }
-.testi-grid {
+.testi-head-right {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: flex-start;
+}
+.carousel-controls {
+  display: inline-flex;
+  gap: 8px;
+}
+.carousel-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 99px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  color: var(--ink);
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  place-items: center;
+  transition: background 0.18s ease, border-color 0.18s ease, opacity 0.18s ease, transform 0.18s ease;
+}
+.carousel-btn:hover:not(:disabled) {
+  background: var(--canvas);
+  border-color: var(--purple);
+  color: var(--purple);
+  transform: translateY(-1px);
+}
+.carousel-btn:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+}
+.testi-grid {
+  display: flex;
   gap: 18px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 12px;
+  scrollbar-width: none;
+}
+.testi-grid::-webkit-scrollbar {
+  display: none;
 }
 .testi-card {
+  flex: 0 0 calc((100% - 36px) / 3);
+  scroll-snap-align: start;
   display: flex;
   flex-direction: column;
   padding: 22px;
@@ -1839,6 +1920,7 @@
   justify-content: space-between;
   gap: 10px;
   margin-bottom: 12px;
+  flex-wrap: wrap;
 }
 .testi-role {
   padding: 4px 11px;
@@ -1884,6 +1966,7 @@
 }
 .testi-avatar {
   flex: 0 0 42px;
+  width: 42px;
   height: 42px;
   border-radius: 12px;
   display: grid;
@@ -1893,6 +1976,9 @@
   font-size: 14px;
   font-weight: 850;
 }
+.testi-author > div {
+  min-width: 0;
+}
 .testi-author strong {
   display: block;
   font-size: 14px;
@@ -1900,19 +1986,263 @@
   color: var(--ink);
   line-height: 1.3;
 }
-.testi-author span {
+.testi-author div span {
   display: block;
   font-size: 12.5px;
   color: var(--muted);
   margin-top: 2px;
 }
 @media (max-width: 1050px) {
-  .testi-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .testi-card {
+    flex: 0 0 calc((100% - 18px) / 2);
   }
 }
 @media (max-width: 640px) {
-  .testi-grid {
-    grid-template-columns: 1fr;
+  .testi-card {
+    flex: 0 0 85%;
+    padding: 18px;
+  }
+  .carousel-controls {
+    display: none;
+  }
+}
+
+
+/* =========================================================
+   BACK TO TOP BUTTON
+   ========================================================= */
+.back-to-top {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 40;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  border: 1px solid #ffffff2b;
+  background: var(--purple);
+  color: var(--lime);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 10px 24px #29155738;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s ease, background 0.18s ease;
+}
+.back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.back-to-top:hover {
+  background: var(--deep);
+  transform: translateY(-2px);
+}
+@media (max-width: 640px) {
+  .back-to-top {
+    right: 16px;
+    bottom: 16px;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+  }
+}
+
+
+/* =========================================================
+   CUSTOM AIRPLANE LANDING -> TAKEOFF POPUP PRELOADER
+   ========================================================= */
+.plane-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(28, 21, 51, 0.26);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: opacity 0.34s ease, visibility 0.34s ease;
+}
+.plane-loader.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.plane-loader-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: min(330px, 100%);
+  padding: 22px 26px 24px;
+  border-radius: 24px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  box-shadow: 0 24px 60px rgba(28, 21, 51, 0.22), 0 4px 16px rgba(88, 44, 233, 0.1);
+  transition: transform 0.32s ease, opacity 0.32s ease;
+}
+.plane-loader.is-hidden .plane-loader-inner {
+  transform: translateY(10px) scale(0.95);
+  opacity: 0;
+}
+.plane-stage {
+  position: relative;
+  width: 100%;
+  height: 112px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #f5f1ff 0%, #ffffff 100%);
+  border: 1px solid #ede7fb;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.plane-loader.is-takeoff .plane-stage {
+  overflow: visible;
+}
+.plane-cloud {
+  position: absolute;
+  height: 12px;
+  border-radius: 99px;
+  background: #d8c9f080;
+  animation: plane-cloud-drift 2.6s linear infinite;
+}
+.plane-cloud-1 {
+  width: 56px;
+  top: 22px;
+  right: -60px;
+}
+.plane-cloud-2 {
+  width: 38px;
+  top: 46px;
+  right: -40px;
+  animation-delay: 1.1s;
+  opacity: 0.65;
+}
+.plane-craft {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 18px;
+  color: var(--purple);
+  display: inline-flex;
+  align-items: center;
+  transform: translate(-18px, -22px) rotate(12deg);
+  animation: plane-landing-approach 0.72s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.plane-craft svg {
+  transform: rotate(45deg);
+  filter: drop-shadow(0 8px 14px #582ce936);
+}
+.plane-trail {
+  position: absolute;
+  right: 36px;
+  top: 50%;
+  width: 48px;
+  height: 4px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, transparent, var(--lime), var(--purple));
+  opacity: 0.75;
+  transform: translateY(-50%);
+}
+.plane-loader.is-takeoff .plane-craft {
+  animation: plane-takeoff-fly 0.58s cubic-bezier(0.45, 0, 0.2, 1) forwards;
+}
+.plane-runway {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 8px;
+  height: 6px;
+  border-radius: 99px;
+  background: #e5dcf7;
+  overflow: hidden;
+}
+.runway-dashes {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--purple) 0 18px,
+    transparent 18px 34px
+  );
+  opacity: 0.55;
+  animation: runway-scroll 0.65s linear infinite;
+}
+.plane-loader.is-takeoff .runway-dashes {
+  animation-duration: 0.25s;
+}
+.plane-brand {
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: 850;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+}
+.plane-brand span {
+  color: var(--purple);
+}
+.plane-status {
+  margin-top: 4px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+@keyframes plane-landing-approach {
+  0% {
+    transform: translate(-95px, -46px) rotate(14deg) scale(0.9);
+    opacity: 0.4;
+  }
+  65% {
+    transform: translate(-6px, 0px) rotate(4deg) scale(1);
+    opacity: 1;
+  }
+  82% {
+    transform: translate(2px, -3px) rotate(0deg) scale(1);
+  }
+  100% {
+    transform: translate(6px, 0px) rotate(0deg) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes plane-takeoff-fly {
+  0% {
+    transform: translate(6px, 0px) rotate(0deg) scale(1);
+    opacity: 1;
+  }
+  30% {
+    transform: translate(28px, -10px) rotate(-16deg) scale(1.04);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(220px, -135px) rotate(-26deg) scale(1.18);
+    opacity: 0;
+  }
+}
+
+@keyframes runway-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-34px);
+  }
+}
+
+@keyframes plane-cloud-drift {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-390px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plane-loader {
+    display: none;
   }
 }

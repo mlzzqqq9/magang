@@ -90,8 +90,8 @@ export const programs = [
     division: 'Divisi Digital Marketing (Website & Web App)',
     color: 'lilac',
     icon: CodeXml,
-    image: '/galeri/saka-21.webp',
-    imageAlt: 'Peserta PKL jurusan RPL sesi mentoring teknis dan code review di CV. Saudagar Kaya Abadi',
+    image: '/galeri/pkl-magang-jurusan-rpl-coding-website.webp',
+    imageAlt: 'Peserta PKL dan magang jurusan RPL sedang coding website di CV. Saudagar Kaya Abadi Malang',
     profile: 'Siswa SMK RPL atau PPLG',
     intro: 'Bangun dan rawat website katalog souvenir corporate, landing page promo, serta pengujian fitur antarmuka.',
     summary:
@@ -122,8 +122,8 @@ export const programs = [
     division: 'Divisi DKV / Multimedia',
     color: 'pink',
     icon: Palette,
-    image: '/galeri/saka-15.webp',
-    imageAlt: 'Peserta magang DKV sesi foto dan video produk souvenir di mini studio CV. Saudagar Kaya Abadi',
+    image: '/galeri/pkl-jurusan-dkv-foto-produk-studio.webp',
+    imageAlt: 'Peserta PKL jurusan DKV memotret produk souvenir gift box di mini studio CV. Saudagar Kaya Abadi Malang',
     profile: 'Siswa SMK atau mahasiswa DKV, Multimedia, dan Desain Grafis',
     intro: 'Produksi foto & video produk souvenir, konten media sosial, desain mockup custom, hingga katalog corporate.',
     summary:
@@ -154,8 +154,8 @@ export const programs = [
     division: 'Divisi Digital Marketing (SEO & Marketing)',
     color: 'yellow',
     icon: Megaphone,
-    image: '/galeri/saka-13.webp',
-    imageAlt: 'Peserta PKL BDP berdiskusi strategi Digital Marketing dan katalog souvenir di CV. Saudagar Kaya Abadi',
+    image: '/galeri/kursus-seo-riset-kata-kunci-pkl-bdp.webp',
+    imageAlt: 'Peserta PKL jurusan BDP mengikuti kelas riset kata kunci SEO dan Digital Marketing di Malang',
     profile: 'Siswa SMK BDP / Bisnis Digital atau mahasiswa Pemasaran & Manajemen',
     intro: 'Pelajari riset kata kunci, copywriting katalog souvenir, SEO artikel, dan strategi pemasaran digital B2B.',
     summary:
@@ -186,8 +186,8 @@ export const programs = [
     division: 'Divisi Digital Marketing (Web, SEO Teknis & Data)',
     color: 'mint',
     icon: Laptop,
-    image: '/galeri/saka-12.webp',
-    imageAlt: 'Mahasiswa magang Informatika mengerjakan proyek web dan data di studio CV. Saudagar Kaya Abadi',
+    image: '/galeri/pkl-jurusan-dkv-desain-grafis-malang.webp',
+    imageAlt: 'Mahasiswa magang Informatika dan DKV mengerjakan proyek web serta desain visual di Malang',
     profile: 'Mahasiswa Teknik Informatika, Sistem Informasi, dan bidang komputasi terkait',
     intro: 'Eksplorasi pengembangan sistem web, SEO teknis, analitik trafik, dan otomasi pengolahan data produk.',
     summary:
@@ -218,8 +218,8 @@ export const programs = [
     division: 'Divisi Digital Marketing & Dukungan Operasional IT',
     color: 'blue',
     icon: Network,
-    image: '/galeri/saka-28.webp',
-    imageAlt: 'Siswa PKL TKJ melakukan pemeriksaan teknis dan dokumentasi operasional di CV. Saudagar Kaya Abadi',
+    image: '/galeri/pkl-jurusan-tkj-dokumentasi-sistem-laporan.webp',
+    imageAlt: 'Siswa PKL jurusan TKJ menyusun dokumentasi sistem dan laporan operasional di CV. Saudagar Kaya Abadi Malang',
     profile: 'Siswa SMK TKJ atau TJKT',
     intro: 'Pelajari perawatan perangkat kerja & studio, manajemen jaringan kantor, hingga pengelolaan hosting dan domain.',
     summary:
@@ -250,8 +250,8 @@ export const programs = [
     division: 'Divisi Produksi & Administrasi Operasional',
     color: 'peach',
     icon: FolderOpen,
-    image: '/galeri/saka-1.webp',
-    imageAlt: 'Peserta PKL Perkantoran melakukan produksi, QC, dan packaging souvenir corporate',
+    image: '/galeri/pkl-produksi-hardbox-souvenir-malang.webp',
+    imageAlt: 'Siswa PKL jurusan DKV dan Perkantoran memproduksi hardbox souvenir corporate di Malang',
     profile: 'Siswa SMK MPLB / OTKP, Tata Niaga, atau mahasiswa Administrasi Bisnis',
     intro: 'Kelola alur administrasi order corporate, jadwal produksi souvenir, quality control (QC), hingga packaging.',
     summary:
@@ -281,15 +281,15 @@ export const programs = [
  * Foto-foto kenangan asli kegiatan PKL/magang dari pkldisaka.id/galeri/ (CV. Saudagar Kaya Abadi).
  */
 export const galleryPhotos = [
-  { src: '/galeri/saka-4.webp', alt: 'Momen pelepasan siswa PKL di CV. Saudagar Kaya Abadi', caption: 'Momen pelepasan siswa PKL', tag: 'Kelulusan', variant: 'wide' },
-  { src: '/galeri/saka-15.webp', alt: 'Sesi foto dan rekaman video produk di mini studio DKV', caption: 'Foto & video produk di mini studio', tag: 'DKV / Multimedia', variant: 'normal' },
-  { src: '/galeri/saka-21.webp', alt: 'Sesi mentoring teknis dan code review terstruktur', caption: 'Mentoring teknis & code review', tag: 'Mentoring', variant: 'normal' },
-  { src: '/galeri/saka-1.webp', alt: 'Produksi souvenir promosi dan merchandise corporate', caption: 'Produksi & packaging souvenir', tag: 'Divisi Produksi', variant: 'square' },
-  { src: '/galeri/saka-12.webp', alt: 'Aktivitas studio desain visual dan layout kampanye', caption: 'Aktivitas studio desain visual', tag: 'Desain Grafis', variant: 'wide' },
-  { src: '/galeri/saka-7.webp', alt: 'Pelepasan murid magang SMK NU dan SMKN 11 Malang', caption: 'Pelepasan SMK NU & SMKN 11 Malang', tag: 'Angkatan PKL', variant: 'normal' },
-  { src: '/galeri/saka-20.webp', alt: 'Praktik kolaboratif digital marketing dan marketplace UMKM', caption: 'Praktik kolaboratif Digital Marketing', tag: 'Digital Marketing', variant: 'normal' },
-  { src: '/galeri/saka-9.webp', alt: 'Kenang-kenangan perpisahan dari SMKN 1 Pasuruan', caption: 'Kenang-kenangan SMKN 1 Pasuruan', tag: 'Kenangan', variant: 'wide' },
-  { src: '/galeri/saka-24.webp', alt: 'Penyerahan berkas surat pengantar dan pendaftaran resmi PKL', caption: 'Penyerahan berkas & orientasi PKL', tag: 'Pendaftaran', variant: 'square' },
+  { src: '/galeri/pelepasan-sertifikat-pkl-malang.webp', alt: 'Pelepasan siswa PKL dan penyerahan sertifikat resmi di CV. Saudagar Kaya Abadi Malang', caption: 'Pelepasan & sertifikat resmi PKL', tag: 'Kelulusan', variant: 'wide' },
+  { src: '/galeri/pkl-jurusan-dkv-foto-produk-studio.webp', alt: 'Siswi PKL jurusan DKV memotret produk souvenir hardbox di mini studio Malang', caption: 'PKL jurusan DKV foto produk studio', tag: 'DKV / Multimedia', variant: 'normal' },
+  { src: '/galeri/pkl-magang-jurusan-rpl-coding-website.webp', alt: 'Siswa PKL dan magang jurusan RPL sedang coding website katalog di Malang', caption: 'PKL & magang jurusan RPL coding web', tag: 'RPL & Web', variant: 'normal' },
+  { src: '/galeri/pkl-produksi-hardbox-souvenir-malang.webp', alt: 'Siswa PKL jurusan DKV memproduksi hardbox dan packaging souvenir corporate di Malang', caption: 'PKL produksi hardbox & packaging', tag: 'Divisi Produksi', variant: 'square' },
+  { src: '/galeri/pkl-jurusan-dkv-desain-grafis-malang.webp', alt: 'Aktivitas PKL jurusan DKV desain grafis dan layout katalog produk di Malang', caption: 'PKL jurusan DKV desain grafis', tag: 'Desain Grafis', variant: 'wide' },
+  { src: '/galeri/pelepasan-pkl-smk-nu-smkn-11-malang.webp', alt: 'Pelepasan siswa PKL SMK NU dan SMKN 11 Malang di CV. Saudagar Kaya Abadi', caption: 'Pelepasan SMK NU & SMKN 11 Malang', tag: 'Angkatan PKL', variant: 'normal' },
+  { src: '/galeri/aktivitas-siswi-pkl-digital-marketing-malang.webp', alt: 'Aktivitas siswi PKL dan magang divisi Digital Marketing di CV. Saudagar Kaya Abadi Malang', caption: 'Kebersamaan siswi PKL & magang', tag: 'Digital Marketing', variant: 'normal' },
+  { src: '/galeri/pkl-smkn-1-pasuruan-di-malang.webp', alt: 'Siswa PKL SMKN 1 Pasuruan di kantor CV. Saudagar Kaya Abadi Malang', caption: 'Angkatan PKL SMKN 1 Pasuruan', tag: 'Kenangan', variant: 'wide' },
+  { src: '/galeri/pkl-jurusan-perkantoran-administrasi-order.webp', alt: 'Siswi PKL jurusan Perkantoran mengelola administrasi order dan invoice di Malang', caption: 'PKL Perkantoran administrasi order', tag: 'Administrasi', variant: 'square' },
 ];
 
 /**
@@ -300,7 +300,8 @@ export const teachingPortfolio = [
     id: 'pengajaran-pkl',
     badge: 'PENGAJARAN PKL & MAGANG',
     title: 'Mentoring Praktisi & Kurikulum Berbasis Proyek Nyata',
-    image: '/galeri/saka-21.webp',
+    image: '/portofolio/mentoring-peserta-pkl-dan-magang.webp',
+    imageAlt: 'Ilustrasi mentor membimbing dua peserta PKL dan magang menggunakan laptop di meja kerja',
     color: 'lilac',
     summary:
       'Setiap peserta PKL dan magang di CV. Saudagar Kaya Abadi tidak dibiarkan bekerja tanpa arah. Kami menerapkan sistem bimbingan terstruktur: onboarding materi dasar di minggu pertama, praktik proyek nyata bersama mentor divisi, hingga review mingguan.',
@@ -315,7 +316,8 @@ export const teachingPortfolio = [
     id: 'kursus-pelatihan',
     badge: 'KURSUS & KELAS INTERNAL',
     title: 'Kelas Skill Praktis: SEO, Website, Foto Produk & Desain',
-    image: '/galeri/saka-13.webp',
+    image: '/portofolio/pelatihan-skill-digital-peserta-pkl.webp',
+    imageAlt: 'Ilustrasi pelatihan internal skill digital SEO dan pengembangan website bersama peserta PKL',
     color: 'blue',
     summary:
       'Selain tugas harian, DUDI kami rutin menyelenggarakan sesi kursus dan pelatihan terarah agar peserta benar-benar pulang membawa keahlian yang siap dipakai di dunia industri maupun berwirausaha mandiri.',
@@ -330,7 +332,8 @@ export const teachingPortfolio = [
     id: 'seminar-workshop',
     badge: 'SEMINAR & WORKSHOP',
     title: 'Aktif Mengadakan Seminar di SMK, Kampus & Komunitas',
-    image: '/galeri/saka-6.webp',
+    image: '/portofolio/seminar-workshop-industri-kreatif.webp',
+    imageAlt: 'Ilustrasi pemateri menyampaikan materi seminar industri kreatif di depan siswa dan mahasiswa',
     color: 'pink',
     summary:
       'Tim CV. Saudagar Kaya Abadi (pkldisaka.id) secara aktif diundang dan mengadakan seminar, kuliah tamu, serta workshop industri kreatif untuk menjembatani kurikulum sekolah dengan kebutuhan dunia kerja nyata.',

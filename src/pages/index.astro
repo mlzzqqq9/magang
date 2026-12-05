@@ -13,6 +13,8 @@ import {
   Award,
   Star,
   Quote,
+  ChevronLeft,
+  ChevronRight,
 } from 'lucide';
 import {
   address,
@@ -171,6 +173,7 @@ import {
         </div>
         <p>Selain mengasah skill industri, peserta PKL dan magang dibiasakan dengan budaya kerja disiplin, dzikir pagi–petang, piket bersama, hingga pelaporan harian.</p>
       </header>
+      <p class="mobile-swipe-hint">Geser ke samping untuk melihat urutan aktivitas →</p>
       <ol class="routine-grid">
         {dailyRoutine.map((item) => (
           <li class="routine-card">
@@ -199,6 +202,7 @@ import {
         </div>
         <p>Cuplikan aktivitas harian anak PKL dan magang — dari briefing pagi, sesi studio foto produk, kelas SEO, hingga momen kelulusan.</p>
       </header>
+      <p class="mobile-swipe-hint">Geser ke samping untuk melihat foto kegiatan →</p>
       <div class="aesthetic-collage">
         {galleryPhotos.map((photo, idx) => (
           <figure class:list={['collage-card', `collage-${idx + 1}`, `variant-${photo.variant}`]}>
@@ -227,7 +231,7 @@ import {
         {teachingPortfolio.map((item) => (
           <article class:list={['teaching-card', item.color]}>
             <div class="teaching-thumb">
-              <img src={item.image} alt={item.title} width="640" height="400" loading="lazy" />
+              <img src={item.image} alt={item.imageAlt} width="1200" height="750" loading="lazy" />
               <span class="teaching-stat">{item.stats}</span>
             </div>
             <div class="teaching-body">
@@ -258,9 +262,20 @@ import {
           <span class="eyebrow">TESTIMONI ALUMNI</span>
           <h2>Kata mereka yang sudah<br class="desktop-break" /> <span>PKL &amp; magang di sini.</span></h2>
         </div>
-        <p>Cerita jujur alumni SMK dari Malang, Pasuruan, hingga Gresik tentang bimbingan mentor, proyek nyata, dan suasana kerja di {brand.company}.</p>
+        <div class="testi-head-right">
+          <p>Cerita jujur alumni SMK dari Malang, Pasuruan, hingga Gresik tentang bimbingan mentor, proyek nyata, dan suasana kerja di {brand.company}.</p>
+          <div class="carousel-controls" aria-label="Navigasi testimoni">
+            <button type="button" class="carousel-btn" id="testi-prev" aria-label="Testimoni sebelumnya">
+              <ChevronLeft size={20} aria-hidden="true" />
+            </button>
+            <button type="button" class="carousel-btn" id="testi-next" aria-label="Testimoni berikutnya">
+              <ChevronRight size={20} aria-hidden="true" />
+            </button>
+          </div>
+        </div>
       </header>
-      <div class="testi-grid">
+      <p class="mobile-swipe-hint">Geser ke samping untuk membaca testimoni lainnya →</p>
+      <div class="testi-grid" id="testi-track" tabindex="0" aria-label="Daftar testimoni alumni">
         {testimonials.map((t) => (
           <article class:list={['testi-card', t.color]}>
             <div class="testi-top">
@@ -334,9 +349,9 @@ import {
         <address>{address}</address>
         <div class="actions">
           <a class="button button-lime" href={mapUrl} target="_blank" rel="noopener"><MapPin size={20} /> Buka di Google Maps</a>
-          <a class="button button-outline" href={'tel:' + brand.telephone}>Telepon</a>
+          <a class="button button-outline" href={whatsapp()} target="_blank" rel="noopener"><MessageCircle size={19} /> Chat WhatsApp</a>
         </div>
-        <a class="text-link" href="/kontak/">Lihat Halaman Kontak &amp; Jam Operasional</a>
+        <a class="text-link" href={whatsapp()} target="_blank" rel="noopener">Hubungi via WhatsApp ({brand.displayPhone})</a>
       </div>
       <div class="location-art" aria-hidden="true">
         <span class="location-pin"><MapPin size={84} stroke-width={1.7} /></span>
@@ -345,3 +360,34 @@ import {
     </div>
   </section>
 </Layout>
+
+<script>
+  const track = document.querySelector<HTMLElement>('#testi-track');
+  const prevBtn = document.querySelector<HTMLButtonElement>('#testi-prev');
+  const nextBtn = document.querySelector<HTMLButtonElement>('#testi-next');
+
+  if (track && prevBtn && nextBtn) {
+    const getStep = () => {
+      const card = track.querySelector<HTMLElement>('.testi-card');
+      return card ? card.offsetWidth + 18 : 340;
+    };
+
+    const updateButtons = () => {
+      const maxScroll = track.scrollWidth - track.clientWidth;
+      prevBtn.disabled = track.scrollLeft <= 4;
+      nextBtn.disabled = track.scrollLeft >= maxScroll - 4;
+    };
+
+    prevBtn.addEventListener('click', () => {
+      track.scrollBy({ left: -getStep(), behavior: 'smooth' });
+    });
+
+    nextBtn.addEventListener('click', () => {
+      track.scrollBy({ left: getStep(), behavior: 'smooth' });
+    });
+
+    track.addEventListener('scroll', updateButtons, { passive: true });
+    window.addEventListener('resize', updateButtons);
+    updateButtons();
+  }
+</script>

@@ -2,8 +2,8 @@
 import '@fontsource-variable/plus-jakarta-sans';
 import '../styles/site.css';
 import '../styles/portal.css';
-import { ArrowUpRight, Menu, MapPin, Phone, Clock, ExternalLink } from 'lucide';
-import { address, brand, mapUrl, programs } from '../content';
+import { ArrowUp, ArrowUpRight, Menu, MapPin, Phone, Clock, ExternalLink, Plane } from 'lucide';
+import { address, brand, mapUrl, programs, whatsapp } from '../content';
 import { portal } from '../portal';
 
 const {
@@ -17,6 +17,8 @@ const {
   ogImage = '/ruang-magang.webp',
   ogImageAlt = 'Program Magang dan PKL di CV. Saudagar Kaya Abadi Malang',
   faqSchema = [],
+  datePublished = '2026-11-01T08:00:00+07:00',
+  dateModified = '2026-12-05T08:00:00+07:00',
 } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -44,6 +46,8 @@ const page = {
         publisher: { '@id': organization },
         headline,
         image,
+        datePublished,
+        dateModified,
         mainEntityOfPage: { '@type': 'WebPage', '@id': canonical.href },
       }
     : {}),
@@ -52,10 +56,12 @@ const page = {
 
 const graph = [
   {
-    '@type': 'Organization',
+    '@type': ['Organization', 'LocalBusiness'],
     '@id': organization,
     name: brand.company,
     alternateName: [brand.name, brand.parentName],
+    description:
+      'CV. Saudagar Kaya Abadi (bagian dari pkldisaka.id), perusahaan penyedia souvenir corporate dan tempat PKL siswa SMK serta magang mahasiswa di Kota Malang.',
     url: root,
     sameAs: [brand.parentUrl],
     parentOrganization: {
@@ -65,7 +71,25 @@ const graph = [
       url: brand.parentUrl,
     },
     logo: new URL('/logo.svg', origin).href,
+    image: new URL('/ruang-magang.webp', origin).href,
     telephone: brand.telephone,
+    priceRange: 'Gratis',
+    hasMap: mapUrl,
+    openingHoursSpecification: [
+      {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+        opens: '08:00',
+        closes: '16:00',
+      },
+    ],
+    contactPoint: {
+      '@type': 'ContactPoint',
+      telephone: brand.telephone,
+      contactType: 'customer service',
+      areaServed: 'ID',
+      availableLanguage: 'Indonesian',
+    },
     address: {
       '@type': 'PostalAddress',
       streetAddress: brand.street + ', ' + brand.district,
@@ -75,7 +99,7 @@ const graph = [
       addressCountry: 'ID',
     },
   },
-  { '@type': 'Person', '@id': person, name: brand.author, worksFor: { '@id': organization } },
+  { '@type': 'Person', '@id': person, name: brand.author, url: root, worksFor: { '@id': organization } },
   {
     '@type': 'WebSite',
     '@id': website,
@@ -126,9 +150,15 @@ const graph = [
     : []),
 ];
 
-const nav = [portal.program, portal.portofolio, portal.panduan, portal.blog, portal.kontak];
+const nav = [
+  portal.program,
+  portal.portofolio,
+  portal.panduan,
+  portal.blog,
+  { path: whatsapp(), label: 'Kontak', external: true },
+];
 const current = (path: string) =>
-  Astro.url.pathname === path ? 'page' : Astro.url.pathname.startsWith(path) ? 'location' : undefined;
+  path.startsWith('http') ? undefined : Astro.url.pathname === path ? 'page' : Astro.url.pathname.startsWith(path) ? 'location' : undefined;
 ---
 <!doctype html>
 <html lang="id">
@@ -157,17 +187,41 @@ const current = (path: string) =>
   <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')} />
 </head>
 <body>
+  <div id="page-loader" class="plane-loader" role="status" aria-live="polite" aria-label="Memuat halaman">
+    <div class="plane-loader-inner">
+      <div class="plane-stage" aria-hidden="true">
+        <span class="plane-cloud plane-cloud-1"></span>
+        <span class="plane-cloud plane-cloud-2"></span>
+        <div class="plane-craft">
+          <span class="plane-trail"></span>
+          <Plane size={42} stroke-width={2} />
+        </div>
+        <div class="plane-runway">
+          <span class="runway-dashes"></span>
+        </div>
+      </div>
+      <div class="plane-brand">magang<span>.web.id</span></div>
+      <p class="plane-status">Mempersiapkan landasan...</p>
+    </div>
+  </div>
   <a class="skip" href="#main">Lewati ke konten</a>
   <header class="header">
     <div class="wrap header-inner">
       <a class="wordmark" href="/" aria-label="magang.web.id, beranda"><img src="/logo.svg" width="40" height="40" alt="" /> <span>magang<span class="wordmark-accent">.web.id</span></span></a>
       <nav class="desktop-nav" aria-label="Navigasi utama">
-        {nav.map(({ label, path }) => <a href={path} aria-current={current(path)}>{label}</a>)}
+        {nav.map(({ label, path, external }) => (
+          <a href={path} aria-current={current(path)} target={external ? '_blank' : undefined} rel={external ? 'noopener' : undefined}>{label}</a>
+        ))}
       </nav>
       <a class="button button-purple header-cta" href="/daftar/">Daftar Magang <ArrowUpRight size={19} /></a>
       <details class="mobile-nav">
         <summary aria-label="Buka menu"><Menu size={24} /></summary>
-        <nav aria-label="Navigasi seluler">{nav.map(({ label, path }) => <a href={path} aria-current={current(path)}>{label}</a>)}<a href="/daftar/">Daftar Magang</a></nav>
+        <nav aria-label="Navigasi seluler">
+          {nav.map(({ label, path, external }) => (
+            <a href={path} aria-current={current(path)} target={external ? '_blank' : undefined} rel={external ? 'noopener' : undefined}>{label}</a>
+          ))}
+          <a href="/daftar/">Daftar Magang</a>
+        </nav>
       </details>
     </div>
   </header>
@@ -175,9 +229,7 @@ const current = (path: string) =>
     {crumbs.length > 0 && <nav class="wrap breadcrumbs" aria-label="Breadcrumb"><a href="/">Beranda</a>{crumbs.map(([name, path], i) => <><span aria-hidden="true">/</span>{i === crumbs.length - 1 ? <span aria-current="page">{name}</span> : <a href={path}>{name}</a>}</>)}</nav>}
     <slot />
   </main>
-  <footer class="footer" itemscope itemtype="https://schema.org/Organization">
-    <meta itemprop="name" content={brand.company} />
-    <meta itemprop="url" content={root} />
+  <footer class="footer">
     <div class="wrap footer-grid footer-grid-seo">
       <div class="footer-brand">
         <a class="wordmark" href="/"><img src="/logo.svg" width="40" height="40" alt="Logo magang.web.id" /><span>magang<span class="wordmark-accent">.web.id</span></span></a>
@@ -217,18 +269,18 @@ const current = (path: string) =>
       <div class="footer-contact">
         <h2>Lokasi &amp; Kontak DUDI</h2>
         <p class="footer-company-name"><strong>{brand.company}</strong></p>
-        <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+        <address>
           <MapPin size={17} aria-hidden="true" />
           <span>
-            <span itemprop="streetAddress">{brand.street}, {brand.district}</span>, <span itemprop="addressLocality">{brand.city}</span>, <span itemprop="addressRegion">{brand.region}</span> <span itemprop="postalCode">{brand.postalCode}</span>
+            {brand.street}, {brand.district}, {brand.city}, {brand.region} {brand.postalCode}
           </span>
         </address>
-        <a href={'tel:' + brand.telephone} itemprop="telephone"><Phone size={16} aria-hidden="true" /> {brand.displayPhone}</a>
+        <a href={whatsapp()} target="_blank" rel="noopener"><Phone size={16} aria-hidden="true" /> {brand.displayPhone}</a>
         <p class="footer-hours"><Clock size={16} aria-hidden="true" /> {brand.hours}</p>
         <div class="footer-contact-links">
           <a href={mapUrl} target="_blank" rel="noopener">Google Maps</a>
           <span aria-hidden="true">·</span>
-          <a href="/kontak/">Kontak</a>
+          <a href={whatsapp()} target="_blank" rel="noopener">Kontak WA</a>
           <span aria-hidden="true">·</span>
           <a href="/daftar/">Daftar PKL</a>
         </div>
@@ -240,6 +292,15 @@ const current = (path: string) =>
       <span>Disusun oleh <strong>{brand.author}</strong> · <a href="/sitemap.xml">Sitemap</a></span>
     </div>
   </footer>
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Kembali ke atas"
+    title="Kembali ke atas"
+  >
+    <ArrowUp size={20} stroke-width={2.4} aria-hidden="true" />
+  </button>
   <script>
     const mobileMenu = document.querySelector<HTMLDetailsElement>('.mobile-nav');
     mobileMenu?.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => { mobileMenu.open = false; }));
@@ -249,6 +310,55 @@ const current = (path: string) =>
         mobileMenu.querySelector('summary')?.focus();
       }
     });
+
+    const backToTop = document.querySelector<HTMLButtonElement>('#back-to-top');
+    if (backToTop) {
+      const toggleBackToTop = () => {
+        backToTop.classList.toggle('is-visible', window.scrollY > 320);
+      };
+      window.addEventListener('scroll', toggleBackToTop, { passive: true });
+      toggleBackToTop();
+      backToTop.addEventListener('click', () => {
+        const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+      });
+    }
+
+    const loader = document.querySelector<HTMLElement>('#page-loader');
+    if (loader) {
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const statusEl = loader.querySelector<HTMLElement>('.plane-status');
+      let dismissed = false;
+
+      const finishLoader = () => {
+        if (dismissed) return;
+        dismissed = true;
+        if (reduced) {
+          loader.classList.add('is-hidden');
+          loader.setAttribute('aria-hidden', 'true');
+          return;
+        }
+        if (statusEl) statusEl.textContent = 'Lepas landas...';
+        loader.classList.add('is-takeoff');
+        window.setTimeout(() => {
+          loader.classList.add('is-hidden');
+          loader.setAttribute('aria-hidden', 'true');
+        }, 560);
+      };
+
+      if (reduced) {
+        finishLoader();
+      } else {
+        const minDisplay = new Promise((r) => window.setTimeout(r, 650));
+        const pageLoaded =
+          document.readyState === 'complete'
+            ? Promise.resolve()
+            : new Promise((r) => window.addEventListener('load', r, { once: true }));
+        const maxWait = new Promise((r) => window.setTimeout(r, 1500));
+
+        Promise.race([Promise.all([minDisplay, pageLoaded]), maxWait]).then(finishLoader);
+      }
+    }
   </script>
 </body>
 </html>

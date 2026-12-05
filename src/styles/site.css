@@ -20,9 +20,11 @@
 }
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 body {
   margin: 0;
+  overflow-x: clip;
 }
 img {
   display: block;
@@ -754,6 +756,7 @@ summary::-webkit-details-marker {
     right: 18px;
     top: 58px;
     min-width: 175px;
+    max-width: calc(100vw - 36px);
     display: grid;
     gap: 2px;
     background: white;
@@ -858,6 +861,13 @@ summary::-webkit-details-marker {
   }
 }
 @media (max-width: 430px) {
+  .hero-location {
+    font-size: 11px;
+    padding: 7px 11px;
+    letter-spacing: 0.05em;
+    max-width: 100%;
+    flex-wrap: wrap;
+  }
   .actions {
     gap: 8px;
   }
