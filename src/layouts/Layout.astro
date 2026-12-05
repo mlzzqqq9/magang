@@ -19,6 +19,7 @@ const {
   faqSchema = [],
   datePublished = '2026-11-01T08:00:00+07:00',
   dateModified = '2026-12-05T08:00:00+07:00',
+  customGraph = null,
 } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -54,7 +55,7 @@ const page = {
   ...(items.length ? { mainEntity: { '@id': itemListId } } : {}),
 };
 
-const graph = [
+const baseOrgNodes = [
   {
     '@type': ['Organization', 'LocalBusiness'],
     '@id': organization,
@@ -108,47 +109,53 @@ const graph = [
     publisher: { '@id': organization },
     inLanguage: 'id-ID',
   },
-  page,
-  ...(items.length
-    ? [
-        {
-          '@type': 'ItemList',
-          '@id': itemListId,
-          itemListElement: items.map(({ title, path }: { title: string; path: string }, index: number) => ({
-            '@type': 'ListItem',
-            position: index + 1,
-            name: title,
-            url: new URL(path, origin).href,
-          })),
-        },
-      ]
-    : []),
-  ...(crumbs.length
-    ? [
-        {
-          '@type': 'BreadcrumbList',
-          itemListElement: [['Beranda', '/'], ...crumbs].map(([name, path], i) => ({
-            '@type': 'ListItem',
-            position: i + 1,
-            name,
-            item: new URL(path, origin).href,
-          })),
-        },
-      ]
-    : []),
-  ...(faqSchema.length
-    ? [
-        {
-          '@type': 'FAQPage',
-          mainEntity: faqSchema.map(([q, a]: [string, string]) => ({
-            '@type': 'Question',
-            name: q,
-            acceptedAnswer: { '@type': 'Answer', text: a },
-          })),
-        },
-      ]
-    : []),
 ];
+
+const graph = customGraph
+  ? [...baseOrgNodes, ...customGraph]
+  : [
+      ...baseOrgNodes,
+      page,
+      ...(items.length
+        ? [
+            {
+              '@type': 'ItemList',
+              '@id': itemListId,
+              itemListElement: items.map(({ title, path }: { title: string; path: string }, index: number) => ({
+                '@type': 'ListItem',
+                position: index + 1,
+                name: title,
+                url: new URL(path, origin).href,
+              })),
+            },
+          ]
+        : []),
+      ...(crumbs.length
+        ? [
+            {
+              '@type': 'BreadcrumbList',
+              itemListElement: [['Beranda', '/'], ...crumbs].map(([name, path], i) => ({
+                '@type': 'ListItem',
+                position: i + 1,
+                name,
+                item: new URL(path, origin).href,
+              })),
+            },
+          ]
+        : []),
+      ...(faqSchema.length
+        ? [
+            {
+              '@type': 'FAQPage',
+              mainEntity: faqSchema.map(([q, a]: [string, string]) => ({
+                '@type': 'Question',
+                name: q,
+                acceptedAnswer: { '@type': 'Answer', text: a },
+              })),
+            },
+          ]
+        : []),
+    ];
 
 const nav = [
   portal.program,

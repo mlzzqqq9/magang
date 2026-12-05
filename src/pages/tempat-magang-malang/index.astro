@@ -1,0 +1,501 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { ArrowUpRight, ListOrdered, MessageCircle, Plus, MapPin, Calendar } from 'lucide';
+import { brand, whatsapp } from '../../content';
+import { articles } from '../../portal';
+
+const pageUrl = 'https://magang.web.id/tempat-magang-malang/';
+const pageTitle = 'Magang Mahasiswa Malang | Program dan Cara Daftar Saka';
+const pageH1 = 'Tempat Magang Mahasiswa di Malang bersama Saka';
+const pageDesc =
+  'Cari tempat magang mahasiswa di Malang? Lihat bidang, contoh proyek, syarat kampus, dan lokasi Saka di Cemorokandang. Ajukan bidang dan cek kuota via WhatsApp.';
+
+const tocItems = [
+  ['pekerjaan-mahasiswa', 'Apa yang dikerjakan mahasiswa selama magang?'],
+  ['pilihan-bidang', 'Bidang magang apa yang sesuai dengan jurusanmu?'],
+  ['syarat-dan-periode', 'Apa yang perlu dikonfirmasi sebelum mengajukan magang?'],
+  ['contoh-hasil-proyek', 'Seperti apa hasil proyek yang bisa dilaporkan?'],
+  ['cara-daftar', 'Bagaimana cara daftar magang mahasiswa di Saka?'],
+  ['panduan-terkait', 'Bacaan untuk merencanakan magang'],
+  ['pertanyaan', 'Pertanyaan calon peserta'],
+  ['ajukan-periode', 'Siap mengajukan periode magang?'],
+];
+
+const faqs: [string, string][] = [
+  [
+    'Apakah mahasiswa luar Malang bisa mengajukan magang?',
+    'Mahasiswa dari luar Malang dapat mengajukan bidang dan periode melalui formulir Saka. Pastikan jadwal kehadiran, rencana akomodasi, dan waktu perjalanan sesuai dengan periode yang disetujui.',
+  ],
+  [
+    'Apakah semua bidang menerima mahasiswa setiap bulan?',
+    'Ketersediaan setiap bidang perlu dikonfirmasi ke tim Saka. Kirim tanggal mulai, target durasi, jurusan, dan bidang pilihan ketika mengecek kuota agar tim dapat menilai periode yang kamu butuhkan.',
+  ],
+  [
+    'Apakah saya harus punya portofolio sebelum mengajukan magang?',
+    'Form pengajuan menyarankan portofolio jika relevan. Untuk bidang seperti web atau desain, contoh tugas kuliah dengan penjelasan kontribusimu dapat memberi gambaran awal tentang keterampilan yang ingin kamu kembangkan.',
+  ],
+  [
+    'Apakah surat penerimaan akan langsung terbit setelah mengisi formulir?',
+    'Formulir menyiapkan pesan WhatsApp untuk mengecek kuota dan jadwal. Tanyakan prosedur surat penerimaan kepada tim setelah periode dan dokumen pengajuan dibahas.',
+  ],
+  [
+    'Apakah bisa memakai proyek magang untuk laporan kampus?',
+    'Penggunaan hasil proyek untuk laporan kampus perlu persetujuan perusahaan dan dosen pembimbing. Sepakati bentuk dokumentasi sejak awal, terutama jika proyek bersinggungan dengan data pelanggan atau dokumen operasional.',
+  ],
+];
+
+const customGraph = [
+  {
+    '@type': 'WebPage',
+    '@id': `${pageUrl}#webpage`,
+    url: pageUrl,
+    name: pageH1,
+    description: pageDesc,
+    inLanguage: 'id-ID',
+    isPartOf: { '@id': 'https://magang.web.id/#website' },
+    publisher: { '@id': 'https://magang.web.id/#organization' },
+    breadcrumb: { '@id': `${pageUrl}#breadcrumb` },
+    relatedLink: [
+      'https://magang.web.id/daftar/',
+      'https://magang.web.id/',
+      'https://magang.web.id/program/informatika/',
+      'https://magang.web.id/program/rpl/',
+      'https://magang.web.id/program/dkv/',
+      'https://magang.web.id/program/bdp/',
+      'https://magang.web.id/program/tkj/',
+      'https://magang.web.id/program/perkantoran/',
+      'https://magang.web.id/portofolio/',
+      'https://magang.web.id/blog/perusahaan-yang-menerima-magang-mahasiswa-di-malang/',
+      'https://magang.web.id/blog/cara-mulai-magang-mahasiswa-di-malang/',
+      'https://magang.web.id/blog/tempat-magang-di-malang-jurusan-akuntansi/',
+    ],
+    hasPart: tocItems.map(([id]) => ({ '@id': `${pageUrl}#${id}` })),
+    mainEntity: { '@id': `${pageUrl}#program` },
+  },
+  {
+    '@type': 'BreadcrumbList',
+    '@id': `${pageUrl}#breadcrumb`,
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Beranda', item: 'https://magang.web.id/' },
+      { '@type': 'ListItem', position: 2, name: pageH1, item: pageUrl },
+    ],
+  },
+  {
+    '@type': 'Service',
+    '@id': `${pageUrl}#program`,
+    name: 'Program Magang Mahasiswa CV. Saudagar Kaya Abadi',
+    serviceType: 'Program magang mahasiswa',
+    provider: { '@id': 'https://magang.web.id/#organization' },
+    areaServed: { '@type': 'City', name: 'Kota Malang' },
+    availableChannel: {
+      '@type': 'ServiceChannel',
+      serviceUrl: 'https://magang.web.id/daftar/',
+      serviceLocation: {
+        '@type': 'Place',
+        name: 'Kantor CV. Saudagar Kaya Abadi',
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: 'Jl. Band. Palmerah, Cemorokandang, Kedungkandang',
+          addressLocality: 'Kota Malang',
+          addressRegion: 'Jawa Timur',
+          postalCode: '65138',
+          addressCountry: 'ID',
+        },
+      },
+    },
+  },
+  {
+    '@type': 'WebPageElement',
+    '@id': `${pageUrl}#pekerjaan-mahasiswa`,
+    url: `${pageUrl}#pekerjaan-mahasiswa`,
+    name: 'Apa yang dikerjakan mahasiswa selama magang?',
+    description:
+      'Peserta magang mahasiswa di Saka dapat terlibat dalam proyek web, produksi konten visual, atau operasional pesanan sesuai bidang yang disepakati sebelum penempatan.',
+    isPartOf: { '@id': `${pageUrl}#webpage` },
+  },
+  {
+    '@type': 'WebPageElement',
+    '@id': `${pageUrl}#pilihan-bidang`,
+    url: `${pageUrl}#pilihan-bidang`,
+    name: 'Bidang magang apa yang sesuai dengan jurusanmu?',
+    description:
+      'Pilihan bidang magang di Saka mencakup kerja web dan data, visual, pemasaran, dukungan teknologi, serta administrasi produksi. Cocokkan pekerjaan dengan target kampus.',
+    isPartOf: { '@id': `${pageUrl}#webpage` },
+  },
+  {
+    '@type': 'WebPageElement',
+    '@id': `${pageUrl}#syarat-dan-periode`,
+    url: `${pageUrl}#syarat-dan-periode`,
+    name: 'Apa yang perlu dikonfirmasi sebelum mengajukan magang?',
+    description:
+      'Untuk mengajukan magang mahasiswa di Cemorokandang, siapkan tanggal mulai dan selesai, target jam kampus, pilihan bidang, CV, serta tenggat administrasi sebelum mendaftar.',
+    isPartOf: { '@id': `${pageUrl}#webpage` },
+  },
+  {
+    '@type': 'WebPageElement',
+    '@id': `${pageUrl}#contoh-hasil-proyek`,
+    url: `${pageUrl}#contoh-hasil-proyek`,
+    name: 'Seperti apa hasil proyek yang bisa dilaporkan?',
+    description:
+      'Hasil magang mahasiswa di Saka dapat berupa dokumentasi fitur web, aset visual, atau perbaikan proses kerja sesuai proyek dan izin penggunaan dari perusahaan.',
+    isPartOf: { '@id': `${pageUrl}#webpage` },
+  },
+  {
+    '@type': 'WebPageElement',
+    '@id': `${pageUrl}#cara-daftar`,
+    url: `${pageUrl}#cara-daftar`,
+    name: 'Bagaimana cara daftar magang mahasiswa di Saka?',
+    description:
+      'Ajukan magang mahasiswa di Saka melalui formulir yang menyiapkan pesan WhatsApp. Tim menggunakan informasi bidang, jurusan, dan tanggal untuk mengecek kesesuaian jadwal.',
+    isPartOf: { '@id': `${pageUrl}#webpage` },
+  },
+  {
+    '@type': 'WebPageElement',
+    '@id': `${pageUrl}#panduan-terkait`,
+    url: `${pageUrl}#panduan-terkait`,
+    name: 'Bacaan untuk merencanakan magang',
+    description:
+      'Mahasiswa Malang bisa menyiapkan pilihan cadangan, mengurutkan dokumen pengajuan, dan menilai kecocokan pekerjaan dengan panduan perusahaan, langkah pendaftaran, serta referensi khusus jurusan.',
+    isPartOf: { '@id': `${pageUrl}#webpage` },
+  },
+  {
+    '@type': 'FAQPage',
+    '@id': `${pageUrl}#pertanyaan`,
+    url: `${pageUrl}#pertanyaan`,
+    name: 'Pertanyaan calon peserta',
+    description:
+      'Calon peserta magang di Saka perlu mengonfirmasi kuota, durasi, dokumen kampus, dan penggunaan hasil proyek sesuai peraturan program studi serta kesepakatan penempatan.',
+    isPartOf: { '@id': `${pageUrl}#webpage` },
+    inLanguage: 'id-ID',
+    mainEntity: faqs.map(([q, a]) => ({
+      '@type': 'Question',
+      name: q,
+      acceptedAnswer: { '@type': 'Answer', text: a },
+    })),
+  },
+  {
+    '@type': 'WebPageElement',
+    '@id': `${pageUrl}#ajukan-periode`,
+    url: `${pageUrl}#ajukan-periode`,
+    name: 'Siap mengajukan periode magang?',
+    description:
+      'Untuk mengajukan magang mahasiswa di Saka, pilih satu bidang yang sesuai, siapkan periode dari kampus, lalu kirim rencana melalui halaman pendaftaran resmi.',
+    isPartOf: { '@id': `${pageUrl}#webpage` },
+  },
+];
+---
+<Layout
+  title={pageTitle}
+  headline={pageH1}
+  description={pageDesc}
+  ogImage="/ruang-magang.webp"
+  ogImageAlt="Mahasiswa dan pembimbing meninjau pekerjaan di kantor Saka Cemorokandang"
+  customGraph={customGraph}
+  crumbs={[[pageH1, '/tempat-magang-malang/']]}
+>
+  <div class="wrap article-shell">
+    <header class="article-header">
+      <span class="article-cat-pill">MAGANG MAHASISWA · MALANG</span>
+      <h1>{pageH1}</h1>
+      <p class="article-meta-desc">
+        Program magang mahasiswa di Malang bersama CV. Saudagar Kaya Abadi berlangsung di Cemorokandang. Ajukan bidang dan periode sesuai jurusan, target proyek, serta ketentuan kampus.
+      </p>
+      <div class="article-meta-row">
+        <span><MapPin size={15} aria-hidden="true" /> Cemorokandang, Kota Malang</span>
+        <span><Calendar size={15} aria-hidden="true" /> Diperbarui 5 Desember 2026</span>
+        <span class="meta-org">{brand.company} · {brand.parentName}</span>
+      </div>
+      <div class="actions pillar-header-actions">
+        <a class="button button-lime" href="/daftar/">Cek kuota dan ajukan periode magang <ArrowUpRight size={19} /></a>
+        <a class="button button-outline" href="#pilihan-bidang">Lihat pilihan bidang</a>
+      </div>
+    </header>
+
+    <figure class="article-cover">
+      <img
+        src="/ruang-magang.webp"
+        alt="Mahasiswa dan pembimbing meninjau pekerjaan di kantor Saka Cemorokandang"
+        width="1250"
+        height="938"
+        fetchpriority="high"
+      />
+      <figcaption>Mahasiswa dan pembimbing meninjau pekerjaan di kantor Saka Cemorokandang — {brand.name}</figcaption>
+    </figure>
+
+    <div class="article-layout">
+      <article class="article-main editorial">
+        <section class="summary-box" aria-label="Ringkasan">
+          <div class="summary-label">RINGKASAN</div>
+          <ul class="summary-list">
+            <li>Program Saka berlokasi di Cemorokandang, Kecamatan Kedungkandang, Kota Malang.</li>
+            <li>Saka memiliki tiga divisi inti, yaitu Digital Marketing, DKV atau Multimedia, dan Produksi.</li>
+            <li>Mahasiswa dapat meninjau enam halaman bidang. Penempatan mengikuti kesesuaian jurusan, kebutuhan proyek, dan konfirmasi tim.</li>
+            <li>Siapkan jadwal kampus, CV, dan surat pengantar. Sertakan portofolio jika mendukung bidang pilihan.</li>
+          </ul>
+        </section>
+
+        <details class="toc-box toc-inline" open>
+          <summary><ListOrdered size={18} aria-hidden="true" /> Daftar Isi</summary>
+          <ol>
+            {tocItems.map(([id, label]) => (
+              <li><a href={'#' + id}>{label}</a></li>
+            ))}
+          </ol>
+        </details>
+
+        <section id="pekerjaan-mahasiswa" class="article-section">
+          <h2>Apa yang dikerjakan mahasiswa selama magang?</h2>
+          <p>
+            Peserta magang mahasiswa di Saka dapat terlibat dalam proyek web, produksi konten visual, atau operasional pesanan sesuai bidang yang disepakati sebelum penempatan.
+          </p>
+          <p>
+            CV. Saudagar Kaya Abadi bergerak di bidang souvenir dan merchandise corporate. Kegiatan magang berangkat dari kebutuhan bisnis sehari-hari. Tim web mengelola katalog dan halaman produk, tim kreatif menyiapkan aset visual, dan tim operasional menangani pekerjaan dari persiapan pesanan hingga pengemasan. Mahasiswa bisa memakai gambaran ini untuk memilih jenis pekerjaan yang sesuai dengan capaian mata kuliah.
+          </p>
+          <p>
+            Magang memberi mahasiswa kesempatan mengerjakan tugas dengan target, pembimbing, dan hasil yang dapat ditinjau. Misalnya, mahasiswa Sistem Informasi dapat mengusulkan perbaikan alur data katalog, lalu mendokumentasikan masalah awal, rancangan perubahan, dan hasil pengujian. Lingkupnya perlu dibahas dengan tim sebelum mulai, terutama jika hasil tersebut akan dipakai untuk memenuhi penilaian kampus.
+          </p>
+          <p>
+            Sebagai gambaran struktur program, situs Saka menampilkan tiga divisi inti dan enam pilihan bidang per 5 Desember 2026. Jumlah tersebut menggambarkan cakupan program. Ketersediaan peserta pada setiap periode mengikuti konfirmasi dari tim. <a href="/">Profil dan divisi Saka</a>
+          </p>
+        </section>
+
+        <section id="pilihan-bidang" class="article-section">
+          <h2>Bidang magang apa yang sesuai dengan jurusanmu?</h2>
+          <p>
+            Pilihan bidang magang di Saka mencakup kerja web dan data, visual, pemasaran, dukungan teknologi, serta administrasi produksi. Cocokkan pekerjaan dengan target kampus.
+          </p>
+          <div class="article-table-wrap">
+            <table class="article-table">
+              <thead>
+                <tr>
+                  <th>Minat atau latar studi</th>
+                  <th>Contoh fokus proyek yang bisa dibahas</th>
+                  <th>Halaman program</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Informatika atau Sistem Informasi</td>
+                  <td>Pengembangan fitur web, SEO teknis, analisis data, atau otomasi katalog</td>
+                  <td><a href="/program/informatika/">Informatika</a></td>
+                </tr>
+                <tr>
+                  <td>Rekayasa perangkat lunak atau pengembangan web</td>
+                  <td>Pengelolaan website katalog, pembuatan halaman, dan pengujian antarmuka</td>
+                  <td><a href="/program/rpl/">RPL</a></td>
+                </tr>
+                <tr>
+                  <td>DKV, Multimedia, atau bidang visual</td>
+                  <td>Foto produk, konten video, desain katalog, dan mockup merchandise</td>
+                  <td><a href="/program/dkv/">DKV dan Multimedia</a></td>
+                </tr>
+                <tr>
+                  <td>Bisnis Digital atau Pemasaran</td>
+                  <td>Riset kata kunci, penulisan katalog, dan strategi pemasaran B2B</td>
+                  <td><a href="/program/bdp/">Pemasaran digital dan BDP</a></td>
+                </tr>
+                <tr>
+                  <td>Jaringan atau dukungan teknologi</td>
+                  <td>Pemetaan perangkat, jaringan, hosting, dan domain</td>
+                  <td><a href="/program/tkj/">TKJ dan dukungan IT</a></td>
+                </tr>
+                <tr>
+                  <td>Administrasi Bisnis atau Perkantoran</td>
+                  <td>Dokumentasi pesanan, alur produksi, pencatatan stok, dan kendali mutu</td>
+                  <td><a href="/program/perkantoran/">Perkantoran dan Produksi</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 class="article-subhead">Bagaimana memilih antara Informatika dan pemasaran digital?</h3>
+          <p>
+            Pilih Informatika jika produk akhir yang ingin kamu bawa ke kampus berupa fitur, dokumentasi sistem, pengujian, atau analisis data. Pilih pemasaran digital jika kamu ingin mendalami riset kebutuhan pencari, penyusunan konten, atau evaluasi halaman katalog. Keduanya bisa bertemu dalam proyek yang sama. Contohnya, mahasiswa Informatika membenahi struktur data sebuah katalog, sementara mahasiswa pemasaran menguji apakah judul halaman dan kategori produk mudah dipahami pembeli.
+          </p>
+
+          <h3 class="article-subhead">Apa yang bisa disiapkan mahasiswa bidang visual?</h3>
+          <p>
+            Pilih dua atau tiga karya yang menunjukkan keputusan desainmu, lalu jelaskan tujuan karya, peranmu, dan hasilnya. Jika kamu menampilkan foto produk, sertakan konteks pemotretan seperti jenis produk, pencahayaan, dan media tempat foto akan digunakan. Portofolio kecil dengan penjelasan yang jelas memudahkan pembimbing menilai jenis tugas yang cocok.
+          </p>
+
+          <h3 class="article-subhead">Bagaimana jika jurusanmu memakai nama yang berbeda?</h3>
+          <p>
+            Bandingkan kompetensi yang dipelajari dengan contoh pekerjaan pada tabel. Mahasiswa Administrasi Bisnis, misalnya, dapat menyebutkan kemampuan menyusun data dan dokumentasi alur kerja saat mengajukan bidang. Jelaskan kemampuan yang bisa dipakai serta keahlian yang ingin dilatih agar tim dapat menilai kecocokan penempatan.
+          </p>
+          <p>
+            Untuk membandingkan pilihan, tulis satu pertanyaan yang ingin kamu pecahkan lewat magang. Jika pertanyaannya tentang cara orang menemukan produk, tanyakan proyek riset pencarian dan evaluasi halaman. Jika pertanyaannya tentang cara pesanan bergerak dari admin ke produksi, pilih tugas yang memberi akses untuk mengamati alur itu bersama pembimbing. Bawa pertanyaan tersebut pada saat pengajuan.
+          </p>
+        </section>
+
+        <section id="syarat-dan-periode" class="article-section">
+          <h2>Apa yang perlu dikonfirmasi sebelum mengajukan magang?</h2>
+          <p>
+            Untuk mengajukan magang mahasiswa di Cemorokandang, siapkan tanggal mulai dan selesai, target jam kampus, pilihan bidang, CV, serta tenggat administrasi sebelum mendaftar.
+          </p>
+          <div class="article-table-wrap">
+            <table class="article-table">
+              <thead>
+                <tr>
+                  <th>Hal yang perlu dipastikan</th>
+                  <th>Pertanyaan yang bisa kamu ajukan</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Kuota dan periode</td>
+                  <td>Apakah bidang pilihan tersedia pada tanggal yang saya ajukan?</td>
+                </tr>
+                <tr>
+                  <td>Durasi dan jadwal</td>
+                  <td>Apakah jadwal bisa memenuhi total minggu atau jam dari kampus?</td>
+                </tr>
+                <tr>
+                  <td>Dokumen kampus</td>
+                  <td>Kapan surat pengantar, logbook, dan form penilaian dibutuhkan?</td>
+                </tr>
+                <tr>
+                  <td>Mentor dan hasil kerja</td>
+                  <td>Siapa yang meninjau tugas, dan apa bentuk hasil yang bisa dilaporkan?</td>
+                </tr>
+                <tr>
+                  <td>Akses lokasi dan fasilitas</td>
+                  <td>Bagaimana ketentuan kehadiran, tempat kerja, dan kebutuhan membawa perangkat?</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Durasi dan konversi SKS mengikuti ketentuan kampus. Sebagai contoh, Polinema menjelaskan bahwa peserta Magang Mandiri dapat mengajukan perusahaan pilihannya untuk mendapat persetujuan kampus sebelum kegiatan berlangsung. Hubungi koordinator magang di kampusmu untuk memastikan prosedur yang berlaku pada program studi dan semester kamu. <a href="https://simmagang.polinema.ac.id/" target="_blank" rel="noopener">Informasi Magang Mandiri Polinema</a>
+          </p>
+          <p>
+            Usahakan membawa tanggal yang konkret. Jika kampus mengizinkan penyesuaian, catat rentang alternatif dan kapan kamu perlu menerima jawaban. Jika ada mata kuliah atau jadwal bimbingan yang tetap berjalan, sampaikan hari yang bentrok sejak awal. Catat juga tanggal ujian jika kampus mengharuskan kehadiran mahasiswa selama periode magang. Tim dan kampus bisa menilai kecocokan berdasarkan jadwal yang realistis.
+          </p>
+          <p>
+            CV untuk pengajuan cukup menjelaskan jurusan, semester, keterampilan yang dapat digunakan, dan satu atau dua proyek yang bisa kamu ceritakan. Jika kamu ikut proyek kelompok, tulis kontribusimu secara spesifik. Sebutkan pengujian yang kamu jalankan, foto yang kamu ambil, atau bagian dokumen yang kamu susun agar pembimbing bisa memahami kemampuanmu.
+          </p>
+        </section>
+
+        <section id="contoh-hasil-proyek" class="article-section">
+          <h2>Seperti apa hasil proyek yang bisa dilaporkan?</h2>
+          <p>
+            Hasil magang mahasiswa di Saka dapat berupa dokumentasi fitur web, aset visual, atau perbaikan proses kerja sesuai proyek dan izin penggunaan dari perusahaan.
+          </p>
+          <p>
+            Untuk bidang web dan data, proses sama pentingnya dengan hasil akhir. Laporan bisa menjelaskan tujuan fitur, kondisi sebelum pengerjaan, perubahan yang dicoba, dan cara memeriksa apakah perubahan bekerja. Untuk bidang visual, dokumentasi dapat berupa brief, pilihan foto, alasan penyuntingan, dan bentuk aset yang disetujui. Untuk bidang operasional, hasilnya bisa berupa diagram alur atau contoh format pencatatan yang sudah dibersihkan dari informasi sensitif.
+          </p>
+          <p>
+            Halaman portofolio Saka memuat proyek seperti prototipe formulir pendaftaran, rekap arsip digital, dan kalender konten katalog. Gunakan jenis hasil tersebut sebagai referensi saat mendiskusikan target belajarmu dengan tim. <a href="/portofolio/">Portofolio proyek dan karya peserta</a>
+          </p>
+          <p>
+            Kesepakatan penggunaan data sebaiknya dibuat sebelum pengerjaan. Bila tangkapan layar memuat nama pelanggan, harga internal, atau dokumen pesanan, minta persetujuan untuk menggantinya dengan contoh anonim. Jika kampus mengharuskan hasil yang bisa diperiksa, sepakati alternatif seperti dokumentasi pengujian atau prototipe dengan data contoh.
+          </p>
+        </section>
+
+        <section id="cara-daftar" class="article-section">
+          <h2>Bagaimana cara daftar magang mahasiswa di Saka?</h2>
+          <p>
+            Ajukan magang mahasiswa di Saka melalui formulir yang menyiapkan pesan WhatsApp. Tim menggunakan informasi bidang, jurusan, dan tanggal untuk mengecek kesesuaian jadwal.
+          </p>
+          <ol class="article-ordered-list">
+            <li>Tentukan jurusan, bidang yang diminati, dan target pekerjaan yang ingin dipelajari.</li>
+            <li>Isi nama, jenjang, kampus, jurusan, pilihan bidang, dan perkiraan periode pada halaman pendaftaran.</li>
+            <li>Tinjau ringkasan pesan lalu kirim melalui WhatsApp untuk mengecek kuota dan jadwal.</li>
+            <li>Konfirmasi dokumen yang diminta, bentuk evaluasi kampus, dan mekanisme surat balasan.</li>
+            <li>Catat hasil konfirmasi dan koordinasikan jadwal mulai dengan pembimbing kampus serta tim perusahaan.</li>
+          </ol>
+          <p>
+            Untuk pertemuan pertama, minta informasi jam hadir dan titik lokasi. Kantor Saka berada di Jl. Band. Palmerah, Cemorokandang, Kecamatan Kedungkandang, Kota Malang, Jawa Timur 65138. Hitung waktu perjalanan dari tempat tinggalmu dan tanyakan detail jadwal sebelum menyepakati periode.
+          </p>
+          <div class="actions" style="margin-top: 16px;">
+            <a class="button button-lime" href="/daftar/">Ajukan magang dan cek periode <ArrowUpRight size={18} /></a>
+          </div>
+        </section>
+
+        <section id="panduan-terkait" class="article-section">
+          <h2>Bacaan untuk merencanakan magang</h2>
+          <p>
+            Mahasiswa Malang bisa menyiapkan pilihan cadangan, mengurutkan dokumen pengajuan, dan menilai kecocokan pekerjaan dengan panduan perusahaan, langkah pendaftaran, serta referensi khusus jurusan.
+          </p>
+          <ul class="article-bullet-list">
+            <li><a href="/blog/perusahaan-yang-menerima-magang-mahasiswa-di-malang/">Perusahaan yang menerima magang mahasiswa di Malang</a> membantu membandingkan organisasi dan kanal pendaftaran.</li>
+            <li><a href="/blog/cara-mulai-magang-mahasiswa-di-malang/">Cara mulai magang bagi mahasiswa di Malang</a> memuat langkah dari persetujuan kampus sampai hari pertama.</li>
+            <li><a href="/blog/tempat-magang-di-malang-jurusan-akuntansi/">Tempat magang di Malang untuk jurusan Akuntansi</a> membahas pilihan dengan tugas akuntansi, finance, dan pajak.</li>
+          </ul>
+        </section>
+
+        <section id="pertanyaan" class="article-faq">
+          <h2>Pertanyaan calon peserta</h2>
+          <p class="article-faq-intro">
+            Calon peserta magang di Saka perlu mengonfirmasi kuota, durasi, dokumen kampus, dan penggunaan hasil proyek sesuai peraturan program studi serta kesepakatan penempatan.
+          </p>
+          <div class="faq-list">
+            {faqs.map(([q, a]) => (
+              <details>
+                <summary>{q} <Plus size={20} aria-hidden="true" /></summary>
+                <p>{a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+
+        <section id="ajukan-periode" class="article-section">
+          <h2>Siap mengajukan periode magang?</h2>
+          <p>
+            Untuk mengajukan magang mahasiswa di Saka, pilih satu bidang yang sesuai, siapkan periode dari kampus, lalu kirim rencana melalui halaman pendaftaran resmi.
+          </p>
+          <p>
+            Jika kamu masih menimbang dua bidang, jelaskan proyek seperti apa yang ingin kamu kerjakan dan contoh hasil yang bisa dilaporkan. Tim dapat memakai informasi itu untuk menilai penempatan yang pas dengan jadwal serta pekerjaan yang tersedia. <a href="/daftar/">Cek kuota magang mahasiswa di Saka</a>
+          </p>
+        </section>
+
+        <aside class="article-cta-box">
+          <div>
+            <span class="eyebrow cta-eyebrow">MAGANG MAHASISWA MALANG · SAKA</span>
+            <h3>Cek kuota &amp; diskusikan bidang pilihanmu</h3>
+            <p>Kirim rencana periode, jurusan, dan target proyek kampus langsung via formulir atau WhatsApp tim {brand.company}.</p>
+          </div>
+          <div class="actions" style="margin-top: 16px;">
+            <a class="button button-lime" href="/daftar/">Daftar Magang <ArrowUpRight size={18} /></a>
+            <a class="button cta-outline-light" href={whatsapp('Halo, saya mahasiswa dan ingin menanyakan kuota magang di CV. Saudagar Kaya Abadi Malang.')} target="_blank" rel="noopener">
+              <MessageCircle size={18} /> Konsultasi WA
+            </a>
+          </div>
+        </aside>
+      </article>
+
+      <aside class="article-sidebar">
+        <div class="sidebar-card toc-sidebar">
+          <h3><ListOrdered size={17} aria-hidden="true" /> Daftar Isi</h3>
+          <ol>
+            {tocItems.map(([id, label]) => (
+              <li><a href={'#' + id}>{label}</a></li>
+            ))}
+          </ol>
+        </div>
+
+        <div class="sidebar-card sidebar-cta">
+          <span class="eyebrow cta-eyebrow">MAGANG DI SAKA · MALANG</span>
+          <h3>Ajukan Periode Magang</h3>
+          <p>Tersedia bidang Informatika, RPL, DKV, BDP, TKJ, dan Perkantoran di {brand.company}.</p>
+          <a class="button button-lime" href="/daftar/" style="width: 100%;">Cek Kuota Sekarang <ArrowUpRight size={18} /></a>
+        </div>
+
+        {articles.length > 0 && (
+          <div class="sidebar-card sidebar-related">
+            <h3>Panduan Terkait</h3>
+            <ul>
+              {articles.slice(0, 3).map((item) => (
+                <li>
+                  <a href={'/blog/' + item.slug + '/'}>
+                    <img src={item.thumbnail} alt="" width="96" height="54" loading="lazy" />
+                    <span>{item.title}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </aside>
+    </div>
+  </div>
+</Layout>

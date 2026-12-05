@@ -1,9 +1,0 @@
-Bantu saya menjalankan proyek magang.web.id yang sudah ada di workspace ini. Gunakan folder yang berisi package.json dan astro.config.mjs sebagai root proyek. Ini source Astro 6 dengan 29 halaman konten, jadi gunakan source dan dependency yang tersedia.
-
-1. Periksa versi Node.js serta npm. Saya menggunakan Node.js 24 LTS. Jalankan npm ci dengan package-lock.json yang ada.
-2. Jalankan npm run build dan periksa error. Pertahankan struktur Astro, halaman, desain, konten, dan domain kanonis https://magang.web.id. Jika ada error yang terbukti, jelaskan penyebabnya dan perbaiki bagian yang diperlukan.
-3. Jalankan npm run dev, lalu beri saya alamat localhost yang dicetak terminal.
-4. Periksa beranda, /program/, /portofolio/, /blog/, /panduan/, /dokumen-pkl/, /kontak/, dan /daftar/. Uji filter portofolio per jurusan dan unduhan template. Untuk formulir, periksa pembuatan URL WhatsApp tanpa mengirim pesan sungguhan.
-5. Pastikan sitemap mencantumkan 29 halaman konten dan halaman utama tetap terhubung melalui navigasi. Laporkan apa yang sudah berjalan dan sebutkan lokasi output build dist/.
-
-Kerjakan sebagai setup lokal. Jika setup berhasil, biarkan dev server berjalan untuk saya buka. Tidak perlu membuat proyek baru atau mengubah konfigurasi hosting.

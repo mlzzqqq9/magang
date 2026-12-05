@@ -30,6 +30,95 @@ const waShare =
 // Pick 3 related articles (other articles from the catalog)
 const otherArticles = articles.filter((a) => a.slug !== article.slug).slice(0, 3);
 const sidebarArticles = articles.filter((a) => a.slug !== article.slug).slice(0, 4);
+
+const faqAnchorId = article.faqId || 'faq-artikel';
+const faqTitle = article.faqHeading || 'Pertanyaan yang Sering Diajukan';
+const allPartIds = [
+  ...article.sections.map((s) => `${shareUrl}#${s.id}`),
+  ...(article.faqs.length > 0 ? [`${shareUrl}#${faqAnchorId}`] : []),
+  ...(article.closingSection ? [`${shareUrl}#${article.closingSection.id}`] : []),
+];
+
+const customGraph = [
+  {
+    '@type': 'WebPage',
+    '@id': `${shareUrl}#webpage`,
+    url: shareUrl,
+    name: article.title,
+    description: article.description,
+    inLanguage: 'id-ID',
+    isPartOf: { '@id': 'https://magang.web.id/#website' },
+    publisher: { '@id': 'https://magang.web.id/#organization' },
+    breadcrumb: { '@id': `${shareUrl}#breadcrumb` },
+    ...(article.relatedLinks?.length ? { relatedLink: article.relatedLinks } : {}),
+    hasPart: allPartIds.map((id) => ({ '@id': id })),
+    mainEntity: { '@id': `${shareUrl}#article` },
+  },
+  {
+    '@type': 'BreadcrumbList',
+    '@id': `${shareUrl}#breadcrumb`,
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Beranda', item: 'https://magang.web.id/' },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://magang.web.id/blog/' },
+      { '@type': 'ListItem', position: 3, name: article.title, item: shareUrl },
+    ],
+  },
+  {
+    '@type': 'BlogPosting',
+    '@id': `${shareUrl}#article`,
+    url: shareUrl,
+    headline: article.title,
+    description: article.description,
+    image: new URL(article.thumbnail, 'https://magang.web.id').href,
+    author: { '@id': 'https://magang.web.id/#author' },
+    publisher: { '@id': 'https://magang.web.id/#organization' },
+    datePublished: article.datePublished || '2026-12-05T08:00:00+07:00',
+    dateModified: article.dateModified || '2026-12-05T08:00:00+07:00',
+    mainEntityOfPage: { '@id': `${shareUrl}#webpage` },
+    inLanguage: 'id-ID',
+    ...(article.aboutName ? { about: { '@type': 'Thing', name: article.aboutName } } : {}),
+    ...(article.citations?.length ? { citation: article.citations } : {}),
+    hasPart: allPartIds.map((id) => ({ '@id': id })),
+  },
+  ...article.sections.map((s) => ({
+    '@type': 'WebPageElement',
+    '@id': `${shareUrl}#${s.id}`,
+    url: `${shareUrl}#${s.id}`,
+    name: s.heading,
+    description: s.schemaDescription || s.paragraphs[0],
+    isPartOf: { '@id': `${shareUrl}#webpage` },
+  })),
+  ...(article.faqs.length > 0
+    ? [
+        {
+          '@type': 'FAQPage',
+          '@id': `${shareUrl}#${faqAnchorId}`,
+          url: `${shareUrl}#${faqAnchorId}`,
+          name: faqTitle,
+          ...(article.faqIntro ? { description: article.faqIntro } : {}),
+          isPartOf: { '@id': `${shareUrl}#webpage` },
+          inLanguage: 'id-ID',
+          mainEntity: article.faqs.map(([q, a]) => ({
+            '@type': 'Question',
+            name: q,
+            acceptedAnswer: { '@type': 'Answer', text: a },
+          })),
+        },
+      ]
+    : []),
+  ...(article.closingSection
+    ? [
+        {
+          '@type': 'WebPageElement',
+          '@id': `${shareUrl}#${article.closingSection.id}`,
+          url: `${shareUrl}#${article.closingSection.id}`,
+          name: article.closingSection.heading,
+          description: article.closingSection.schemaDescription || article.closingSection.paragraphs[0],
+          isPartOf: { '@id': `${shareUrl}#webpage` },
+        },
+      ]
+    : []),
+];
 ---
 <Layout
   title={article.title + ' | magang.web.id'}
@@ -38,7 +127,9 @@ const sidebarArticles = articles.filter((a) => a.slug !== article.slug).slice(0,
   kind="Article"
   ogImage={article.thumbnail}
   ogImageAlt={article.thumbnailAlt}
-  faqSchema={article.faqs}
+  datePublished={article.datePublished}
+  dateModified={article.dateModified}
+  customGraph={customGraph}
   crumbs={[crumb(portal.blog), [article.title, path]]}
 >
   <div class="wrap article-shell">
@@ -66,8 +157,13 @@ const sidebarArticles = articles.filter((a) => a.slug !== article.slug).slice(0,
       <article class="article-main editorial">
         <!-- RINGKASAN INTI -->
         <section class="summary-box" aria-label="Ringkasan Inti">
-          <div class="summary-label">RINGKASAN INTI</div>
+          <div class="summary-label">RINGKASAN</div>
           <p>{article.lead}</p>
+          {article.summaryBullets && article.summaryBullets.length > 0 && (
+            <ul class="summary-list">
+              {article.summaryBullets.map((item) => <li>{item}</li>)}
+            </ul>
+          )}
         </section>
 
         <!-- DAFTAR ISI (MOBILE / INLINE COLLAPSIBLE) -->
@@ -77,7 +173,8 @@ const sidebarArticles = articles.filter((a) => a.slug !== article.slug).slice(0,
             {article.sections.map((sec) => (
               <li><a href={'#' + sec.id}>{sec.heading}</a></li>
             ))}
-            {article.faqs.length > 0 && <li><a href="#faq-artikel">Pertanyaan yang Sering Diajukan</a></li>}
+            {article.faqs.length > 0 && <li><a href={'#' + faqAnchorId}>{faqTitle}</a></li>}
+            {article.closingSection && <li><a href={'#' + article.closingSection.id}>{article.closingSection.heading}</a></li>}
           </ol>
         </details>
 
@@ -85,12 +182,45 @@ const sidebarArticles = articles.filter((a) => a.slug !== article.slug).slice(0,
         {article.sections.map((section) => (
           <section id={section.id} class="article-section">
             <h2>{section.heading}</h2>
-            {section.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+            {section.paragraphs.map((paragraph) => <p set:html={paragraph} />)}
+            {section.table && (
+              <div class="article-table-wrap">
+                <table class="article-table">
+                  <thead>
+                    <tr>
+                      {section.table.headers.map((h) => <th>{h}</th>)}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {section.table.rows.map((row) => (
+                      <tr>
+                        {row.map((cell) => <td set:html={cell} />)}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+            {section.orderedItems && (
+              <ol class="article-ordered-list">
+                {section.orderedItems.map((item) => <li set:html={item} />)}
+              </ol>
+            )}
             {section.items && (
               <ul class="article-bullet-list">
-                {section.items.map((item) => <li>{item}</li>)}
+                {section.items.map((item) => <li set:html={item} />)}
               </ul>
             )}
+            {section.quote && (
+              <blockquote class="article-quote">{section.quote}</blockquote>
+            )}
+            {section.afterParagraphs && section.afterParagraphs.map((paragraph) => <p set:html={paragraph} />)}
+            {section.subSections && section.subSections.map((sub) => (
+              <div>
+                <h3 class="article-subhead">{sub.heading}</h3>
+                {sub.paragraphs.map((p) => <p set:html={p} />)}
+              </div>
+            ))}
             {section.tip && (
               <aside class="article-tip">
                 <Lightbulb size={20} aria-hidden="true" />
@@ -111,7 +241,7 @@ const sidebarArticles = articles.filter((a) => a.slug !== article.slug).slice(0,
           </div>
           <div class="actions" style="margin-top: 16px;">
             <a class="button button-lime" href="/daftar/">Daftar Magang <ArrowUpRight size={18} /></a>
-            <a class="button cta-outline-light" href={whatsapp('Halo, saya baru membaca artikel "' + article.title + '" dan ingin bertanya tentang program PKL/magang.')}>
+            <a class="button cta-outline-light" href={whatsapp('Halo, saya baru membaca artikel "' + article.title + '" dan ingin bertanya tentang program PKL/magang.')} target="_blank" rel="noopener">
               <MessageCircle size={18} /> Konsultasi WA
             </a>
           </div>
@@ -119,8 +249,9 @@ const sidebarArticles = articles.filter((a) => a.slug !== article.slug).slice(0,
 
         <!-- FAQ ARTIKEL -->
         {article.faqs.length > 0 && (
-          <section id="faq-artikel" class="article-faq">
-            <h2>Pertanyaan yang Sering Diajukan</h2>
+          <section id={faqAnchorId} class="article-faq">
+            <h2>{faqTitle}</h2>
+            {article.faqIntro && <p class="article-faq-intro">{article.faqIntro}</p>}
             <div class="faq-list">
               {article.faqs.map(([q, a]) => (
                 <details>
@@ -129,6 +260,14 @@ const sidebarArticles = articles.filter((a) => a.slug !== article.slug).slice(0,
                 </details>
               ))}
             </div>
+          </section>
+        )}
+
+        <!-- CLOSING SECTION -->
+        {article.closingSection && (
+          <section id={article.closingSection.id} class="article-section">
+            <h2>{article.closingSection.heading}</h2>
+            {article.closingSection.paragraphs.map((paragraph) => <p set:html={paragraph} />)}
           </section>
         )}
 
@@ -164,7 +303,8 @@ const sidebarArticles = articles.filter((a) => a.slug !== article.slug).slice(0,
             {article.sections.map((sec) => (
               <li><a href={'#' + sec.id}>{sec.heading}</a></li>
             ))}
-            {article.faqs.length > 0 && <li><a href="#faq-artikel">Pertanyaan Umum (FAQ)</a></li>}
+            {article.faqs.length > 0 && <li><a href={'#' + faqAnchorId}>{faqTitle}</a></li>}
+            {article.closingSection && <li><a href={'#' + article.closingSection.id}>{article.closingSection.heading}</a></li>}
           </ol>
         </div>
 

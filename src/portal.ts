@@ -180,12 +180,28 @@ export const projects = [
   },
 ];
 
+export interface ArticleSubSection {
+  heading: string;
+  paragraphs: string[];
+}
+
+export interface ArticleTable {
+  headers: string[];
+  rows: string[][];
+}
+
 export interface ArticleSection {
   id: string;
   heading: string;
   paragraphs: string[];
+  table?: ArticleTable;
+  orderedItems?: string[];
   items?: string[];
+  quote?: string;
+  afterParagraphs?: string[];
+  subSections?: ArticleSubSection[];
   tip?: string;
+  schemaDescription?: string;
 }
 
 export interface Article {
@@ -196,14 +212,456 @@ export interface Article {
   thumbnail: string;
   thumbnailAlt: string;
   publishedAt: string;
+  datePublished?: string;
+  dateModified?: string;
   readTime: string;
   lead: string;
+  summaryBullets?: string[];
   sections: ArticleSection[];
+  faqId?: string;
+  faqHeading?: string;
+  faqIntro?: string;
   faqs: [string, string][];
+  closingSection?: ArticleSection;
   related: [string, string][];
+  aboutName?: string;
+  citations?: string[];
+  relatedLinks?: string[];
 }
 
-export const articles: Article[] = [];
+export const articles: Article[] = [
+  {
+    slug: 'perusahaan-yang-menerima-magang-mahasiswa-di-malang',
+    category: 'Perbandingan',
+    title: 'Perusahaan yang Menerima Magang Mahasiswa di Malang',
+    description:
+      'Bandingkan perusahaan yang menerima magang mahasiswa di Malang menurut bidang, sumber resmi, dan periode. Cek syarat posisi dan cara daftar sebelum mendaftar.',
+    thumbnail: '/ruang-magang.webp',
+    thumbnailAlt: 'Mahasiswa membandingkan program magang di Malang melalui laman resmi',
+    publishedAt: '5 Desember 2026',
+    datePublished: '2026-12-05T08:00:00+07:00',
+    dateModified: '2026-12-05T08:00:00+07:00',
+    readTime: '6 menit baca',
+    lead: 'Perusahaan yang menerima magang mahasiswa di Malang mencakup penyedia merchandise, perusahaan digital, konsultan akuntansi, dan perusahaan dengan tim finance. Periksa syarat dan periode sebelum mendaftar.',
+    summaryBullets: [
+      'Daftar ini mencakup lima perusahaan atau penyedia program yang memiliki rujukan publik untuk mahasiswa.',
+      'Halaman program dapat tersedia sepanjang tahun, sedangkan status posisi bisa berubah setiap periode.',
+      'Bandingkan pekerjaan yang akan kamu jalani, kelengkapan administrasi kampus, jadwal, dan waktu tempuh.',
+      'Ajukan pilihan melalui kanal perusahaan dan simpan bukti komunikasi untuk koordinasi dengan kampus.',
+    ],
+    sections: [
+      {
+        id: 'daftar-perusahaan',
+        heading: 'Perusahaan mana yang bisa kamu cek lebih dulu?',
+        schemaDescription:
+          'Mahasiswa di Malang dapat menyaring program magang berdasarkan bidang kerja. Pilih jalur web, konten, akuntansi, pajak, atau finance sesuai jurusan dan tujuan belajar.',
+        paragraphs: [
+          'Mahasiswa di Malang dapat menyaring program magang berdasarkan bidang kerja. Pilih jalur web, konten, akuntansi, pajak, atau finance sesuai jurusan dan tujuan belajar.',
+          'Per 5 Desember 2026, lima penyedia di bawah memiliki halaman program atau posisi yang bisa ditinjau. Status di tabel menggambarkan informasi publik saat pengecekan. Konfirmasi ketersediaan penempatan pada periode yang kamu inginkan sebelum mengurus dokumen kampus.',
+        ],
+        table: {
+          headers: ['Perusahaan atau penyedia', 'Bidang yang ditampilkan', 'Informasi penerimaan yang bisa dicek'],
+          rows: [
+            [
+              'CV. Saudagar Kaya Abadi',
+              'Web dan data, pemasaran digital, DKV dan multimedia, serta administrasi operasional',
+              'Pengajuan periode melalui formulir dan WhatsApp. Cek bidang dan kuota ke tim. <a href="/tempat-magang-malang/">Program mahasiswa Saka</a>',
+            ],
+            [
+              'pkldisaka.id',
+              'Program magang & PKL berbasis proyek (website, SEO, desain visual, dan produksi)',
+              'Portal resmi pembinaan PKL dan magang di Malang yang memuat informasi divisi, galeri kegiatan, dan jalur pengajuan. <a href="https://pkldisaka.id/" target="_blank" rel="noopener">Program magang pkldisaka.id</a>',
+            ],
+            [
+              'PT GLplus Mandiri Indonesia',
+              'Akuntansi dan praktik sistem keuangan',
+              'Laman program mencantumkan pendaftaran dibuka dan penempatan di kantor Malang saat diperiksa. <a href="https://glplusplus.com/pendaftaran?category=internship" target="_blank" rel="noopener">Program magang GLplus</a>',
+            ],
+            [
+              'Dwi Achmad Tax Consulting',
+              'Konsultasi pajak untuk jurusan terkait, termasuk Akuntansi',
+              'Halaman program mencantumkan durasi tiga sampai enam bulan. Hubungi penyelenggara untuk periode dan ketersediaan. <a href="https://konsultanpajakdatc.com/magang" target="_blank" rel="noopener">Program magang DATC</a>',
+            ],
+            [
+              'PT Alfath Corp Indonesia',
+              'Finance Intern',
+              'Halaman karier memuat posisi Finance Intern di Malang bertanggal 5 November 2026. Periksa status lamarannya di halaman perusahaan. <a href="https://karir.alfathcorp.id/karir/finance-intern-j0li2c" target="_blank" rel="noopener">Posisi Finance Intern Alfath</a>',
+            ],
+          ],
+        },
+        afterParagraphs: [
+          'Magang.web.id dikelola CV. Saudagar Kaya Abadi. Program Saka disertakan dalam tabel agar kamu dapat membandingkannya dengan pilihan lain menurut bidang dan cara pengajuan yang sama.',
+          'Sebagai pilihan tambahan di luar daftar perusahaan, mahasiswa yang tertarik ekosistem ekonomi kreatif dapat memeriksa program Malang Creative Center. Gunakan kanal resmi MCC untuk melihat divisi, syarat, dan batch yang disebut pada pengumuman terbaru. <a href="https://mcc.malangkota.go.id/internship/" target="_blank" rel="noopener">Program magang Malang Creative Center</a>',
+        ],
+      },
+      {
+        id: 'bandingkan-program',
+        heading: 'Bagaimana membandingkan tempat magang mahasiswa?',
+        schemaDescription:
+          'Tempat magang mahasiswa yang sesuai memiliki pekerjaan yang relevan dengan jurusan, periode yang dapat disetujui kampus, pembimbing, dan hasil yang bisa dijelaskan dalam laporan.',
+        paragraphs: [
+          'Tempat magang mahasiswa yang sesuai memiliki pekerjaan yang relevan dengan jurusan, periode yang dapat disetujui kampus, pembimbing, dan hasil yang bisa dijelaskan dalam laporan.',
+        ],
+        subSections: [
+          {
+            heading: 'Pekerjaan apa yang akan kamu lakukan?',
+            paragraphs: [
+              'Tanyakan contoh satu tugas yang lazim dikerjakan intern dan bentuk hasil yang dinilai mentor. Untuk pengembangan web, jawabannya bisa berupa perbaikan komponen, pengujian formulir, atau dokumentasi kode. Untuk finance, tanyakan apakah posisinya berfokus pada rekap transaksi, pemeriksaan dokumen, atau dukungan administrasi pajak. Bandingkan jawaban tersebut dengan capaian mata kuliah magang.',
+            ],
+          },
+          {
+            heading: 'Informasi apa yang perlu masuk daftar pembanding?',
+            paragraphs: [
+              'Catat nama program, posisi, tanggal kamu mengecek, tenggat, tanggal mulai, lokasi, dokumen, dan tautan sumber resmi. Jika suatu laman menunjukkan program sepanjang tahun, beri catatan bahwa periode perlu dikonfirmasi. Jika perusahaan menampilkan satu batch dan batas waktunya, tulis tanggal yang tercantum agar daftar cadangan mudah diperbarui.',
+            ],
+          },
+          {
+            heading: 'Bagaimana membandingkan lokasi dan jadwal?',
+            paragraphs: [
+              'Hitung waktu perjalanan ke kantor pada jam masuk dan pulang, lalu cocokkan dengan jadwal kuliah. Mahasiswa yang menemukan tempat menarik di luar rute sehari-hari dapat menanyakan lokasi kerja yang tepat dan ketentuan hadir. Jadwal yang cocok membantu kamu memenuhi target jam sekaligus mengikuti agenda kampus selama magang.',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'daftar-cadangan',
+        heading: 'Bagaimana menyusun daftar cadangan yang realistis?',
+        schemaDescription:
+          'Mahasiswa dapat menyiapkan pilihan cadangan dengan bidang sejenis, tenggat berbeda, dan durasi yang sesuai agar pengajuan tetap berjalan saat pilihan utama belum terkonfirmasi.',
+        paragraphs: [
+          'Mahasiswa dapat menyiapkan pilihan cadangan dengan bidang sejenis, tenggat berbeda, dan durasi yang sesuai agar pengajuan tetap berjalan saat pilihan utama belum terkonfirmasi.',
+          'Mulai dengan mencatat satu pilihan utama dan dua cadangan. Contohnya, mahasiswa Sistem Informasi yang ingin bekerja di pengembangan web bisa meninjau jalur magang di pkldisaka.id dan program mahasiswa Saka, lalu mencari kanal karier kampus untuk opsi tambahan. Mahasiswa Akuntansi dapat membandingkan jalur sistem akuntansi, pajak, dan finance internal sesuai hasil yang ingin dibawa ke kampus. <a href="/blog/tempat-magang-di-malang-jurusan-akuntansi/">Referensi magang jurusan Akuntansi di Malang</a>',
+          'Bedakan jadwal pengajuan dengan jadwal keputusan. Jika kampus meminta surat balasan pada tanggal tertentu, sampaikan tenggat itu dalam pesan pertama. Saat jawaban perusahaan belum tersedia, konfirmasikan aturan kampus mengenai pengajuan paralel dan langkah yang perlu ditempuh sebelum menerima penempatan.',
+          'Simpan salinan pengumuman yang kamu pakai sebagai rujukan bersama tanggal pemeriksaan. Bila informasi berpindah atau berubah, kamu bisa membandingkan pengumuman terbaru dengan catatan sebelumnya. Kebiasaan ini membantu saat koordinator kampus meminta penjelasan tentang periode atau dokumen yang belum diterima.',
+          'Perhatikan juga siapa yang akan memeriksa hasil kerjamu. Jika perusahaan memberi lebih dari satu nama kontak, tanyakan siapa yang menangani administrasi dan siapa yang membimbing proyek. Dengan pembagian tersebut, kamu bisa mengirim pertanyaan jadwal atau dokumen ke orang yang tepat, serta menyampaikan kendala teknis kepada mentor yang bisa membantu.',
+        ],
+      },
+    ],
+    faqId: 'pertanyaan',
+    faqHeading: 'Pertanyaan saat memilih perusahaan',
+    faqIntro:
+      'Sebelum mengajukan magang, mahasiswa perlu membedakan halaman program, pengumuman posisi, dan penempatan yang sudah dikonfirmasi. Masing-masing membutuhkan tindak lanjut yang berbeda dari pelamar.',
+    faqs: [
+      [
+        'Apakah setiap perusahaan di tabel masih menerima peserta?',
+        'Status tiap perusahaan mengikuti informasi pada laman resmi dan hasil konfirmasi admin. Program yang punya halaman publik bisa menerima pada periode tertentu atau menutup posisi ketika penempatan sudah penuh.',
+      ],
+      [
+        'Apakah daftar ini mencakup magang berbayar?',
+        'Keterangan uang saku perlu diperiksa pada pengumuman masing-masing. Jika ketentuannya belum tercantum, tanyakan melalui kanal perusahaan sebelum kamu memberikan persetujuan untuk menerima penempatan.',
+      ],
+      [
+        'Bagaimana jika daftar perusahaan dari kampus berbeda?',
+        'Gunakan daftar kampus sebagai acuan persetujuan program studi. Jika kampus menyediakan skema magang mandiri, tanyakan apakah perusahaan pilihanmu dapat diajukan untuk proses penilaian.',
+      ],
+    ],
+    closingSection: {
+      id: 'pilih-program',
+      heading: 'Pilih program dan cek jalur pendaftarannya',
+      schemaDescription:
+        'Pilih perusahaan magang berdasarkan tugas dan periode yang bisa kamu jalani, kemudian cek persyaratan pada laman resmi sebelum menyiapkan CV dan surat kampus.',
+      paragraphs: [
+        'Pilih perusahaan magang berdasarkan tugas dan periode yang bisa kamu jalani, kemudian cek persyaratan pada laman resmi sebelum menyiapkan CV dan surat kampus.',
+        'Jika ingin meninjau contoh proyek, bidang, dan lokasi Saka, baca <a href="/tempat-magang-malang/">halaman magang mahasiswa di Malang</a>. Untuk mengatur waktu pengajuan dan dokumen, ikuti <a href="/blog/cara-mulai-magang-mahasiswa-di-malang/">langkah mulai magang bagi mahasiswa</a>.',
+      ],
+    },
+    related: [
+      ['Halaman magang mahasiswa di Malang', '/tempat-magang-malang/'],
+      ['Cara mulai magang bagi mahasiswa di Malang', '/blog/cara-mulai-magang-mahasiswa-di-malang/'],
+    ],
+    aboutName: 'Perusahaan penerima magang mahasiswa di Malang',
+    citations: [
+      'https://pkldisaka.id/',
+      'https://glplusplus.com/pendaftaran?category=internship',
+      'https://konsultanpajakdatc.com/magang',
+      'https://karir.alfathcorp.id/karir/finance-intern-j0li2c',
+      'https://mcc.malangkota.go.id/internship/',
+    ],
+    relatedLinks: [
+      'https://magang.web.id/tempat-magang-malang/',
+      'https://magang.web.id/blog/tempat-magang-di-malang-jurusan-akuntansi/',
+      'https://magang.web.id/blog/cara-mulai-magang-mahasiswa-di-malang/',
+    ],
+  },
+  {
+    slug: 'cara-mulai-magang-mahasiswa-di-malang',
+    category: 'Panduan Langkah',
+    title: 'Cara Mulai Magang bagi Mahasiswa di Malang',
+    description:
+      'Pelajari cara mulai magang bagi mahasiswa di Malang, dari cek aturan kampus dan menyiapkan CV hingga mengirim pengajuan. Ikuti langkah sampai hari pertama.',
+    thumbnail: '/portofolio/mentoring-peserta-pkl-dan-magang.webp',
+    thumbnailAlt: 'Mahasiswa menyiapkan CV, jadwal, dan surat pengantar untuk magang',
+    publishedAt: '5 Desember 2026',
+    datePublished: '2026-12-05T08:00:00+07:00',
+    dateModified: '2026-12-05T08:00:00+07:00',
+    readTime: '6 menit baca',
+    lead: 'Cara mulai magang bagi mahasiswa di Malang adalah mengecek aturan kampus, memilih posisi, menyiapkan dokumen, mengajukan periode, lalu mengonfirmasi tempat dan tanggal mulai.',
+    summaryBullets: [
+      'Tanyakan tenggat surat penerimaan, syarat semester, dan durasi ke koordinator magang kampus.',
+      'Siapkan CV, rentang tanggal, dan portofolio jika pekerjaan yang dipilih memerlukannya.',
+      'Konfirmasikan tugas, jadwal, format penilaian, dan kontak pembimbing sebelum hari pertama.',
+      'Catat bukti komunikasi dan mulai isi logbook sejak pekerjaan pertama.',
+    ],
+    sections: [
+      {
+        id: 'sebelum-mencari',
+        heading: 'Apa yang disiapkan sebelum mencari tempat magang?',
+        schemaDescription:
+          'Mahasiswa di Malang sebaiknya mulai dari ketentuan kampus tentang semester, periode, dokumen, penilaian, dan persetujuan tempat magang sebelum menyusun daftar perusahaan tujuan untuk mendaftar.',
+        paragraphs: [
+          'Mahasiswa di Malang sebaiknya mulai dari ketentuan kampus tentang semester, periode, dokumen, penilaian, dan persetujuan tempat magang sebelum menyusun daftar perusahaan tujuan untuk mendaftar.',
+          'Catat tanggal ketika kampus meminta bukti penerimaan. Bedakan tenggat tersebut dari tanggal mulai bekerja. Jika waktu pengurusan surat kampus cukup panjang, informasi ini akan menentukan kapan kamu mulai menghubungi perusahaan. Minta juga format logbook dan rubrik penilaian agar perusahaan tahu tanggung jawab pembimbing selama magang.',
+          'Sebagai contoh prosedur, portal Polinema menjelaskan bahwa mahasiswa dapat mengusulkan perusahaan untuk persetujuan kampus dalam skema Magang Mandiri. Prosedur dan kelayakan peserta tetap mengikuti ketentuan program studi masing-masing. <a href="https://simmagang.polinema.ac.id/" target="_blank" rel="noopener">Informasi Magang Mandiri Polinema</a>',
+          'Buat sasaran yang konkret. Mahasiswa Informatika bisa menargetkan satu fitur yang diuji dan didokumentasikan. Mahasiswa DKV bisa menargetkan satu rangkaian foto produk dan catatan penyuntingan. Sasaran semacam ini mempermudah perusahaan menawarkan tugas yang sesuai dan membantu kamu menjelaskan manfaat magang saat meminta persetujuan dosen.',
+        ],
+      },
+      {
+        id: 'pilih-posisi',
+        heading: 'Bagaimana memilih posisi dan menyiapkan dokumen?',
+        schemaDescription:
+          'Untuk mulai magang, mahasiswa perlu mencocokkan tugas dengan kompetensi jurusan, lalu menyiapkan CV, surat pengantar sesuai prosedur kampus, dan contoh pekerjaan yang relevan.',
+        paragraphs: [
+          'Untuk mulai magang, mahasiswa perlu mencocokkan tugas dengan kompetensi jurusan, lalu menyiapkan CV, surat pengantar sesuai prosedur kampus, dan contoh pekerjaan yang relevan.',
+        ],
+        orderedItems: [
+          '<strong>Pilih pekerjaan.</strong> Ambil satu peran utama dan siapkan cadangan yang masih memenuhi target belajar.',
+          '<strong>Susun CV.</strong> Tampilkan identitas, jurusan, keterampilan, proyek pilihan, dan kontak yang aktif.',
+          '<strong>Tinjau format surat.</strong> Tanyakan pada kampus kapan surat pengantar diterbitkan dan data perusahaan apa yang diperlukan.',
+          '<strong>Pilih contoh karya.</strong> Cantumkan kontribusi sendiri, terutama pada proyek kelompok. Pastikan tautan bisa dibuka penerima.',
+          '<strong>Catat jadwal.</strong> Tulis tanggal mulai, tanggal selesai, tenggat surat balasan, dan pilihan periode alternatif jika ada.',
+        ],
+        afterParagraphs: [
+          'Buka <a href="/blog/perusahaan-yang-menerima-magang-mahasiswa-di-malang/">daftar perusahaan penerima magang mahasiswa di Malang</a> untuk menyusun pilihan. Jika posisi memiliki syarat perangkat atau jadwal kantor, cek kecocokan sejak awal. Mahasiswa yang masih mengambil kuliah tatap muka dapat menanyakan hari wajib hadir sebelum menjanjikan jadwal tertentu.',
+          'Gunakan nama file yang mudah dikenali, misalnya <code>CV-Nama-Jurusan.pdf</code>. Buka kembali PDF setelah diekspor untuk memastikan nomor telepon, alamat email, dan tautan portofolio dapat dibaca. Simpan salinan dokumen yang benar-benar dikirim supaya kamu bisa menjawab pertanyaan jika admin meminta data tambahan.',
+        ],
+      },
+      {
+        id: 'hubungi-perusahaan',
+        heading: 'Bagaimana menghubungi perusahaan untuk mengajukan periode?',
+        schemaDescription:
+          'Pesan pengajuan magang sebaiknya menyebut nama, kampus, jurusan, bidang, tanggal yang diusulkan, dan pertanyaan tentang kuota agar perusahaan bisa menilai rencana penempatan sejak awal.',
+        paragraphs: [
+          'Pesan pengajuan magang sebaiknya menyebut nama, kampus, jurusan, bidang, tanggal yang diusulkan, dan pertanyaan tentang kuota agar perusahaan bisa menilai rencana penempatan sejak awal.',
+        ],
+        quote:
+          'Selamat pagi. Saya Dita, mahasiswa Sistem Informasi di [nama kampus]. Saya ingin mengajukan magang pengembangan web untuk periode [tanggal mulai] sampai [tanggal selesai]. Apakah ada kuota untuk periode tersebut dan dokumen apa yang perlu saya siapkan? Terima kasih.',
+        afterParagraphs: [
+          'Untuk Saka, halaman daftar mempunyai enam isian utama, meliputi nama, jenjang, kampus, jurusan, bidang, dan periode saat ditinjau pada 5 Desember 2026. Formulir menyiapkan pesan WhatsApp untuk dicek sebelum dikirim. <a href="/daftar/">Formulir pengajuan magang Saka</a>',
+          'Saat mendapat balasan, catat nama kontak, status, dan langkah berikutnya. Jika perusahaan memberi jadwal alternatif, bandingkan dengan kalender kampus sebelum membalas. Jika kamu sudah memberi komitmen kepada satu perusahaan, kabari pilihan lain yang sedang memproses dokumen agar mereka bisa menyesuaikan penempatan.',
+        ],
+        subSections: [
+          {
+            heading: 'Apa isi pesan tindak lanjut yang baik?',
+            paragraphs: [
+              'Sebutkan kapan pesan awal dikirim, posisi yang ditanyakan, dan tenggat kampus jika relevan. Pakai kanal yang sama agar riwayatnya mudah ditemukan. Beri ruang bagi perusahaan untuk memberi pembaruan sesuai alur seleksinya.',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'hari-pertama',
+        heading: 'Apa yang dilakukan menjelang hari pertama?',
+        schemaDescription:
+          'Menjelang hari pertama magang, mahasiswa perlu memastikan lokasi, jam hadir, kontak pembimbing, perlengkapan, agenda orientasi, dan format pencatatan pekerjaan yang digunakan oleh perusahaan.',
+        paragraphs: [
+          'Menjelang hari pertama magang, mahasiswa perlu memastikan lokasi, jam hadir, kontak pembimbing, perlengkapan, agenda orientasi, dan format pencatatan pekerjaan yang digunakan oleh perusahaan.',
+          'Siapkan rute ke kantor dan simpan nomor pembimbing. Tanyakan apakah perlu membawa laptop, kartu identitas, atau dokumen kampus. Pahami juga tata tertib penggunaan perangkat dan penyimpanan dokumen. Jika pekerjaan menyentuh data pelanggan, pastikan batas akses dan dokumentasi untuk laporan sudah dibicarakan.',
+          'Pada akhir hari pertama, catat tanggal, pekerjaan, hasil awal, pertanyaan yang belum terjawab, dan tindak lanjut. Jika ada orientasi tanpa pekerjaan proyek, logbook tetap dapat mencatat materi orientasi dan tugas yang disepakati. Gunakan format kampus jika ada. <a href="/dokumen-pkl/">Dokumen dan referensi pencatatan kegiatan</a>',
+        ],
+        subSections: [
+          {
+            heading: 'Bagaimana memulai minggu pertama dengan target yang jelas?',
+            paragraphs: [
+              'Minta contoh hasil yang dianggap selesai oleh mentor. Sebuah tugas web, misalnya, bisa dianggap lengkap ketika perbaikan diuji pada perangkat yang disepakati dan langkah uji dicatat. Jika tugas belum jelas, rangkum kembali permintaan mentor dalam satu kalimat lalu minta konfirmasi sebelum mulai.',
+            ],
+          },
+        ],
+      },
+    ],
+    faqId: 'pertanyaan',
+    faqHeading: 'Pertanyaan sebelum mulai magang',
+    faqIntro:
+      'Pertanyaan yang sering muncul menjelang magang berkaitan dengan waktu menyiapkan berkas, format portofolio, dan langkah yang harus diambil saat perubahan jadwal terjadi.',
+    faqs: [
+      [
+        'Kapan sebaiknya mulai menyiapkan berkas magang?',
+        'Mulai setelah memperoleh kalender dan tenggat administrasi kampus. Sisakan waktu untuk meminta surat pengantar, menunggu respons perusahaan, dan menyiapkan pilihan cadangan jika periode awal belum tersedia.',
+      ],
+      [
+        'Bagaimana jika saya belum punya portofolio profesional?',
+        'Gunakan satu tugas kuliah, proyek organisasi, atau proyek mandiri yang relevan. Jelaskan masalah, kontribusi pribadi, dan hasil agar perusahaan bisa menilai kemampuanmu dari contoh yang jelas.',
+      ],
+      [
+        'Apa yang dilakukan jika tanggal mulai berubah?',
+        'Hubungi koordinator kampus dan kontak perusahaan. Minta konfirmasi jadwal baru, lalu sesuaikan surat, logbook, dan rencana kehadiran sesuai prosedur yang berlaku.',
+      ],
+    ],
+    closingSection: {
+      id: 'mulai-pengajuan',
+      heading: 'Mulai dari tanggal dan target belajar',
+      schemaDescription:
+        'Tetapkan tanggal yang dapat disetujui kampus dan satu target belajar, lalu gunakan keduanya untuk memilih perusahaan dan menyampaikan pengajuan yang rinci serta mudah ditindaklanjuti.',
+      paragraphs: [
+        'Tetapkan tanggal yang dapat disetujui kampus dan satu target belajar, lalu gunakan keduanya untuk memilih perusahaan dan menyampaikan pengajuan yang rinci serta mudah ditindaklanjuti.',
+        'Jika kamu tertarik pada proyek web, konten, atau operasional di Cemorokandang, baca <a href="/tempat-magang-malang/">program magang mahasiswa di Malang bersama Saka</a> untuk mengecek bidang sebelum mengajukan periode.',
+      ],
+    },
+    related: [
+      ['Daftar perusahaan penerima magang mahasiswa di Malang', '/blog/perusahaan-yang-menerima-magang-mahasiswa-di-malang/'],
+      ['Program magang mahasiswa di Malang bersama Saka', '/tempat-magang-malang/'],
+    ],
+    aboutName: 'Pengajuan magang mahasiswa di Malang',
+    citations: ['https://simmagang.polinema.ac.id/'],
+    relatedLinks: [
+      'https://magang.web.id/blog/perusahaan-yang-menerima-magang-mahasiswa-di-malang/',
+      'https://magang.web.id/daftar/',
+      'https://magang.web.id/dokumen-pkl/',
+      'https://magang.web.id/tempat-magang-malang/',
+    ],
+  },
+  {
+    slug: 'tempat-magang-di-malang-jurusan-akuntansi',
+    category: 'Jurusan Akuntansi',
+    title: 'Tempat Magang di Malang untuk Jurusan Akuntansi',
+    description:
+      'Cari tempat magang Akuntansi di Malang? Bandingkan program akuntansi, finance, dan pajak lewat sumber resmi. Cek tugas, syarat, serta periode sebelum mendaftar.',
+    thumbnail: '/galeri/pkl-jurusan-perkantoran-administrasi-order.webp',
+    thumbnailAlt: 'Mahasiswa Akuntansi memeriksa rekap transaksi dengan data simulasi',
+    publishedAt: '5 Desember 2026',
+    datePublished: '2026-12-05T08:00:00+07:00',
+    dateModified: '2026-12-05T08:00:00+07:00',
+    readTime: '6 menit baca',
+    lead: 'Tempat magang di Malang untuk jurusan Akuntansi mencakup konsultan sistem keuangan, konsultan pajak, dan divisi finance perusahaan. Pilih berdasarkan tugas, syarat, dan periode.',
+    summaryBullets: [
+      'GLplus punya program praktik Akuntansi di kantor Malang, sementara DATC menawarkan jalur konsultasi pajak.',
+      'Halaman karier Alfath memuat posisi Finance Intern. Periksa status penerimaan sebelum mengajukan dokumen.',
+      'Pilih penempatan berdasarkan jenis pekerjaan yang ingin dilatih, seperti pencatatan, rekonsiliasi, administrasi pajak, atau pemeriksaan dokumen.',
+      'Sepakati bentuk laporan dengan pembimbing jika pekerjaan melibatkan data keuangan perusahaan.',
+    ],
+    sections: [
+      {
+        id: 'daftar-akuntansi',
+        heading: 'Di mana mahasiswa Akuntansi bisa mencari magang?',
+        schemaDescription:
+          'Mahasiswa Akuntansi di Malang dapat memeriksa program GLplus, DATC, dan posisi Finance Intern Alfath berdasarkan fokus akuntansi, perpajakan, atau operasional keuangan internal.',
+        paragraphs: [
+          'Mahasiswa Akuntansi di Malang dapat memeriksa program GLplus, DATC, dan posisi Finance Intern Alfath berdasarkan fokus akuntansi, perpajakan, atau operasional keuangan internal.',
+          'Per 5 Desember 2026, ketiga rujukan berikut menyediakan halaman program atau posisi yang dapat diperiksa. Gunakan status yang ditampilkan sebagai titik awal dan konfirmasikan ketersediaan pada tanggal yang diminta kampus.',
+        ],
+        table: {
+          headers: ['Penyedia', 'Fokus pembelajaran', 'Syarat atau status yang tercantum'],
+          rows: [
+            [
+              'PT GLplus Mandiri Indonesia',
+              'Praktik akuntansi dan sistem keuangan, dengan studi kasus bisnis',
+              'Halaman menampilkan pendaftaran dibuka untuk program Akuntansi dengan penempatan WFO di kantor Malang saat diperiksa. <a href="https://glplusplus.com/pendaftaran?category=internship" target="_blank" rel="noopener">Program Akuntansi GLplus</a>',
+            ],
+            [
+              'Dwi Achmad Tax Consulting',
+              'Konsultasi pajak dan kegiatan pendukung perpajakan',
+              'Halaman menyebut durasi tiga sampai enam bulan dan mengutamakan jurusan terkait, termasuk Akuntansi. Konfirmasi jadwal penerimaan. <a href="https://konsultanpajakdatc.com/magang" target="_blank" rel="noopener">Program magang DATC</a>',
+            ],
+            [
+              'PT Alfath Corp Indonesia',
+              'Administrasi keuangan dan perpajakan pada divisi internal',
+              'Posisi Finance Intern di Malang dipublikasikan 5 November 2026. Laman menyebut mahasiswa minimal semester lima dari jurusan relevan. Cek status di situs karier. <a href="https://karir.alfathcorp.id/karir/finance-intern-j0li2c" target="_blank" rel="noopener">Posisi Finance Intern Alfath</a>',
+            ],
+          ],
+        },
+        afterParagraphs: [
+          'Untuk rujukan tambahan, kanal karier kampus bisa memuat program dengan ketentuan peserta tertentu. Misalnya, halaman Sahabat Internship Program dari CDC STIE MCE mencantumkan kegiatan administrasi dan pendataan untuk peserta Akuntansi serta Manajemen dari kampus tersebut. Verifikasi periode dan akses program dengan pengelola kampus sebelum menjadikannya opsi. <a href="https://cdc.stie-mce.ac.id/internship-magang/sahabat-internship-program/" target="_blank" rel="noopener">Sahabat Internship Program</a>',
+        ],
+      },
+      {
+        id: 'beda-bidang',
+        heading: 'Apa beda magang Akuntansi, Finance, dan Pajak?',
+        schemaDescription:
+          'Magang Akuntansi berfokus pada pencatatan dan pelaporan, Finance pada operasional keuangan, dan Pajak pada administrasi perpajakan. Rincian tugas ditentukan oleh masing-masing penyelenggara.',
+        paragraphs: [
+          'Magang Akuntansi berfokus pada pencatatan dan pelaporan, Finance pada operasional keuangan, dan Pajak pada administrasi perpajakan. Rincian tugas ditentukan oleh masing-masing penyelenggara.',
+        ],
+        subSections: [
+          {
+            heading: 'Kapan sebaiknya memilih jalur Akuntansi?',
+            paragraphs: [
+              'Pilih jalur Akuntansi bila kamu ingin memperkuat pemahaman tentang pencatatan dan penyusunan informasi keuangan. Tanyakan apakah intern berlatih memeriksa bukti, mengelompokkan transaksi, atau membuat rekap di bawah pengawasan. Jika program menggunakan perangkat lunak akuntansi, pahami peran intern dalam mengolah atau memeriksa data.',
+            ],
+          },
+          {
+            heading: 'Kapan jalur Finance lebih sesuai?',
+            paragraphs: [
+              'Pilih Finance jika kamu ingin melihat bagaimana perusahaan menjalankan operasi keuangan, misalnya memeriksa kelengkapan tagihan, mendukung rekonsiliasi, atau mengarsip dokumen. Tanyakan jenis transaksi yang ditangani, bentuk supervisinya, dan apakah ada pekerjaan rutin yang bisa dijelaskan di logbook.',
+            ],
+          },
+          {
+            heading: 'Kapan memilih jalur Pajak?',
+            paragraphs: [
+              'Pilih jalur Pajak jika kamu ingin mendalami alur administrasi dan dokumentasi perpajakan. Tanyakan jenis tugas yang dapat dibantu mahasiswa, pendamping yang memeriksa pekerjaan, dan cara memakai data contoh untuk laporan. Cek pula apakah perusahaan menerima jurusan dan jenjangmu pada batch tersebut.',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'evaluasi-program',
+        heading: 'Bagaimana menilai tugas dan kecocokan dengan kampus?',
+        schemaDescription:
+          'Pilih magang Akuntansi dengan contoh tugas yang jelas, akses data yang sesuai, pembimbing yang tersedia, dan hasil evaluasi yang dapat dipakai untuk kebutuhan kampus.',
+        paragraphs: [
+          'Pilih magang Akuntansi dengan contoh tugas yang jelas, akses data yang sesuai, pembimbing yang tersedia, dan hasil evaluasi yang dapat dipakai untuk kebutuhan kampus.',
+          'Sebelum mendaftar, tanyakan contoh tugas satu minggu dan bentuk laporan yang dapat disusun. Mahasiswa yang ingin belajar rekonsiliasi dapat menanyakan apakah ada contoh proses pencocokan transaksi. Mahasiswa yang ingin meneliti penggunaan sistem akuntansi dapat menanyakan apakah lingkungan latihan atau data anonim tersedia untuk menjelaskan proses.',
+          'Bawa rubrik penilaian atau format logbook saat berdiskusi. Bila kampus meminta bukti kegiatan, sepakati alternatif yang memungkinkan, seperti diagram alur dokumen, data simulasi, atau deskripsi metode kerja yang ditinjau pembimbing. Informasi rekening, daftar gaji, dan dokumen transaksi perusahaan hanya boleh digunakan sesuai izin yang diberikan.',
+          'Periksa durasi, lokasi, dan jadwal hadir sebelum mengajukan surat kampus. Misalnya, durasi tiga sampai enam bulan yang tercantum pada program DATC perlu dicocokkan dengan kalender kuliah dan ketentuan program studi kamu. Untuk prosedur awal pengajuan, lihat <a href="/blog/cara-mulai-magang-mahasiswa-di-malang/">cara mulai magang bagi mahasiswa</a>.',
+          'Jika posisi meminta tes, siapkan latihan yang menggambarkan tugasnya. Untuk pekerjaan rekap, coba susun tabel transaksi dengan tanggal, kategori, dan nomor bukti, lalu tandai entri yang perlu dikonfirmasi. Untuk posisi sistem akuntansi, siapkan penjelasan singkat tentang cara memeriksa ketidaksesuaian angka. Pakai data contoh agar berkas latihan aman dibagikan.',
+          'Bandingkan juga proses berangkat dan pulang dengan jam kuliah. Untuk program WFO, minta alamat penempatan dan jam kerja yang akan ditulis di pengajuan. Jika jurusan menghitung jam kehadiran dari logbook, tanyakan apakah pembimbing perusahaan dapat memeriksa dan menandatangani catatan secara berkala. Cocokkan jawaban itu dengan rubrik kampus sebelum memilih tempat.',
+        ],
+      },
+    ],
+    faqId: 'pertanyaan',
+    faqHeading: 'Pertanyaan mahasiswa Akuntansi',
+    faqIntro:
+      'Mahasiswa Akuntansi perlu mengecek persyaratan semester, perangkat yang digunakan, dan kebijakan penggunaan data sebelum memilih penempatan untuk memenuhi target pembelajaran dan laporan kampus.',
+    faqs: [
+      [
+        'Apakah mahasiswa D3 Akuntansi bisa magang di perusahaan di atas?',
+        'Kelayakan mahasiswa D3 Akuntansi mengikuti kualifikasi tiap program. Periksa jenjang yang diterima, semester minimum, dan dokumen yang diperlukan pada laman resmi atau lewat kontak penyelenggara.',
+      ],
+      [
+        'Perlukah menguasai Excel sebelum melamar?',
+        'Kemampuan spreadsheet dasar berguna untuk pengecekan dan rekap data. Pelajari filter, format angka, dan rumus dasar, lalu cek apakah posisi mensyaratkan kemampuan lanjutan atau aplikasi akuntansi tertentu.',
+      ],
+      [
+        'Apakah pekerjaan magang bisa dijadikan bahan laporan?',
+        'Kegiatan magang dapat dijelaskan dalam laporan sesuai izin perusahaan dan arahan dosen. Jika data asli bersifat terbatas, minta persetujuan untuk menggunakan data simulasi atau deskripsi prosedur.',
+      ],
+    ],
+    closingSection: {
+      id: 'pilih-penempatan',
+      heading: 'Cocokkan pilihan dengan tugas yang ingin dilatih',
+      schemaDescription:
+        'Pilih program magang Akuntansi berdasarkan pekerjaan yang ingin dilatih, lalu pastikan periode, jenjang yang diterima, pembimbing, dan format hasil sesuai dengan aturan kampus.',
+      paragraphs: [
+        'Pilih program magang Akuntansi berdasarkan pekerjaan yang ingin dilatih, lalu pastikan periode, jenjang yang diterima, pembimbing, dan format hasil sesuai dengan aturan kampus.',
+        'Jika masih membandingkan bidang lain, gunakan <a href="/tempat-magang-malang/">program magang mahasiswa di Malang</a> untuk melihat cakupan Saka dan <a href="/blog/perusahaan-yang-menerima-magang-mahasiswa-di-malang/">daftar perusahaan penerima magang mahasiswa</a> untuk meninjau pilihan lintas jurusan.',
+      ],
+    },
+    related: [
+      ['Cara mulai magang bagi mahasiswa di Malang', '/blog/cara-mulai-magang-mahasiswa-di-malang/'],
+      ['Daftar perusahaan penerima magang mahasiswa di Malang', '/blog/perusahaan-yang-menerima-magang-mahasiswa-di-malang/'],
+    ],
+    aboutName: 'Magang Akuntansi di Malang',
+    citations: [
+      'https://glplusplus.com/pendaftaran?category=internship',
+      'https://konsultanpajakdatc.com/magang',
+      'https://karir.alfathcorp.id/karir/finance-intern-j0li2c',
+      'https://cdc.stie-mce.ac.id/internship-magang/sahabat-internship-program/',
+    ],
+    relatedLinks: [
+      'https://magang.web.id/blog/cara-mulai-magang-mahasiswa-di-malang/',
+      'https://magang.web.id/tempat-magang-malang/',
+      'https://magang.web.id/blog/perusahaan-yang-menerima-magang-mahasiswa-di-malang/',
+    ],
+  },
+];
 
 export const templates = [
   {
