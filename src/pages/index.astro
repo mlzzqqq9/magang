@@ -264,7 +264,7 @@ import {
         </div>
         <div class="testi-head-right">
           <p>Cerita jujur alumni SMK dari Malang, Pasuruan, hingga Gresik tentang bimbingan mentor, proyek nyata, dan suasana kerja di {brand.company}.</p>
-          <div class="carousel-controls" aria-label="Navigasi testimoni">
+          <div class="carousel-controls" role="group" aria-label="Navigasi testimoni">
             <button type="button" class="carousel-btn" id="testi-prev" aria-label="Testimoni sebelumnya">
               <ChevronLeft size={20} aria-hidden="true" />
             </button>
@@ -275,12 +275,12 @@ import {
         </div>
       </header>
       <p class="mobile-swipe-hint">Geser ke samping untuk membaca testimoni lainnya →</p>
-      <div class="testi-grid" id="testi-track" tabindex="0" aria-label="Daftar testimoni alumni">
+      <div class="testi-grid" id="testi-track" role="region" tabindex="0" aria-label="Daftar testimoni alumni">
         {testimonials.map((t) => (
           <article class:list={['testi-card', t.color]}>
             <div class="testi-top">
               <span class="testi-role">{t.role}</span>
-              <span class="testi-stars" aria-label="Rating 5 dari 5">
+              <span class="testi-stars" role="img" aria-label="Rating 5 dari 5">
                 {[0, 1, 2, 3, 4].map(() => <Star size={14} fill="currentColor" aria-hidden="true" />)}
               </span>
             </div>
