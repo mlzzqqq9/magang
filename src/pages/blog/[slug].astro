@@ -88,6 +88,16 @@ const customGraph = [
     description: s.schemaDescription || s.paragraphs[0],
     isPartOf: { '@id': `${shareUrl}#webpage` },
   })),
+  ...(article.itemList
+    ? [
+        {
+          '@type': 'ItemList',
+          '@id': `${shareUrl}#itemlist`,
+          name: article.itemList.name,
+          itemListElement: article.itemList.items.map((name, i) => ({ '@type': 'ListItem', position: i + 1, name })),
+        },
+      ]
+    : []),
   ...(article.faqs.length > 0
     ? [
         {
@@ -121,7 +131,7 @@ const customGraph = [
 ];
 ---
 <Layout
-  title={article.title + ' | magang.web.id'}
+  title={article.metaTitle || article.title + ' | magang.web.id'}
   headline={article.title}
   description={article.description}
   kind="Article"
@@ -183,6 +193,12 @@ const customGraph = [
           <section id={section.id} class="article-section">
             <h2>{section.heading}</h2>
             {section.paragraphs.map((paragraph) => <p set:html={paragraph} />)}
+            {section.image && (
+              <figure class="article-cover">
+                <img src={section.image.src} alt={section.image.alt} width={section.image.width} height={section.image.height} loading="lazy" decoding="async" />
+                <figcaption>{section.image.alt}</figcaption>
+              </figure>
+            )}
             {section.table && (
               <div class="article-table-wrap">
                 <table class="article-table">

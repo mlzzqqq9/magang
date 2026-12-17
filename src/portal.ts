@@ -202,6 +202,7 @@ export interface ArticleSection {
   subSections?: ArticleSubSection[];
   tip?: string;
   schemaDescription?: string;
+  image?: { src: string; alt: string; width: number; height: number };
 }
 
 export interface Article {
@@ -227,9 +228,205 @@ export interface Article {
   aboutName?: string;
   citations?: string[];
   relatedLinks?: string[];
+  itemList?: { name: string; items: string[] };
+  metaTitle?: string;
 }
 
 export const articles: Article[] = [
+  {
+    slug: 'perusahaan-yang-menerima-pkl-smk-di-malang',
+    category: 'Panduan PKL',
+    title: 'Perusahaan yang Menerima PKL SMK di Malang dan Cara Memilih',
+    metaTitle: 'Perusahaan yang Menerima PKL SMK di Malang dan Cara Memilih',
+    description:
+      'Perusahaan yang menerima PKL SMK di Malang perlu dicek dari kanal resmi. Cocokkan bidang dengan jurusan dan periode, lalu konfirmasi ke sekolah.',
+    thumbnail: '/blog/perusahaan-yang-menerima-pkl-smk-di-malang.webp',
+    thumbnailAlt: 'Siswa SMK peserta PKL berfoto di depan kantor perusahaan yang menerima PKL SMK di Malang',
+    publishedAt: '17 Desember 2026',
+    datePublished: '2026-12-17T08:00:00+07:00',
+    dateModified: '2026-12-17T08:00:00+07:00',
+    readTime: '7 menit baca',
+    lead: 'Perusahaan yang menerima PKL SMK di Malang dapat ditemukan melalui kanal resmi perusahaan dan daftar mitra sekolah. Periksa perusahaan penerima PKL dari kanal resmi, cocokkan bidang kerja dengan jurusan, lalu konfirmasikan kuota serta periode bersama guru pembimbing.',
+    summaryBullets: [
+      'Kelompokkan calon tempat PKL menurut bidang kerja, bukan sekadar nama perusahaan.',
+      'Gunakan kanal resmi perusahaan untuk mengecek periode, kuota, dan syarat terbaru.',
+      'Cocokkan tugas harian di perusahaan dengan kompetensi jurusan dan tujuan pembelajaran PKL.',
+      'Ajukan penempatan setelah guru pembimbing atau koordinator Hubin memberi persetujuan.',
+    ],
+    sections: [
+      {
+        id: 'daftar-berdasar-bidang',
+        heading: 'Apa yang perlu diketahui tentang daftar perusahaan berdasar bidang?',
+        schemaDescription:
+          'Daftar perusahaan berdasar bidang PKL membantu siswa SMK di Malang memilih tempat yang tugas hariannya sesuai jurusan, misalnya pengembangan web, desain, pemasaran, jaringan, atau administrasi.',
+        paragraphs: [
+          'Daftar perusahaan berdasar bidang PKL membantu siswa SMK di Malang memilih tempat yang tugas hariannya sesuai jurusan, misalnya pengembangan web, desain, pemasaran, jaringan, atau administrasi.',
+          'Banyak siswa mencari perusahaan yang membuka PKL di Malang dengan mengumpulkan nama sebanyak mungkin. Cara yang lebih efektif adalah mengelompokkan calon tempat menurut pekerjaan yang benar-benar dilakukan peserta. Perusahaan merchandise, misalnya, bisa membutuhkan peserta untuk website katalog, foto produk, administrasi order, dan pengemasan sekaligus.',
+        ],
+        table: {
+          headers: ['Bidang kerja', 'Jurusan yang biasanya relevan', 'Contoh tugas yang bisa ditanyakan'],
+          rows: [
+            ['Pengembangan website dan SEO', 'RPL, PPLG, Informatika', 'Perbaikan halaman katalog, pengujian formulir, riset kata kunci. <a href="/program/rpl/">Program PKL RPL</a>'],
+            ['Desain dan foto produk', 'DKV, Multimedia', 'Foto produk di studio, desain mockup, konten media sosial. <a href="/program/dkv/">Program PKL DKV</a>'],
+            ['Pemasaran digital', 'BDP, Pemasaran', 'Kalender konten, riset pasar, pengelolaan katalog digital. <a href="/program/bdp/">Program PKL BDP</a>'],
+            ['Jaringan dan dukungan IT', 'TKJ, TJKT', 'Dokumentasi perangkat, troubleshooting, laporan sistem. <a href="/program/tkj/">Program PKL TKJ</a>'],
+            ['Administrasi operasional', 'Perkantoran, MPLB', 'Pencatatan order, arsip digital, surat jalan. <a href="/program/perkantoran/">Program PKL Perkantoran</a>'],
+          ],
+        },
+        subSections: [
+          {
+            heading: 'Contoh konkret daftar perusahaan berdasar bidang dan batas penerapannya',
+            paragraphs: [
+              'Sebagai contoh, CV. Saudagar Kaya Abadi di Cemorokandang, Kota Malang, pengelola magang.web.id, membuka penempatan PKL pada divisi Digital Marketing, DKV atau Multimedia, dan Produksi. Contoh ini menunjukkan cara membaca satu perusahaan berdasarkan bidangnya, bukan daftar lengkap semua perusahaan penerima PKL SMK 2027 di Malang.',
+              'Batas penerapannya jelas: daftar berdasar bidang hanya menjadi titik awal. Ketersediaan kuota, tanggal mulai, dan bidang yang dibuka tetap harus dikonfirmasi langsung kepada perusahaan untuk periode yang kamu ajukan.',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'cek-kanal-resmi',
+        heading: 'Bagaimana memeriksa kanal resmi dan periode PKL?',
+        schemaDescription:
+          'Cek kanal resmi dan periode PKL dengan membuka situs atau kontak resmi perusahaan, mencatat tanggal pengecekan, lalu menanyakan kuota serta tanggal mulai untuk periode sekolahmu.',
+        paragraphs: [
+          'Cek kanal resmi dan periode PKL dengan membuka situs atau kontak resmi perusahaan, mencatat tanggal pengecekan, lalu menanyakan kuota serta tanggal mulai untuk periode sekolahmu.',
+          'Informasi dari unggahan media sosial pihak ketiga atau grup percakapan sering sudah kedaluwarsa. Kanal resmi berupa situs perusahaan, alamat kantor yang bisa diverifikasi, dan kontak admin yang tercantum di situs tersebut. Simpan tangkapan layar halaman program beserta tanggal kamu membukanya agar mudah dibandingkan bila informasi berubah.',
+        ],
+        subSections: [
+          {
+            heading: 'Checklist bukti cek kanal resmi dan periode',
+            paragraphs: [
+              'Gunakan daftar berikut sebelum memasukkan perusahaan ke daftar pilihan: (1) situs atau halaman program resmi dapat dibuka, (2) alamat kantor jelas dan bisa dicek di peta, (3) bidang PKL yang dibuka tertulis, (4) periode atau cara menanyakan periode tersedia, (5) kontak admin berasal dari situs resmi, dan (6) persyaratan dokumen dari sekolah sudah diketahui.',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'kesesuaian-kompetensi',
+        heading: 'Mengapa kesesuaian kompetensi jurusan penting untuk penempatan PKL?',
+        schemaDescription:
+          'Kesesuaian kompetensi jurusan PKL penting karena PKL di SMK merupakan mata pelajaran dengan capaian pembelajaran yang dinilai sekolah, sehingga tugas di perusahaan harus mendukung capaian tersebut.',
+        paragraphs: [
+          'Kesesuaian kompetensi jurusan PKL penting karena PKL di SMK merupakan mata pelajaran dengan capaian pembelajaran yang dinilai sekolah, sehingga tugas di perusahaan harus mendukung capaian tersebut.',
+          'Dalam Kurikulum Merdeka, Praktik Kerja Lapangan dirancang sebagai mata pelajaran di kelas XII untuk program tiga tahun dan kelas XIII untuk program empat tahun. Direktorat Jenderal Pendidikan Vokasi menerbitkan Panduan PKL sebagai Mata Pelajaran pada 2024 sebagai rujukan sekolah dalam merencanakan pelaksanaannya. Karena itu, sekolah biasanya menilai apakah pekerjaan di perusahaan relevan dengan kompetensi keahlian siswa.',
+        ],
+        image: {
+          src: '/galeri/pkl-magang-jurusan-rpl-coding-website.webp',
+          alt: 'Peserta PKL jurusan RPL menulis kode website di laptop pada perusahaan penerima PKL SMK di Malang',
+          width: 1086,
+          height: 1448,
+        },
+        subSections: [
+          {
+            heading: 'Bagaimana membedakan data aktual dan contoh kesesuaian kompetensi jurusan?',
+            paragraphs: [
+              'Data aktual adalah informasi yang dikonfirmasi perusahaan untuk periodemu, seperti bidang yang dibuka dan tugas yang akan dikerjakan. Contoh kesesuaian, seperti tabel di atas, hanya menggambarkan pola umum. Tanyakan satu contoh tugas nyata yang pernah dikerjakan peserta sebelumnya, lalu cocokkan dengan capaian pembelajaran dari sekolah.',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'bukti-kegiatan-industri',
+        heading: 'Bagaimana menilai bukti kegiatan industri di tempat PKL?',
+        schemaDescription:
+          'Bukti kegiatan industri PKL dinilai dari dokumentasi pekerjaan nyata, contoh hasil peserta sebelumnya, dan kejelasan pembimbing yang akan mendampingi siswa selama penempatan.',
+        paragraphs: [
+          'Bukti kegiatan industri PKL dinilai dari dokumentasi pekerjaan nyata, contoh hasil peserta sebelumnya, dan kejelasan pembimbing yang akan mendampingi siswa selama penempatan.',
+          'Perusahaan yang aktif biasanya dapat menunjukkan galeri kegiatan, portofolio proyek, atau contoh tugas per divisi. Minta penjelasan tentang alat kerja yang digunakan, misalnya kamera dan lighting untuk foto produk atau laptop untuk pengembangan web. Bukti seperti ini membantu guru pembimbing menilai apakah siswa akan belajar dari pekerjaan nyata.',
+        ],
+        image: {
+          src: '/galeri/pkl-jurusan-dkv-foto-produk-studio.webp',
+          alt: 'Siswi PKL jurusan DKV memotret produk souvenir di studio sebagai bukti kegiatan industri PKL',
+          width: 1600,
+          height: 914,
+        },
+        subSections: [
+          {
+            heading: 'Pihak yang bertanggung jawab atas bukti kegiatan industri',
+            paragraphs: [
+              'Tiga pihak perlu terlibat: siswa yang mengumpulkan informasi awal, guru pembimbing atau koordinator Hubin yang menilai kesesuaian dengan program sekolah, dan pembimbing dari perusahaan yang menjelaskan tugas serta cara penilaian hasil kerja.',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'konfirmasi-sekolah',
+        heading: 'Apa yang harus dikonfirmasi terkait penerimaan sekolah?',
+        schemaDescription:
+          'Konfirmasi penerimaan sekolah PKL mencakup persetujuan guru pembimbing, surat pengantar, periode mulai dan selesai, format jurnal, serta cara penilaian dari perusahaan.',
+        paragraphs: [
+          'Konfirmasi penerimaan sekolah PKL mencakup persetujuan guru pembimbing, surat pengantar, periode mulai dan selesai, format jurnal, serta cara penilaian dari perusahaan.',
+          'Jangan membuat komitmen jadwal dengan perusahaan sebelum sekolah menyetujui tempat tersebut. Sekolah sering memiliki daftar mitra industri dan tenggat pengumpulan surat balasan. Sampaikan tenggat itu pada pesan pertama kepada perusahaan agar proses konfirmasi tidak terlambat.',
+        ],
+        subSections: [
+          {
+            heading: 'Bagaimana menindaklanjuti konfirmasi penerimaan sekolah melalui kanal resmi?',
+            paragraphs: [
+              'Kirim pesan melalui kontak resmi perusahaan yang berisi nama sekolah, jurusan, jumlah siswa, bidang yang diminati, dan periode dari sekolah. Setelah perusahaan menjawab, teruskan informasi kuota dan persyaratan kepada guru pembimbing, lalu tunggu surat pengantar resmi sebelum mendaftar.',
+            ],
+          },
+          {
+            heading: 'Bukti yang diperiksa sebelum memilih tempat PKL',
+            paragraphs: [
+              'Baca halaman <a href="/tempat-pkl-malang/">Tempat PKL di Malang untuk Siswa SMK</a> untuk melihat bidang dan alur pengajuan. Gunakan informasi resmi tersebut sebagai bahan diskusi dengan sekolah, dan konfirmasikan kembali kuota serta periode yang belum tercantum.',
+            ],
+          },
+        ],
+      },
+    ],
+    faqId: 'pertanyaan-pkl',
+    faqHeading: 'Pertanyaan sebelum mengajukan program',
+    faqIntro:
+      'Siswa dan koordinator PKL sering menanyakan hal yang sama sebelum memilih perusahaan. Jawaban berikut membantu menyiapkan pengajuan yang lebih rapi.',
+    faqs: [
+      [
+        'Perusahaan apa saja yang menerima PKL SMK di Malang?',
+        'Perusahaan yang menerima PKL SMK di Malang meliputi bidang pengembangan web, desain, pemasaran digital, jaringan, dan administrasi. Salah satu contohnya CV. Saudagar Kaya Abadi di Cemorokandang. Periksa kuota dan periode melalui kanal resmi tiap perusahaan.',
+      ],
+      [
+        'Kapan siswa SMK sebaiknya mulai mencari tempat PKL?',
+        'Siswa sebaiknya mulai mencari tempat PKL setelah sekolah mengumumkan periode pelaksanaan dan tenggat surat balasan. Dengan begitu, siswa bisa menanyakan kuota untuk tanggal yang tepat dan masih punya waktu menyiapkan pilihan cadangan.',
+      ],
+      [
+        'Apakah PKL bisa diajukan secara berkelompok?',
+        'PKL dapat diajukan berkelompok bila perusahaan memiliki kapasitas. Sebutkan jumlah siswa dan jurusan masing-masing pada pesan pertama agar perusahaan dapat menilai pembagian divisi sebelum menyetujui periode.',
+      ],
+      [
+        'Dokumen apa yang biasanya diminta perusahaan?',
+        'Perusahaan biasanya meminta surat pengantar dari sekolah, data siswa, dan periode PKL. Beberapa perusahaan juga meminta contoh karya untuk bidang desain atau web. Konfirmasikan daftar dokumen final kepada perusahaan sebelum mengirim berkas.',
+      ],
+      [
+        'Bagaimana jika perusahaan pilihan belum menjawab?',
+        'Jika perusahaan belum menjawab, kirim satu pengingat melalui kanal resmi dan siapkan dua pilihan cadangan dengan bidang serupa. Informasikan perkembangan ini kepada guru pembimbing agar tenggat sekolah tetap terpenuhi.',
+      ],
+    ],
+    closingSection: {
+      id: 'langkah-berikutnya',
+      heading: 'Langkah berikutnya setelah konfirmasi penerimaan sekolah',
+      schemaDescription:
+        'Setelah sekolah menyetujui, pilih bidang PKL yang sesuai jurusan, cek program di magang.web.id, lalu ajukan periode dan jumlah peserta melalui kanal resmi.',
+      paragraphs: [
+        'Setelah sekolah menyetujui, pilih bidang PKL yang sesuai jurusan, cek program di magang.web.id, lalu ajukan periode dan jumlah peserta melalui kanal resmi.',
+        'Pelajari <a href="/program/">pilihan program PKL berdasarkan bidang</a> dan diskusikan konfirmasi penerimaan sekolah bersama tim. Jika data sudah lengkap, isi <a href="/daftar/">formulir pendaftaran PKL</a> atau <a href="https://wa.me/6283153086173" target="_blank" rel="noopener">tanyakan kuota dan periode lewat WhatsApp admin magang</a>.',
+      ],
+    },
+    related: [
+      ['Tempat PKL di Malang untuk Siswa SMK', '/tempat-pkl-malang/'],
+      ['Pilihan program PKL dan magang', '/program/'],
+      ['Formulir pendaftaran PKL', '/daftar/'],
+    ],
+    aboutName: 'Perusahaan yang menerima PKL SMK di Malang',
+    citations: [
+      'https://kurikulum.kemdikbud.go.id/file/1725502167_manage_file.pdf',
+      'https://kurikulum.kemdikbud.go.id/file/cp/smk/183.%20CP%20Mata%20Pelajaran%20Praktik%20Kerja%20Lapangan.pdf',
+      'https://magang.web.id/tempat-pkl-malang/',
+    ],
+    itemList: {
+      name: 'Bidang perusahaan yang menerima PKL SMK di Malang',
+      items: ['Pengembangan website dan SEO', 'Desain dan foto produk', 'Pemasaran digital', 'Jaringan dan dukungan IT', 'Administrasi operasional'],
+    },
+    relatedLinks: ['https://magang.web.id/tempat-pkl-malang/', 'https://magang.web.id/program/', 'https://magang.web.id/daftar/'],
+  },
   {
     slug: 'perusahaan-yang-menerima-magang-mahasiswa-di-malang',
     category: 'Perbandingan',
