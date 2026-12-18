@@ -234,6 +234,249 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    "slug": "pembagian-divisi-pkl-kelompok-siswa-smk",
+    "category": "Panduan PKL",
+    "title": "Pembagian Divisi PKL Kelompok Siswa SMK Sebelum Mengajukan",
+    "metaTitle": "Pembagian Divisi PKL Kelompok Siswa SMK Sebelum Mengajukan",
+    "description": "Pembagian divisi PKL kelompok siswa SMK disusun dari daftar anggota, jurusan, dan jadwal bersama. Ajukan rencana kelompokmu ke magang.web.id.",
+    "thumbnail": "/blog/pembagian-divisi-pkl-kelompok-siswa-smk.webp",
+    "thumbnailAlt": "Peserta PKL bekerja berkelompok di depan laptop sebagai gambaran pembagian divisi PKL kelompok siswa SMK di Malang",
+    "publishedAt": "18 Desember 2026",
+    "datePublished": "2026-12-18T14:20:00+07:00",
+    "dateModified": "2026-12-18T14:20:00+07:00",
+    "readTime": "7 menit baca",
+    "lead": "Bisa. Siswa satu sekolah dapat mengajukan PKL bersama sebagai satu kelompok. Pembagian divisi PKL kelompok siswa SMK disusun dari daftar anggota, jurusan masing-masing, dan jadwal bersama, lalu dikonfirmasi tempat PKL sebelum penempatan ditetapkan. Jadi, kelompok boleh mengusulkan, tetapi keputusan akhir tetap menunggu jawaban kapasitas dari perusahaan.",
+    "summaryBullets": [
+      "Susun daftar anggota lengkap dengan nama, kelas, dan jurusan setiap siswa.",
+      "Cocokkan jurusan anggota dengan tiga divisi: Digital Marketing, DKV/Multimedia, serta Produksi dan Administrasi Operasional.",
+      "Anggap usulan jumlah per divisi sebagai rencana, bukan kuota pasti.",
+      "Sepakati jadwal bersama dengan guru pembimbing sebelum mengirim pengajuan.",
+      "Simpan konfirmasi pembimbing dan jawaban tempat PKL secara tertulis."
+    ],
+    "sections": [
+      {
+        "id": "pembagian-divisi-kelompok",
+        "heading": "Bagaimana pembagian divisi PKL kelompok siswa SMK bekerja?",
+        "paragraphs": [
+          "Kelompok siswa dapat mengusulkan divisi sesuai jurusan masing-masing, tetapi pembagian tugas dan kapasitas harus dikonfirmasi bersama perusahaan sebelum penempatan ditetapkan.",
+          "Di magang.web.id, kegiatan PKL berlangsung di kantor CV. Saudagar Kaya Abadi, Cemorokandang, Kota Malang. Perusahaan ini memiliki tiga divisi utama: Digital Marketing (website, SEO, dan pemasaran), DKV/Multimedia (foto, video produk, dan desain), serta Produksi dan Administrasi Operasional (produksi souvenir, quality control, packaging, dan administrasi order).",
+          "Karena divisinya berbeda, satu kelompok dari sekolah yang sama tidak harus duduk di meja yang sama. Siswa RPL bisa diusulkan ke Digital Marketing, siswa DKV ke DKV/Multimedia, dan siswa Perkantoran ke Produksi dan Administrasi Operasional. Usulan inilah yang disebut pembagian divisi."
+        ],
+        "subSections": [
+          {
+            "heading": "Langkah singkat menyusun pembagian divisi",
+            "paragraphs": [
+              "Urutannya sederhana: kumpulkan daftar anggota, cocokkan jurusan dengan divisi, tulis usulan jumlah per divisi, sepakati jadwal bersama dengan guru pembimbing, lalu kirim pengajuan dan tunggu konfirmasi. Setiap langkah dijelaskan di bawah agar kelompokmu tidak melewatkan data penting."
+            ]
+          }
+        ],
+        "schemaDescription": "Kelompok siswa dapat mengusulkan divisi sesuai jurusan masing-masing, tetapi pembagian tugas dan kapasitas harus dikonfirmasi bersama perusahaan sebelum penempatan ditetapkan."
+      },
+      {
+        "id": "daftar-anggota",
+        "heading": "Apa yang perlu diketahui tentang daftar anggota PKL?",
+        "paragraphs": [
+          "Daftar anggota PKL adalah data awal yang dibaca tempat PKL sebelum menilai apakah kelompokmu bisa diterima, jadi isinya harus lengkap dan konsisten dengan data sekolah.",
+          "Tuliskan nama lengkap, kelas, jurusan, dan bidang yang diminati setiap siswa. Tambahkan nama ketua kelompok sebagai penghubung, serta nama guru pembimbing dari sekolah. Data yang rapi mempercepat tim menjawab pertanyaan kapasitas, karena mereka bisa langsung melihat berapa siswa yang mengarah ke tiap divisi."
+        ],
+        "table": {
+          "headers": [
+            "Data anggota",
+            "Contoh isi",
+            "Fungsi bagi tempat PKL"
+          ],
+          "rows": [
+            [
+              "Nama dan kelas",
+              "Siswa A, kelas XI",
+              "Identitas peserta di surat penerimaan"
+            ],
+            [
+              "Jurusan",
+              "RPL, DKV, atau Perkantoran",
+              "Mencocokkan siswa dengan divisi"
+            ],
+            [
+              "Usulan divisi",
+              "Digital Marketing",
+              "Bahan pengecekan kapasitas"
+            ],
+            [
+              "Ketua kelompok",
+              "Satu nama penghubung",
+              "Jalur komunikasi selama pengajuan"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/galeri/aktivitas-siswi-pkl-digital-marketing-malang.webp",
+          "alt": "Lima siswi PKL berbaju batik berfoto bersama di ruang kantor sebagai contoh anggota PKL kelompok siswa SMK",
+          "width": 1672,
+          "height": 941
+        },
+        "subSections": [
+          {
+            "heading": "Contoh konkret daftar anggota dan batas penerapannya",
+            "paragraphs": [
+              "Misalnya satu kelompok berisi enam siswa: dua siswa RPL, dua siswa DKV, dan dua siswa Perkantoran. Daftar anggotanya cukup berupa tabel nama, jurusan, dan usulan divisi. Batasnya, contoh ini hanya ilustrasi susunan data. Jumlah siswa yang benar-benar diterima di setiap divisi tetap mengikuti jawaban tempat PKL untuk periode sekolahmu."
+            ]
+          }
+        ],
+        "schemaDescription": "Daftar anggota PKL adalah data awal yang dibaca tempat PKL sebelum menilai apakah kelompokmu bisa diterima, jadi isinya harus lengkap dan konsisten dengan data sekolah."
+      },
+      {
+        "id": "variasi-jurusan",
+        "heading": "Bagaimana memeriksa variasi jurusan dalam kelompok?",
+        "paragraphs": [
+          "Variasi jurusan dalam kelompok diperiksa dengan mencocokkan kompetensi setiap anggota dengan tugas nyata di tiga divisi, bukan sekadar membagi rata jumlah siswa.",
+          "Buka halaman <a href=\"/program/\">program PKL berdasarkan jurusan</a> untuk melihat tugas tiap bidang. Di sana terlihat, misalnya, siswa RPL belajar mengelola website katalog di Divisi Digital Marketing, sedangkan siswa Perkantoran belajar pencatatan pesanan dan administrasi di Divisi Produksi dan Administrasi Operasional. Kelompok yang jurusannya beragam biasanya lebih mudah dibagi ke beberapa divisi."
+        ],
+        "subSections": [
+          {
+            "heading": "Checklist bukti variasi jurusan",
+            "paragraphs": [
+              "Sebelum mengirim pengajuan, pastikan: (1) setiap anggota sudah mencantumkan jurusan sesuai data sekolah, (2) usulan divisi sudah sesuai halaman program, (3) tugas yang diminta sekolah untuk tiap jurusan sudah dicatat, dan (4) ada alternatif divisi bila pilihan pertama penuh. Checklist ini membantu guru pembimbing menilai kecocokan sejak awal."
+            ]
+          }
+        ],
+        "schemaDescription": "Variasi jurusan dalam kelompok diperiksa dengan mencocokkan kompetensi setiap anggota dengan tugas nyata di tiga divisi, bukan sekadar membagi rata jumlah siswa."
+      },
+      {
+        "id": "kapasitas-divisi",
+        "heading": "Kapasitas divisi PKL dalam konteks program",
+        "paragraphs": [
+          "Kapasitas divisi PKL adalah jumlah peserta yang dapat dibimbing satu divisi pada periode tertentu, sehingga angkanya bisa berubah dan wajib dikonfirmasi langsung.",
+          "Setiap divisi punya mentor dan pekerjaan yang terbatas. Jika terlalu banyak siswa ditempatkan di satu divisi, bimbingan menjadi kurang fokus. Karena itu, halaman pendaftaran magang.web.id meminta calon peserta menyampaikan jurusan, jumlah peserta, serta tanggal mulai dan selesai, agar kuota divisi dapat dicek sebelum berkas dikirim."
+        ],
+        "image": {
+          "src": "/galeri/pkl-produksi-hardbox-souvenir-malang.webp",
+          "alt": "Dua siswi PKL merakit hardbox souvenir di lantai ruang produksi sebagai contoh tugas Divisi Produksi",
+          "width": 1128,
+          "height": 1394
+        },
+        "subSections": [
+          {
+            "heading": "Bagaimana membedakan data aktual dan contoh kapasitas divisi?",
+            "paragraphs": [
+              "Data aktual adalah jawaban tertulis tempat PKL tentang berapa siswa yang dapat diterima di tiap divisi untuk periode sekolahmu. Contoh di artikel, cerita kakak kelas, atau unggahan media sosial bukan data kapasitas. Simpan jawaban resmi itu, lalu sesuaikan pembagian divisi kelompok bila ada divisi yang tidak tersedia."
+            ]
+          }
+        ],
+        "schemaDescription": "Kapasitas divisi PKL adalah jumlah peserta yang dapat dibimbing satu divisi pada periode tertentu, sehingga angkanya bisa berubah dan wajib dikonfirmasi langsung."
+      },
+      {
+        "id": "jadwal-bersama",
+        "heading": "Bagaimana menilai jadwal bersama PKL kelompok?",
+        "paragraphs": [
+          "Jadwal bersama PKL dinilai dari kecocokan periode sekolah dengan ketersediaan divisi, sehingga seluruh anggota kelompok dapat mulai dan selesai pada tanggal yang sama.",
+          "Mengajukan sebagai kelompok berarti tanggal mulai dan selesai sebaiknya seragam. Sampaikan periode dari sekolah sejak pesan pertama. Jam operasional umum di tempat PKL ini adalah Senin sampai Jumat pukul 08.00 sampai 16.00 WIB, sehingga kelompok juga perlu memastikan jadwal sekolah tidak bentrok dengan hari kerja tersebut."
+        ],
+        "subSections": [
+          {
+            "heading": "Pihak yang bertanggung jawab atas jadwal bersama",
+            "paragraphs": [
+              "Koordinator PKL atau bagian Hubin menetapkan periode dari sekolah. Guru pembimbing memastikan jadwal sesuai kebutuhan penilaian. Ketua kelompok menyampaikan periode itu kepada tempat PKL dan meneruskan jawabannya ke seluruh anggota. Tempat PKL kemudian mengonfirmasi apakah periode tersebut dapat diterima untuk divisi yang diusulkan."
+            ]
+          }
+        ],
+        "schemaDescription": "Jadwal bersama PKL dinilai dari kecocokan periode sekolah dengan ketersediaan divisi, sehingga seluruh anggota kelompok dapat mulai dan selesai pada tanggal yang sama."
+      },
+      {
+        "id": "konfirmasi-pembimbing",
+        "heading": "Apa yang harus dikonfirmasi terkait konfirmasi pembimbing PKL?",
+        "paragraphs": [
+          "Konfirmasi pembimbing PKL mencakup persetujuan guru pembimbing atas pembagian divisi dan kesediaan tempat PKL menyediakan mentor untuk setiap divisi yang diusulkan.",
+          "Guru pembimbing perlu tahu siswa mana yang ditempatkan di divisi mana, karena format jurnal dan laporan bisa berbeda antarjurusan. Di sisi tempat PKL, peserta didampingi mentor praktisi di divisi masing-masing, mulai dari pengenalan di minggu pertama sampai evaluasi berkala."
+        ],
+        "subSections": [
+          {
+            "heading": "Bagaimana menindaklanjuti konfirmasi pembimbing melalui kanal resmi?",
+            "paragraphs": [
+              "Gunakan kanal yang tercantum di situs resmi. Untuk program di magang.web.id, ketua kelompok atau guru pembimbing dapat <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">menanyakan kapasitas divisi kepada admin magang.web.id lewat WhatsApp</a>, lalu meneruskan jawabannya kepada sekolah. Hindari nomor yang beredar di grup percakapan tanpa sumber jelas."
+            ]
+          },
+          {
+            "heading": "Bukti yang diperiksa sebelum memilih tempat PKL kelompok",
+            "paragraphs": [
+              "Baca halaman <a href=\"/tempat-pkl-malang/\">Tempat PKL di Malang untuk Siswa SMK</a> yang menyarankan pengajuan kelompok mencantumkan jumlah siswa dan jurusan masing-masing sebelum membuat komitmen jadwal. Lihat juga <a href=\"/aktivitas-magang/\">aktivitas harian peserta magang</a> untuk gambaran pekerjaan di tiap divisi. Jangan menganggap kuota sudah pasti sebelum ada jawaban tertulis."
+            ]
+          }
+        ],
+        "schemaDescription": "Konfirmasi pembimbing PKL mencakup persetujuan guru pembimbing atas pembagian divisi dan kesediaan tempat PKL menyediakan mentor untuk setiap divisi yang diusulkan."
+      }
+    ],
+    "faqId": "faq-pkl-kelompok",
+    "faqHeading": "Pertanyaan sebelum mengajukan program PKL kelompok",
+    "faqIntro": "Pertanyaan berikut sering muncul dari siswa dan koordinator PKL yang ingin mengajukan PKL bersama teman satu sekolah.",
+    "faqs": [
+      [
+        "Apakah bisa mendaftar PKL bersama teman satu sekolah?",
+        "Bisa. Siswa satu sekolah dapat mengajukan PKL sebagai satu kelompok di magang.web.id. Sampaikan daftar anggota, jurusan masing-masing, jumlah siswa, dan periode dari sekolah sejak pengajuan pertama. Tempat PKL kemudian mengecek kapasitas setiap divisi sebelum memberi jawaban apakah seluruh anggota dapat diterima pada periode tersebut."
+      ],
+      [
+        "Apakah semua anggota kelompok harus berada di divisi yang sama?",
+        "Tidak harus. Anggota kelompok dapat diusulkan ke divisi berbeda sesuai jurusan, misalnya RPL ke Digital Marketing, DKV ke DKV/Multimedia, dan Perkantoran ke Produksi dan Administrasi Operasional. Pembagian akhir tetap mengikuti kapasitas divisi dan konfirmasi tempat PKL, jadi siapkan alternatif bila satu divisi sudah penuh."
+      ],
+      [
+        "Berapa jumlah maksimal siswa dalam satu kelompok PKL?",
+        "Jumlah maksimal tidak ditetapkan dalam artikel ini karena kapasitas bergantung pada divisi dan periode. Cara paling aman adalah menyebutkan jumlah siswa serta jurusan setiap anggota saat bertanya, lalu menunggu jawaban tertulis. Jika kapasitas terbatas, kelompok dapat dibagi ke beberapa divisi atau periode yang berbeda."
+      ],
+      [
+        "Siapa yang sebaiknya menghubungi tempat PKL atas nama kelompok?",
+        "Sebaiknya satu orang saja, yaitu ketua kelompok atau guru pembimbing, agar informasi tidak simpang siur. Orang ini mengirim daftar anggota, menanyakan kapasitas divisi, dan meneruskan setiap jawaban kepada anggota lain serta sekolah. Simpan semua percakapan resmi sebagai bukti sebelum berkas pengajuan dikirim."
+      ],
+      [
+        "Apakah ada biaya untuk PKL kelompok di magang.web.id?",
+        "Program PKL dan magang di magang.web.id tidak memungut biaya pendaftaran, baik untuk peserta perorangan maupun kelompok. Peserta yang menyelesaikan periode dengan baik mendapatkan penilaian sesuai format sekolah dan sertifikat dari CV. Saudagar Kaya Abadi. Biaya pribadi seperti transportasi dan makan tetap ditanggung masing-masing siswa."
+      ]
+    ],
+    "closingSection": {
+      "id": "langkah-berikutnya",
+      "heading": "Langkah berikutnya setelah menilai konfirmasi pembimbing",
+      "paragraphs": [
+        "Setelah daftar anggota, variasi jurusan, kapasitas divisi, jadwal bersama, dan konfirmasi pembimbing jelas, kelompokmu siap mengajukan penempatan melalui kanal resmi.",
+        "Ajukan kebutuhan spesifik kelompokmu: jumlah siswa, jurusan, usulan divisi, periode, dan nama guru pembimbing. Pelajari <a href=\"/program/\">pilihan program PKL berdasarkan bidang</a>, lalu <a href=\"/daftar/\">ajukan daftar anggota lewat halaman pendaftaran PKL</a> atau <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">diskusikan konfirmasi pembimbing dengan admin magang.web.id</a>."
+      ],
+      "schemaDescription": "Setelah daftar anggota, variasi jurusan, kapasitas divisi, jadwal bersama, dan konfirmasi pembimbing jelas, kelompokmu siap mengajukan penempatan melalui kanal resmi."
+    },
+    "related": [
+      [
+        "Tempat PKL di Malang untuk Siswa SMK",
+        "/tempat-pkl-malang/"
+      ],
+      [
+        "Program PKL berdasarkan jurusan",
+        "/program/"
+      ],
+      [
+        "Formulir pendaftaran PKL",
+        "/daftar/"
+      ]
+    ],
+    "aboutName": "Pembagian divisi PKL kelompok siswa SMK",
+    "citations": [
+      "https://repositori.kemendikdasmen.go.id/36483/",
+      "https://magang.web.id/tempat-pkl-malang/",
+      "https://magang.web.id/program/"
+    ],
+    "itemList": {
+      "name": "Langkah pembagian divisi PKL kelompok siswa SMK",
+      "items": [
+        "Susun daftar anggota lengkap dengan jurusan",
+        "Cocokkan variasi jurusan dengan tiga divisi",
+        "Tanyakan kapasitas divisi untuk periode sekolah",
+        "Sepakati jadwal bersama dengan guru pembimbing",
+        "Simpan konfirmasi pembimbing secara tertulis",
+        "Ajukan daftar anggota melalui halaman pendaftaran"
+      ]
+    },
+    "relatedLinks": [
+      "https://magang.web.id/program/",
+      "https://magang.web.id/daftar/",
+      "https://magang.web.id/aktivitas-magang/"
+    ]
+  },
+  {
     "slug": "koordinasi-pkl-siswa-luar-kota-oleh-sekolah",
     "category": "Panduan PKL",
     "title": "Koordinasi PKL Siswa Luar Kota oleh Sekolah Jelang Berangkat",
