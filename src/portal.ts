@@ -858,6 +858,161 @@ export const articles: Article[] = [
       'https://magang.web.id/blog/perusahaan-yang-menerima-magang-mahasiswa-di-malang/',
     ],
   },
+  {
+    slug: 'pendaftaran-pkl-smk-malang-2027',
+    category: 'Panduan PKL',
+    title: 'Pendaftaran PKL SMK Malang 2027 Rencana hingga Konfirmasi',
+    metaTitle: 'Pendaftaran PKL SMK Malang 2027 Rencana hingga Konfirmasi',
+    description:
+      'Daftar PKL SMK Malang 2027 mulai dari kalender sekolah, pilihan jurusan, dan data peserta. Cek kuota lewat kanal resmi sebelum mengajukan jadwal.',
+    thumbnail: '/blog/pendaftaran-pkl-smk-malang-2027.webp',
+    thumbnailAlt: 'Peserta PKL jurusan RPL menulis kode website di laptop, ilustrasi pendaftaran PKL SMK Malang 2027',
+    publishedAt: '18 Desember 2026',
+    datePublished: '2026-12-18T08:00:00+07:00',
+    dateModified: '2026-12-18T08:00:00+07:00',
+    readTime: '6 menit baca',
+    lead:
+      'Pendaftaran PKL SMK Malang 2027 dimulai dari rencana sekolah, yaitu memastikan kalender, jurusan, dan jumlah peserta. Setelah itu, cek kuota dan tindak lanjut melalui kanal resmi sebelum mengirim berkas.',
+    summaryBullets: [
+      'Mulai dari kalender sekolah dan periode PKL yang sudah ditetapkan guru pembimbing.',
+      'Pastikan pilihan jurusan dan bukti pendukungnya sudah siap sebelum menghubungi tempat PKL.',
+      'Catat jumlah dan data peserta secara akurat, karena data ini dipakai untuk penempatan.',
+      'Tanyakan status kuota dan tindak lanjut melalui kanal resmi, bukan dari informasi yang beredar.',
+    ],
+    sections: [
+      {
+        id: 'kalender-sekolah',
+        heading: 'Apa yang perlu diketahui tentang kalender sekolah?',
+        schemaDescription:
+          'Kalender sekolah menentukan kapan PKL dapat dijalankan, sehingga siswa perlu mencocokkan periode pelaksanaan dengan jadwal sekolah sebelum mengajukan tanggal.',
+        paragraphs: [
+          'Kalender sekolah menentukan kapan PKL dapat dijalankan dan kapan laporan harus dikumpulkan. Periode ini biasanya diumumkan sekolah, sehingga siswa perlu memeriksanya lebih dulu sebelum menghubungi tempat PKL.',
+          'Catat tanggal mulai, tanggal selesai, dan tenggat surat balasan dari sekolah. Informasi ini menjadi dasar untuk memilih tanggal yang realistis, tanpa menebak jadwal dari unggahan pihak ketiga.',
+        ],
+        subSections: [
+          {
+            heading: 'Contoh konkret kalender sekolah dan batas penerapannya',
+            paragraphs: [
+              'Misalnya sekolah menetapkan periode PKL dan batas pengumpulan surat balasan. Dari dua tanggal itu, siswa dapat menentukan kapan harus meminta kuota ke tempat PKL dan kapan berkas harus siap.',
+              'Batas penerapannya jelas: kalender sekolah adalah acuan utama, sedangkan jadwal di tempat PKL tetap perlu dikonfirmasi. Jika belum ada pengumuman resmi, jangan menyimpulkan tanggal sendiri.',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'pilihan-jurusan',
+        heading: 'Bagaimana menyiapkan dan memeriksa pilihan jurusan?',
+        schemaDescription:
+          'Pilihan jurusan PKL disiapkan dengan mencocokkan kompetensi siswa dengan bidang tempat PKL, lalu mencatat bukti pendukung seperti nilai dan tugas yang pernah dikerjakan.',
+        paragraphs: [
+          'Pilihan jurusan dicocokkan dengan bidang kerja di tempat PKL. Siswa RPL dapat meninjau pekerjaan pengembangan web, siswa DKV dapat meninjau desain dan foto produk, sedangkan siswa perkantoran dapat meninjau administrasi operasional.',
+          'Siapkan juga bukti kompetensi, misalnya contoh tugas atau portofolio sederhana. Bukti ini membantu tim tempat PKL memahami kemampuan siswa sebelum menentukan penempatan.',
+        ],
+        subSections: [
+          {
+            heading: 'Checklist bukti pilihan jurusan',
+            paragraphs: [
+              'Gunakan daftar berikut sebelum mengajukan jurusan: (1) jurusan sudah sesuai dengan data sekolah, (2) bidang PKL yang diminati dicatat, (3) contoh tugas atau portofolio tersedia, (4) nama guru pembimbing sudah diketahui.',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'data-peserta',
+        heading: 'Mengapa data peserta penting dalam program ini?',
+        schemaDescription:
+          'Data peserta PKL berisi nama, kelas, jurusan, dan kontak yang dipakai tempat PKL untuk menyiapkan penempatan dan administrasi.',
+        paragraphs: [
+          'Data peserta dipakai tempat PKL untuk menyiapkan penempatan, pembimbing, dan administrasi. Data yang salah atau tidak lengkap dapat menunda penerimaan, terutama jika peserta dikirim berkelompok.',
+          'Gunakan data aktual dari sekolah, bukan contoh data. Pastikan nama, kelas, jurusan, dan nomor kontak sudah diperiksa oleh guru pembimbing sebelum dikirim.',
+        ],
+      },
+      {
+        id: 'pengajuan-tanggal',
+        heading: 'Siapa yang perlu dilibatkan saat membahas pengajuan tanggal?',
+        schemaDescription:
+          'Pengajuan tanggal PKL melibatkan siswa, guru pembimbing, dan koordinator Hubin, lalu dikonfirmasi ke tempat PKL melalui kanal resmi.',
+        paragraphs: [
+          'Pembahasan tanggal sebaiknya melibatkan siswa, guru pembimbing, dan koordinator Hubin. Ketiganya perlu tahu periode yang diajukan agar tidak ada jadwal yang bertabrakan dengan kegiatan sekolah.',
+          'Setelah sekolah menyetujui, ajukan tanggal ke tempat PKL melalui kanal resmi dan simpan bukti komunikasinya.',
+        ],
+        subSections: [
+          {
+            heading: 'Pihak yang bertanggung jawab atas pengajuan tanggal',
+            paragraphs: [
+              'Siswa mengumpulkan informasi awal, guru pembimbing menilai kesesuaian dengan program sekolah, dan koordinator Hubin memastikan pengajuan sesuai alur sekolah.',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'kuota-tindak-lanjut',
+        heading: 'Apa yang harus dikonfirmasi terkait kuota dan tindak lanjut?',
+        schemaDescription:
+          'Status kuota dan tindak lanjut PKL dikonfirmasi lewat kanal resmi tempat PKL, dan keputusan diambil setelah ada jawaban tertulis.',
+        paragraphs: [
+          'Kuota tiap tempat PKL bisa berubah, sehingga status yang diperoleh dari informasi lama perlu dikonfirmasi ulang. Tanyakan kuota, bidang yang dibuka, dan tanggal mulai langsung kepada tim tempat PKL.',
+          'Jangan memberi komitmen jadwal sebelum jawaban tertulis diterima. Jika belum ada jawaban, kirim satu pengingat melalui kanal resmi dan informasikan perkembangannya kepada guru pembimbing.',
+        ],
+        subSections: [
+          {
+            heading: 'Bagaimana menindaklanjuti status melalui kanal resmi?',
+            paragraphs: [
+              'Gunakan halaman pendaftaran di magang.web.id untuk mengajukan kebutuhan spesifik. Sebutkan nama sekolah, jurusan, jumlah peserta, dan periode yang diinginkan agar tim dapat meninjau kuota dengan cepat.',
+              'Bukti yang perlu disimpan meliputi tangkapan layar atau salinan pesan, nama petugas yang menjawab, dan tanggal konfirmasi. Informasi tentang tempat PKL di Malang juga tersedia di halaman tempat PKL.',
+            ],
+          },
+        ],
+      },
+    ],
+    faqId: 'pertanyaan-pendaftaran-pkl-2027',
+    faqHeading: 'Pertanyaan sebelum mendaftar PKL 2027',
+    faqIntro:
+      'Pertanyaan berikut sering muncul dari siswa dan koordinator PKL sebelum pengajuan dibuat. Jawaban di bawah membantu menyiapkan berkas dengan lebih tertib.',
+    faqs: [
+      [
+        'Bagaimana cara mendaftar PKL?',
+        'Mulai dari kalender sekolah, pilih jurusan dan bidang yang sesuai, siapkan data peserta, lalu ajukan kebutuhan melalui kanal resmi. Setelah tempat PKL memberi jawaban tertulis, berkas dapat dikirim sesuai alur sekolah.',
+      ],
+      [
+        'Apa yang perlu diketahui tentang kalender sekolah?',
+        'Kalender sekolah memuat periode PKL, tenggat surat balasan, dan tanggal laporan. Periode ini menjadi acuan utama sebelum siswa menghubungi tempat PKL.',
+      ],
+      [
+        'Kapan pendaftaran PKL tahun 2027 dibuka?',
+        'Belum ada tanggal pembukaan 2027 yang bisa dipastikan dari halaman yang diperiksa. Pantau pengumuman sekolah dan halaman pendaftaran magang.web.id untuk tanggal resmi.',
+      ],
+      [
+        'Apakah data peserta harus diperiksa guru?',
+        'Data peserta sebaiknya diperiksa guru pembimbing sebelum dikirim. Dengan begitu, nama, kelas, jurusan, dan kontak sudah sesuai dengan data sekolah.',
+      ],
+      [
+        'Bagaimana jika kuota tempat PKL belum jelas?',
+        'Tanyakan status kuota melalui kanal resmi dan jangan memberi komitmen jadwal sebelum ada jawaban tertulis. Siapkan dua pilihan cadangan dengan bidang serupa jika diperlukan.',
+      ],
+    ],
+    closingSection: {
+      id: 'langkah-berikutnya',
+      heading: 'Langkah berikutnya setelah kuota dan tindak lanjut jelas',
+      schemaDescription:
+        'Setelah kuota dan tindak lanjut jelas, ajukan kebutuhan spesifik melalui halaman pendaftaran magang.web.id dan lanjutkan dengan persetujuan sekolah.',
+      paragraphs: [
+        'Setelah kuota dan tindak lanjut jelas, ajukan kebutuhan spesifik melalui halaman pendaftaran magang.web.id. Sertakan jurusan, jumlah peserta, dan periode yang diinginkan.',
+        'Pelajari juga halaman <a href="/tempat-pkl-malang/">Tempat PKL di Malang untuk Siswa SMK</a> untuk membandingkan bidang yang tersedia. Jika data sudah lengkap, lanjutkan ke <a href="/daftar/">formulir pendaftaran</a>.',
+      ],
+    },
+    related: [
+      ['Tempat PKL di Malang untuk Siswa SMK', '/tempat-pkl-malang/'],
+      ['Perusahaan yang menerima PKL SMK di Malang', '/blog/perusahaan-yang-menerima-pkl-smk-di-malang/'],
+      ['Formulir pendaftaran PKL', '/daftar/'],
+    ],
+    aboutName: 'Pendaftaran PKL SMK Malang 2027',
+    citations: [
+      'https://repositori.kemendikdasmen.go.id/36483/',
+      'https://magang.web.id/tempat-pkl-malang/',
+    ],
+    relatedLinks: ['https://magang.web.id/tempat-pkl-malang/', 'https://magang.web.id/daftar/', 'https://magang.web.id/dokumen-pkl/'],
+  },
 ];
 
 export const templates = [
