@@ -1013,6 +1013,214 @@ export const articles: Article[] = [
     ],
     relatedLinks: ['https://magang.web.id/tempat-pkl-malang/', 'https://magang.web.id/daftar/', 'https://magang.web.id/dokumen-pkl/'],
   },
+  {
+    slug: 'tempat-pkl-untuk-siswa-kelas-11-smk',
+    category: 'Panduan PKL',
+    title: 'Menentukan Waktu PKL Siswa Kelas 11 dan 12 SMK di Malang',
+    metaTitle: 'Menentukan Waktu PKL Siswa Kelas 11 dan 12 SMK di Malang',
+    description:
+      'Tentukan waktu PKL siswa kelas 11 dan 12 SMK dari kalender sekolah, target belajar, dan jadwal ujian. Cocokkan periode, lalu konfirmasi ke guru.',
+    thumbnail: '/blog/tempat-pkl-untuk-siswa-kelas-11-smk.webp',
+    thumbnailAlt: 'Siswa SMK kelas 11 menyiapkan jadwal PKL di meja belajar, ilustrasi penentuan waktu PKL',
+    publishedAt: '18 Desember 2026',
+    datePublished: '2026-12-18T08:00:00+07:00',
+    dateModified: '2026-12-18T08:00:00+07:00',
+    readTime: '6 menit baca',
+    lead:
+      'Waktu PKL untuk siswa kelas 11 dan 12 ditentukan oleh kalender sekolah dan kesiapan kompetensi, bukan semata tingkat kelas atau ketersediaan perusahaan.',
+    summaryBullets: [
+      'Mulai dari kalender sekolah dan periode yang sudah ditetapkan guru pembimbing.',
+      'Catat target pembelajaran per tingkat sebelum mengajukan tanggal.',
+      'Periksa benturan dengan ujian dan kegiatan sekolah lainnya.',
+      'Konfirmasi usulan periode ke guru pembimbing sebelum menghubungi tempat PKL.',
+    ],
+    sections: [
+      {
+        id: 'kalender-sekolah',
+        heading: 'Apa yang perlu diketahui tentang jadwal sekolah per tingkat?',
+        schemaDescription:
+          'Jadwal sekolah per tingkat menentukan kapan siswa kelas 11 dan kelas 12 dapat mengikuti PKL. Setiap tingkat bisa memiliki jadwal yang berbeda, sehingga usulan periode perlu dibuat untuk tingkat yang tepat.',
+        paragraphs: [
+          'Jadwal sekolah per tingkat menentukan kapan siswa kelas 11 dan kelas 12 dapat mengikuti PKL. Setiap tingkat bisa memiliki jadwal yang berbeda, sehingga usulan periode perlu dibuat untuk tingkat yang tepat.',
+          'Gunakan kalender resmi dari sekolah sebagai acuan utama. Informasi dari pihak ketiga sering tidak mencerminkan perubahan terbaru.',
+        ],
+      },
+      {
+        id: 'target-belajar',
+        heading: 'Bagaimana menyiapkan target pembelajaran PKL?',
+        schemaDescription:
+          'Target pembelajaran PKL menjelaskan kompetensi yang ingin dicapai siswa selama periode magang. Target ini membantu siswa memilih tempat dengan tugas yang sesuai.',
+        paragraphs: [
+          'Target pembelajaran PKL menjelaskan kompetensi yang ingin dicapai siswa selama periode magang. Target ini membantu siswa memilih tempat dengan tugas yang sesuai.',
+          'Tulis tiga sampai lima target yang bisa diamati, misalnya membuat laporan, mengikuti rapat, atau mengerjakan tugas sesuai jurusan.',
+        ],
+      },
+      {
+        id: 'ujian-jadwal',
+        heading: 'Mengapa ujian dan benturan jadwal penting?',
+        schemaDescription:
+          'Ujian dan kegiatan sekolah dapat bertabrakan dengan periode PKL. Benturan jadwal membuat siswa sulit mengikuti kedua kegiatan dengan baik.',
+        paragraphs: [
+          'Ujian dan kegiatan sekolah dapat bertabrakan dengan periode PKL. Benturan jadwal membuat siswa sulit mengikuti kedua kegiatan dengan baik.',
+          'Periksa kalender ujian sebelum mengusulkan tanggal, lalu sisakan jeda agar siswa dapat mempersiapkan laporan.',
+        ],
+      },
+    ],
+    faqId: 'pertanyaan-tempat-pkl-untuk-siswa-kelas-11-smk',
+    faqHeading: 'Pertanyaan sebelum menentukan PKL',
+    faqIntro:
+      'Pertanyaan berikut sering muncul dari siswa dan koordinator PKL sebelum jadwal diajukan.',
+    faqs: [
+      [
+        'Kapan siswa kelas 11 sebaiknya mulai mencari tempat PKL?',
+        'Siswa sebaiknya mulai setelah sekolah mengumumkan periode PKL dan tenggat surat balasan. Dengan begitu, usulan kuota dibuat sesuai jadwal resmi.',
+      ],
+      [
+        'Apakah siswa kelas 11 dan 12 boleh mengambil periode yang sama?',
+        'Hal ini bergantung pada kebijakan sekolah dan kapasitas tempat PKL. Konfirmasikan kedua hal tersebut kepada guru pembimbing.',
+      ],
+      [
+        'Siapa yang perlu dilibatkan saat membahas periode PKL?',
+        'Siswa, guru pembimbing, dan koordinator PKL sebaiknya dilibatkan. Keputusan akhir mengikuti persetujuan sekolah.',
+      ],
+      [
+        'Bagaimana jika jadwal bertabrakan dengan ujian?',
+        'Usulkan periode alternatif kepada guru pembimbing sebelum mengirim pengajuan ke tempat PKL. Jangan memberi komitmen jadwal yang belum disetujui.',
+      ],
+      [
+        'Bagaimana memastikan kuota sebelum mengajukan tanggal?',
+        'Tanyakan kuota dan tanggal mulai langsung ke tempat PKL melalui kanal resmi, lalu simpan jawaban tertulis sebagai bukti.',
+      ],
+    ],
+    closingSection: {
+      id: 'langkah-berikutnya',
+      heading: 'Langkah berikutnya setelah jadwal PKL disetujui sekolah',
+      schemaDescription:
+        'Setelah sekolah menyetujui periode, ajukan kebutuhan spesifik melalui halaman pendaftaran magang.web.id dan sertakan jurusan serta jumlah peserta.',
+      paragraphs: [
+        'Setelah sekolah menyetujui periode, ajukan kebutuhan spesifik melalui halaman pendaftaran magang.web.id dan sertakan jurusan serta jumlah peserta.',
+        'Pelajari juga halaman tempat PKL di Malang untuk melihat bidang yang tersedia sebelum memilih.',
+      ],
+    },
+    related: [
+      ['Tempat PKL di Malang untuk Siswa SMK', '/tempat-pkl-malang/'],
+      ['Pendaftaran PKL SMK Malang 2027 Rencana hingga Konfirmasi', '/blog/pendaftaran-pkl-smk-malang-2027/'],
+      ['Formulir pendaftaran PKL', '/daftar/'],
+    ],
+    aboutName: 'Menentukan waktu PKL untuk siswa kelas 11 dan 12 SMK',
+    citations: [
+      'https://repositori.kemendikdasmen.go.id/36483/',
+      'https://magang.web.id/tempat-pkl-malang/',
+    ],
+    relatedLinks: [
+      'https://magang.web.id/tempat-pkl-malang/',
+      'https://magang.web.id/daftar/',
+    ],
+  },
+  {
+    slug: 'tempat-pkl-sesuai-jurusan-smk',
+    category: 'Panduan PKL',
+    title: 'Memilih Tempat PKL Sesuai Jurusan SMK dan Kompetensi Digital',
+    metaTitle: 'Memilih Tempat PKL Sesuai Jurusan SMK dan Kompetensi Digital',
+    description:
+      'Pilih tempat PKL sesuai jurusan SMK dan kompetensi digital. Pemetaan enam jurusan dan tiga divisi membantu siswa mencocokkan tugas sejak awal.',
+    thumbnail: '/blog/tempat-pkl-sesuai-jurusan-smk.webp',
+    thumbnailAlt: 'Siswa SMK jurusan desain menyiapkan karya untuk pemilihan tempat PKL sesuai jurusan',
+    publishedAt: '18 Desember 2026',
+    datePublished: '2026-12-18T08:00:00+07:00',
+    dateModified: '2026-12-18T08:00:00+07:00',
+    readTime: '6 menit baca',
+    lead:
+      'Tempat PKL yang tepat dipilih dari kesesuaian jurusan, bidang kerja, dan kompetensi digital yang bisa dilatih selama periode magang.',
+    summaryBullets: [
+      'Petakan jurusan dan bidang kerja sebelum menghubungi tempat PKL.',
+      'Pilih tiga divisi sebagai pilihan utama dan dua sebagai cadangan.',
+      'Siapkan contoh hasil belajar atau tugas untuk menunjukkan kompetensi awal.',
+      'Diskusikan penempatan dengan guru pembimbing sebelum mengambil keputusan.',
+    ],
+    sections: [
+      {
+        id: 'pemetaan-jurusan',
+        heading: 'Apa yang perlu diketahui tentang pemetaan enam jurusan?',
+        schemaDescription:
+          'Pemetaan enam jurusan membantu siswa melihat bidang yang paling dekat dengan kompetensinya, mulai dari pengembangan web, desain, pemasaran, jaringan, hingga administrasi.',
+        paragraphs: [
+          'Pemetaan enam jurusan membantu siswa melihat bidang yang paling dekat dengan kompetensinya, mulai dari pengembangan web, desain, pemasaran, jaringan, hingga administrasi.',
+          'Setiap jurusan memiliki tugas harian yang berbeda. Dengan pemetaan, siswa dapat membandingkan tugas tersebut dengan target belajar.',
+        ],
+      },
+      {
+        id: 'pilihan-divisi',
+        heading: 'Bagaimana menyiapkan pilihan tiga divisi?',
+        schemaDescription:
+          'Tiga pilihan divisi memberi ruang bagi tempat PKL untuk menilai kebutuhan dan kapasitasnya. Urutkan pilihan dari yang paling sesuai dengan jurusan.',
+        paragraphs: [
+          'Tiga pilihan divisi memberi ruang bagi tempat PKL untuk menilai kebutuhan dan kapasitasnya. Urutkan pilihan dari yang paling sesuai dengan jurusan.',
+          'Tulis alasan singkat untuk setiap pilihan agar guru dan tempat PKL memahami minat siswa.',
+        ],
+      },
+      {
+        id: 'kompetensi-awal',
+        heading: 'Mengapa kompetensi awal penting untuk penempatan?',
+        schemaDescription:
+          'Kompetensi awal menunjukkan apa yang sudah bisa dikerjakan siswa, seperti mengoperasikan aplikasi atau membuat dokumen. Informasi ini membantu tempat PKL menyusun tugas yang realistis.',
+        paragraphs: [
+          'Kompetensi awal menunjukkan apa yang sudah bisa dikerjakan siswa, seperti mengoperasikan aplikasi atau membuat dokumen. Informasi ini membantu tempat PKL menyusun tugas yang realistis.',
+          'Siapkan contoh tugas atau portofolio sederhana sebagai bukti kemampuan.',
+        ],
+      },
+    ],
+    faqId: 'pertanyaan-tempat-pkl-sesuai-jurusan-smk',
+    faqHeading: 'Pertanyaan sebelum menentukan PKL',
+    faqIntro:
+      'Pertanyaan berikut sering muncul dari siswa dan koordinator PKL sebelum jadwal diajukan.',
+    faqs: [
+      [
+        'Apakah tersedia tempat PKL sesuai jurusan saya?',
+        'Ketersediaan bergantung pada kuota dan bidang yang dibuka pada periode tertentu. Konfirmasikan langsung kepada tim tempat PKL melalui kanal resmi.',
+      ],
+      [
+        'Apa saja jurusan yang biasanya cocok dengan bidang digital?',
+        'Jurusan seperti RPL, PPLG, DKV, dan Multimedia sering dikaitkan dengan bidang digital. Kecocokan akhir tetap ditentukan oleh tugas dan kesediaan tempat PKL.',
+      ],
+      [
+        'Bagaimana memilih antara divisi yang berbeda?',
+        'Pilih divisi yang sesuai jurusan dan target belajar. Diskusikan pilihan tersebut dengan guru pembimbing sebelum mengajukan.',
+      ],
+      [
+        'Apakah siswa perlu menyiapkan contoh karya?',
+        'Contoh karya membantu tempat PKL memahami kompetensi awal. Siapkan contoh yang relevan dengan jurusan dan bidang yang diminati.',
+      ],
+      [
+        'Bagaimana jika pilihan utama penuh?',
+        'Gunakan pilihan cadangan yang setara bidangnya, lalu informasikan perubahan tersebut kepada guru pembimbing.',
+      ],
+    ],
+    closingSection: {
+      id: 'langkah-berikutnya',
+      heading: 'Langkah berikutnya setelah memilih bidang PKL',
+      schemaDescription:
+        'Setelah bidang dipilih, ajukan kebutuhan melalui halaman program magang.web.id dan sebutkan jurusan serta periode yang diinginkan.',
+      paragraphs: [
+        'Setelah bidang dipilih, ajukan kebutuhan melalui halaman program magang.web.id dan sebutkan jurusan serta periode yang diinginkan.',
+        'Bandingkan juga tempat PKL di Malang sebelum mengambil keputusan akhir bersama guru pembimbing.',
+      ],
+    },
+    related: [
+      ['Tempat PKL di Malang untuk Siswa SMK', '/tempat-pkl-malang/'],
+      ['Pilihan program PKL dan magang', '/program/'],
+      ['Formulir pendaftaran PKL', '/daftar/'],
+    ],
+    aboutName: 'Memilih tempat PKL sesuai jurusan SMK dan kompetensi digital',
+    citations: [
+      'https://magang.web.id/tempat-pkl-malang/',
+      'https://repositori.kemendikdasmen.go.id/36483/',
+    ],
+    relatedLinks: [
+      'https://magang.web.id/program/',
+      'https://magang.web.id/daftar/',
+    ],
+  },
 ];
 
 export const templates = [
