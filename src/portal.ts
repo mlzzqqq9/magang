@@ -234,6 +234,234 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    "slug": "koordinasi-pkl-siswa-luar-kota-oleh-sekolah",
+    "category": "Panduan PKL",
+    "title": "Koordinasi PKL Siswa Luar Kota oleh Sekolah Jelang Berangkat",
+    "metaTitle": "Koordinasi PKL Siswa Luar Kota oleh Sekolah Jelang Berangkat",
+    "description": "Koordinasi PKL siswa luar kota oleh sekolah dimulai dari kota asal, tanggal, transportasi, dan kontak pendamping. Ajukan penempatan di Malang.",
+    "thumbnail": "/blog/koordinasi-pkl-siswa-luar-kota-oleh-sekolah.webp",
+    "thumbnailAlt": "Guru, siswa SMK, dan orang tua membahas peta rute dan jadwal sebagai koordinasi PKL siswa luar kota oleh sekolah",
+    "publishedAt": "18 Desember 2026",
+    "datePublished": "2026-12-18T12:20:00+07:00",
+    "dateModified": "2026-12-18T12:20:00+07:00",
+    "readTime": "7 menit baca",
+    "lead": "Koordinasi PKL siswa luar kota oleh sekolah berarti sekolah mengonfirmasi penempatan di Malang lebih dulu, lalu mengatur jadwal, perjalanan, pendampingan, dan komunikasi dengan orang tua. Urutan ini mencegah siswa memesan tiket atau tempat tinggal sebelum tanggal PKL benar-benar disetujui tempat PKL.",
+    "summaryBullets": [
+      "Catat kota asal siswa dan bandingkan dengan lokasi PKL di Cemorokandang, Kota Malang.",
+      "Pastikan sekolah, wali murid, dan siswa memegang dokumen persetujuan yang sama.",
+      "Konfirmasi tanggal mulai dan selesai secara tertulis sebelum memesan perjalanan.",
+      "Atur transportasi dan tempat tinggal hanya setelah penempatan disetujui.",
+      "Simpan kontak pendamping dari sekolah dan dari tempat PKL melalui kanal resmi."
+    ],
+    "sections": [
+      {
+        "id": "kota-asal-dan-lokasi-malang",
+        "heading": "Apa yang perlu diketahui tentang kota asal dan lokasi Malang?",
+        "paragraphs": [
+          "Sekolah perlu mencatat kota asal setiap siswa dan membandingkannya dengan lokasi PKL di Cemorokandang, Kota Malang, agar rencana perjalanan, waktu tempuh, dan tempat tinggal realistis.",
+          "Informasi kota asal menentukan banyak keputusan lain. Siswa yang berangkat dari kota terdekat mungkin cukup pulang setiap akhir pekan, sedangkan siswa dari kota yang jauh biasanya membutuhkan tempat tinggal sementara selama periode PKL. Karena itu, data kota asal sebaiknya dicantumkan sejak pengajuan pertama, bukan setelah penempatan disetujui.",
+          "Program PKL di magang.web.id dilaksanakan secara langsung di satu lokasi, yaitu kantor CV. Saudagar Kaya Abadi di Cemorokandang, Kecamatan Kedungkandang, Kota Malang. Tidak ada cabang di kota lain, sehingga siswa luar kota perlu hadir di Malang selama program berlangsung."
+        ],
+        "table": {
+          "headers": [
+            "Data yang dicatat sekolah",
+            "Alasan data dibutuhkan",
+            "Siapa yang mengisi"
+          ],
+          "rows": [
+            [
+              "Kota asal setiap siswa",
+              "Menentukan perlu tidaknya tempat tinggal sementara",
+              "Koordinator PKL bersama wali kelas"
+            ],
+            [
+              "Jurusan dan bidang PKL yang diminati",
+              "Mencocokkan siswa dengan divisi di tempat PKL",
+              "Siswa dan guru pembimbing"
+            ],
+            [
+              "Periode PKL dari sekolah",
+              "Dasar konfirmasi tanggal ke tempat PKL",
+              "Koordinator PKL atau Hubin"
+            ],
+            [
+              "Kontak wali murid",
+              "Komunikasi darurat dan izin perjalanan",
+              "Wali kelas"
+            ]
+          ]
+        },
+        "subSections": [
+          {
+            "heading": "Contoh konkret kota asal dan lokasi Malang dan batas penerapannya",
+            "paragraphs": [
+              "Halaman <a href=\"/panduan-peserta-luar-kota/\">panduan peserta luar kota</a> menyebut calon peserta dari Pasuruan, Surabaya, Jakarta, Bandung, Yogyakarta, dan kota lain dapat mengajukan magang. Misalnya, sekolah dari Pasuruan dapat menghitung rute ke Cemorokandang, sedangkan sekolah dari Jakarta perlu merencanakan perjalanan antarkota dan tempat tinggal.",
+              "Batas penerapannya jelas: contoh kota hanya menunjukkan bahwa peserta luar kota dapat mengajukan. Kuota, tanggal, dan bidang yang dibuka tetap harus dikonfirmasi untuk periode sekolahmu."
+            ]
+          }
+        ],
+        "schemaDescription": "Sekolah perlu mencatat kota asal setiap siswa dan membandingkannya dengan lokasi PKL di Cemorokandang, Kota Malang, agar rencana perjalanan, waktu tempuh, dan tempat tinggal realistis."
+      },
+      {
+        "id": "koordinasi-sekolah",
+        "heading": "Bagaimana memeriksa koordinasi PKL siswa luar kota oleh sekolah?",
+        "paragraphs": [
+          "Koordinasi sekolah PKL diperiksa dari surat pengantar, persetujuan wali murid, nama guru pembimbing, dan jawaban tertulis tempat PKL tentang kuota serta periode penempatan.",
+          "Siswa luar kota tidak bisa langsung berkonsultasi dengan guru setiap hari selama PKL. Karena itu, semua kesepakatan penting sebaiknya tertulis sebelum berangkat. Koordinator PKL atau bagian Hubin (hubungan industri) biasanya menjadi penghubung resmi antara sekolah dan tempat PKL.",
+          "Direktorat SMK menerbitkan Panduan Praktik Kerja Lapangan pada 2024 sebagai rujukan sekolah dalam merencanakan, melaksanakan, dan menilai PKL. Sekolah dapat memakai panduan itu untuk menentukan dokumen apa saja yang wajib ada sebelum siswa ditempatkan di luar kota."
+        ],
+        "image": {
+          "src": "/galeri/seminar-workshop-pkl-smk-malang.webp",
+          "alt": "Siswa SMK dari beberapa sekolah berseragam jurusan berfoto bersama di kantor tempat PKL di Malang",
+          "width": 1448,
+          "height": 1086
+        },
+        "subSections": [
+          {
+            "heading": "Checklist bukti koordinasi sekolah",
+            "paragraphs": [
+              "Sebelum siswa berangkat, pastikan sekolah memegang: (1) surat pengantar resmi, (2) surat izin atau persetujuan wali murid, (3) nama dan kontak guru pembimbing, (4) jawaban tempat PKL tentang kuota dan bidang, (5) tanggal mulai dan selesai yang sudah disepakati, serta (6) format jurnal dan laporan. Template persiapan berkas tersedia di halaman <a href=\"/dokumen-pkl/\">dokumen PKL</a>."
+            ]
+          }
+        ],
+        "schemaDescription": "Koordinasi sekolah PKL diperiksa dari surat pengantar, persetujuan wali murid, nama guru pembimbing, dan jawaban tertulis tempat PKL tentang kuota serta periode penempatan."
+      },
+      {
+        "id": "konfirmasi-tanggal",
+        "heading": "Mengapa konfirmasi tanggal PKL penting bagi siswa luar kota?",
+        "paragraphs": [
+          "Konfirmasi tanggal PKL penting karena tiket, tempat tinggal, izin orang tua, dan jadwal sekolah bergantung pada tanggal mulai dan selesai yang sudah disetujui tempat PKL.",
+          "Bagi siswa yang tinggal di Malang, pergeseran jadwal satu minggu biasanya mudah diatasi. Bagi siswa luar kota, pergeseran yang sama bisa berarti tiket hangus atau sewa tempat tinggal yang tidak terpakai. Karena itu, sampaikan periode dari sekolah sejak pesan pertama dan minta tempat PKL menjawab apakah periode tersebut dapat diterima."
+        ],
+        "subSections": [
+          {
+            "heading": "Bagaimana membedakan data aktual dan contoh konfirmasi tanggal?",
+            "paragraphs": [
+              "Data aktual adalah tanggal yang dikonfirmasi tempat PKL secara tertulis untuk sekolahmu, termasuk hari pertama hadir. Contoh tanggal di artikel, unggahan media sosial, atau cerita angkatan sebelumnya bukan konfirmasi. Simpan pesan konfirmasi beserta tanggal diterima, lalu teruskan kepada guru pembimbing dan wali murid."
+            ]
+          }
+        ],
+        "schemaDescription": "Konfirmasi tanggal PKL penting karena tiket, tempat tinggal, izin orang tua, dan jadwal sekolah bergantung pada tanggal mulai dan selesai yang sudah disetujui tempat PKL."
+      },
+      {
+        "id": "transportasi-setelah-persetujuan",
+        "heading": "Bagaimana menilai transportasi setelah persetujuan PKL?",
+        "paragraphs": [
+          "Transportasi setelah persetujuan PKL dinilai dari rute kota asal ke Malang, perjalanan harian ke Cemorokandang, biaya selama program, dan siapa yang menanggung setiap bagian perjalanan.",
+          "Urutan yang aman adalah: tunggu persetujuan penempatan, pastikan tanggal, baru pesan perjalanan antarkota. Setelah itu, cek rute harian dari calon tempat tinggal ke lokasi PKL pada jam berangkat dan pulang. Panduan peserta luar kota di magang.web.id juga menyarankan menghitung biaya perjalanan, makan, dan tempat tinggal sesuai lama program."
+        ],
+        "image": {
+          "src": "/galeri/pelepasan-pkl-smk-nu-smkn-11-malang.webp",
+          "alt": "Delapan siswa PKL berbaju batik berdiri berjajar di aula kantor tempat PKL di Malang saat pelepasan",
+          "width": 1600,
+          "height": 900
+        },
+        "subSections": [
+          {
+            "heading": "Pihak yang bertanggung jawab atas transportasi setelah persetujuan",
+            "paragraphs": [
+              "Tiga pihak perlu sepakat sejak awal. Wali murid memutuskan cara berangkat dan biaya pribadi siswa. Sekolah menentukan apakah ada pendampingan saat keberangkatan atau penjemputan. Siswa mencatat rute harian dan melaporkan alamat tempat tinggal kepada guru pembimbing. Tanyakan langsung kepada tempat PKL bila ada ketentuan hari pertama atau titik kedatangan."
+            ]
+          }
+        ],
+        "schemaDescription": "Transportasi setelah persetujuan PKL dinilai dari rute kota asal ke Malang, perjalanan harian ke Cemorokandang, biaya selama program, dan siapa yang menanggung setiap bagian perjalanan."
+      },
+      {
+        "id": "kontak-pendamping",
+        "heading": "Apa yang harus dikonfirmasi terkait kontak pendamping PKL?",
+        "paragraphs": [
+          "Kontak pendamping PKL yang perlu dikonfirmasi meliputi guru pembimbing sekolah, pembimbing dari tempat PKL, dan wali murid, lengkap dengan kanal komunikasi resmi masing-masing.",
+          "Siswa luar kota membutuhkan jalur komunikasi yang jelas ketika ada izin sakit, perubahan jadwal, atau kendala perjalanan. Buat satu lembar kontak berisi nama, peran, dan kanal resmi setiap pendamping, lalu bagikan kepada siswa, wali murid, dan guru pembimbing."
+        ],
+        "subSections": [
+          {
+            "heading": "Bagaimana menindaklanjuti kontak pendamping melalui kanal resmi?",
+            "paragraphs": [
+              "Gunakan kontak yang tercantum di situs resmi tempat PKL, bukan nomor yang beredar di grup percakapan. Untuk program di magang.web.id, sekolah dapat <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">menghubungi admin magang.web.id lewat WhatsApp</a> untuk menanyakan siapa yang menjadi penghubung selama periode PKL."
+            ]
+          },
+          {
+            "heading": "Bukti yang diperiksa sebelum memilih tempat PKL untuk siswa luar kota",
+            "paragraphs": [
+              "Baca halaman <a href=\"/tempat-pkl-malang/\">Tempat PKL di Malang untuk Siswa SMK</a> untuk melihat bidang dan alur pengajuan. Gunakan informasi resmi tersebut sebagai bahan diskusi dengan sekolah, dan jangan menganggap kuota atau tanggal sudah pasti sebelum ada konfirmasi tertulis."
+            ]
+          }
+        ],
+        "schemaDescription": "Kontak pendamping PKL yang perlu dikonfirmasi meliputi guru pembimbing sekolah, pembimbing dari tempat PKL, dan wali murid, lengkap dengan kanal komunikasi resmi masing-masing."
+      }
+    ],
+    "faqId": "faq-pkl-luar-kota",
+    "faqHeading": "Pertanyaan umum tentang koordinasi PKL siswa luar kota",
+    "faqIntro": "Pertanyaan berikut sering diajukan siswa, wali murid, dan koordinator PKL dari luar Malang sebelum mengajukan penempatan.",
+    "faqs": [
+      [
+        "Apakah siswa dari luar Kota Malang bisa PKL di magang.web.id?",
+        "Siswa dari luar Kota Malang dapat mengajukan PKL di magang.web.id. Program dilaksanakan secara langsung di Cemorokandang, Kota Malang, sehingga siswa perlu hadir di lokasi selama periode PKL. Sekolah sebaiknya menyampaikan kota asal, jurusan, jumlah siswa, dan periode sejak pengajuan pertama agar kuota dapat dicek."
+      ],
+      [
+        "Kapan sekolah sebaiknya memesan transportasi untuk siswa PKL luar kota?",
+        "Sekolah dan wali murid sebaiknya memesan transportasi setelah tempat PKL mengonfirmasi penempatan serta tanggal mulai secara tertulis. Memesan lebih awal berisiko jika jadwal bergeser. Setelah konfirmasi diterima, pesan perjalanan antarkota, lalu cek rute harian dari tempat tinggal ke lokasi PKL."
+      ],
+      [
+        "Dokumen apa yang perlu disiapkan sekolah sebelum siswa berangkat?",
+        "Dokumen yang umum disiapkan adalah surat pengantar sekolah, surat izin wali murid, data siswa, nama guru pembimbing, dan jawaban tempat PKL tentang kuota serta periode. Sekolah juga perlu menyiapkan format jurnal dan laporan. Konfirmasikan daftar final kepada tempat PKL sebelum berkas dikirim."
+      ],
+      [
+        "Siapa yang menjadi pendamping siswa PKL luar kota selama di Malang?",
+        "Pendamping siswa PKL luar kota terdiri dari guru pembimbing sekolah yang memantau dari jauh dan pembimbing dari tempat PKL yang mengarahkan pekerjaan harian. Wali murid tetap menjadi kontak darurat. Pastikan ketiga pihak memiliki kontak resmi satu sama lain sebelum siswa berangkat."
+      ],
+      [
+        "Apakah magang.web.id punya cabang di kota lain untuk siswa luar kota?",
+        "Magang.web.id tidak memiliki cabang di kota lain. Seluruh kegiatan PKL dilaksanakan di kantor CV. Saudagar Kaya Abadi, Cemorokandang, Kecamatan Kedungkandang, Kota Malang. Siswa dari luar kota perlu merencanakan perjalanan dan tempat tinggal sementara di Malang sesuai periode PKL yang sudah disetujui."
+      ]
+    ],
+    "closingSection": {
+      "id": "langkah-berikutnya",
+      "heading": "Langkah berikutnya setelah menilai kontak pendamping",
+      "paragraphs": [
+        "Setelah kota asal, tanggal, transportasi, dan kontak pendamping jelas, sekolah dapat mengajukan penempatan siswa luar kota ke Malang melalui formulir atau kanal resmi.",
+        "Ajukan kebutuhan spesifik sekolahmu: kota asal, jurusan, jumlah siswa, periode, dan nama guru pembimbing. Pelajari <a href=\"/program/\">pilihan program PKL berdasarkan bidang</a>, lalu isi <a href=\"/daftar/\">formulir pendaftaran PKL</a> atau <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">diskusikan kota asal dan kontak pendamping dengan admin magang.web.id</a>."
+      ],
+      "schemaDescription": "Setelah kota asal, tanggal, transportasi, dan kontak pendamping jelas, sekolah dapat mengajukan penempatan siswa luar kota ke Malang melalui formulir atau kanal resmi."
+    },
+    "related": [
+      [
+        "Panduan Magang di Malang untuk Peserta Luar Kota",
+        "/panduan-peserta-luar-kota/"
+      ],
+      [
+        "Tempat PKL di Malang untuk Siswa SMK",
+        "/tempat-pkl-malang/"
+      ],
+      [
+        "Formulir pendaftaran PKL",
+        "/daftar/"
+      ]
+    ],
+    "aboutName": "Koordinasi PKL siswa luar kota oleh sekolah",
+    "citations": [
+      "https://kurikulum.kemdikbud.go.id/file/1725502167_manage_file.pdf",
+      "https://magang.web.id/tempat-pkl-malang/",
+      "https://magang.web.id/panduan-peserta-luar-kota/"
+    ],
+    "itemList": {
+      "name": "Langkah koordinasi PKL siswa luar kota oleh sekolah",
+      "items": [
+        "Catat kota asal dan bandingkan dengan lokasi PKL di Malang",
+        "Periksa bukti koordinasi sekolah dan persetujuan wali murid",
+        "Konfirmasi tanggal mulai dan selesai secara tertulis",
+        "Atur transportasi setelah persetujuan penempatan",
+        "Simpan kontak pendamping dari sekolah dan tempat PKL",
+        "Ajukan penempatan melalui formulir atau kanal resmi"
+      ]
+    },
+    "relatedLinks": [
+      "https://magang.web.id/panduan-peserta-luar-kota/",
+      "https://magang.web.id/tempat-pkl-malang/",
+      "https://magang.web.id/daftar/"
+    ]
+  },
+  {
     slug: 'perusahaan-yang-menerima-pkl-smk-di-malang',
     category: 'Panduan PKL',
     title: 'Perusahaan yang Menerima PKL SMK di Malang dan Cara Memilih',
