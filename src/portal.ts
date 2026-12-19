@@ -233,6 +233,184 @@ export interface Article {
 }
 
 export const articles: Article[] = [
+{
+  "slug": "tempat-magang-mahasiswa-semester-akhir",
+  "category": "Magang Mahasiswa",
+  "title": "Tempat Magang Mahasiswa Semester Akhir Sesuai Jadwal Skripsi",
+  "metaTitle": "Tempat Magang Mahasiswa Semester Akhir Sesuai Jadwal Skripsi",
+  "description": "Tempat magang mahasiswa semester akhir perlu selaras dengan skripsi dan izin pembimbing. Cek fleksibilitasnya, lalu ajukan program magangmu.",
+  "thumbnail": "/blog/tempat-magang-mahasiswa-semester-akhir.webp",
+  "thumbnailAlt": "Mahasiswi dan dosen pembimbing menyusun jadwal di buku kalender, ilustrasi perencanaan tempat magang mahasiswa semester akhir bersama tugas akhir",
+  "publishedAt": "19 Desember 2026",
+  "datePublished": "2026-12-19T09:00:00+07:00",
+  "dateModified": "2026-12-19T09:00:00+07:00",
+  "readTime": "7 menit baca",
+  "lead": "Bisa. Tempat magang mahasiswa semester akhir di Malang umumnya tetap menerima pengajuan, asalkan jadwal magang, target proyek, dan tenggat tugas akhir sudah dibicarakan dengan dosen pembimbing sebelum surat pengajuan dikirim ke perusahaan.",
+  "summaryBullets": [
+    "Petakan beban skripsi per bulan sebelum memilih periode magang.",
+    "Tuliskan target akademik magang yang diminta kampus, misalnya SKS, laporan, atau data penelitian.",
+    "Tanyakan fleksibilitas jadwal untuk bimbingan dan seminar secara tertulis sejak awal.",
+    "Rencanakan laporan magang sejak minggu pertama agar tidak bertumpuk dengan naskah skripsi.",
+    "Kantongi persetujuan pembimbing sebelum menerima konfirmasi penempatan."
+  ],
+  "sections": [
+    {
+      "id": "beban-skripsi",
+      "heading": "Apa yang perlu diketahui tentang beban skripsi saat magang?",
+      "paragraphs": [
+        "Mahasiswa semester akhir sebaiknya menyepakati jadwal magang, target proyek, dan kewajiban tugas akhir bersama dosen sebelum mengajukan penempatan ke perusahaan.",
+        "Beban skripsi pada semester akhir biasanya mencakup bimbingan rutin, revisi bab, pengambilan data, dan seminar proposal atau hasil. Semua kegiatan itu punya tenggat dari kampus. Saat mencari tempat magang mahasiswa semester akhir, mulailah dengan menuliskan tenggat tersebut per bulan, lalu bandingkan dengan periode magang yang ingin kamu ajukan. Dengan cara ini kamu tahu bulan mana yang aman untuk magang penuh dan bulan mana yang perlu ruang bimbingan."
+      ],
+      "subSections": [
+        {
+          "heading": "Contoh konkret beban skripsi dan batas penerapannya",
+          "paragraphs": [
+            "Misalnya kamu dijadwalkan seminar proposal pada bulan kedua magang. Artinya ada beberapa hari yang perlu dikosongkan untuk persiapan dan presentasi. Contoh ini hanya ilustrasi cara memetakan beban. Jadwal aktualmu tetap mengikuti kalender akademik kampus dan kesepakatan dengan tempat magang."
+          ]
+        }
+      ],
+      "schemaDescription": "Beban skripsi semester akhir perlu dipetakan per bulan sebelum memilih periode magang agar bimbingan dan seminar tidak bertabrakan."
+    },
+    {
+      "id": "target-akademik",
+      "heading": "Bagaimana memeriksa target akademik magang mahasiswa?",
+      "paragraphs": [
+        "Target akademik magang adalah capaian yang diminta kampus, seperti konversi SKS, laporan magang, atau data pendukung penelitian, yang harus jelas sebelum penempatan disepakati.",
+        "Baca pedoman magang dari program studi, lalu cocokkan dengan gambaran posisi di halaman <a href=\"https://magang.web.id/tempat-magang-malang/\">Magang Mahasiswa Malang</a>. Jika topik skripsi berkaitan dengan pekerjaan di tempat magang, sampaikan sejak awal agar tim bisa menjawab apakah data atau proyek tersebut boleh dipakai untuk kepentingan akademik."
+      ],
+      "subSections": [
+        {
+          "heading": "Checklist bukti target akademik",
+          "paragraphs": [
+            "Sebelum mengajukan, pastikan kamu memegang: (1) pedoman magang atau capaian pembelajaran dari prodi, (2) jumlah SKS atau bobot yang dikonversi bila ada, (3) format laporan magang yang diminta kampus, dan (4) catatan dari dosen pembimbing tentang hubungan magang dengan topik tugas akhir."
+          ]
+        }
+      ],
+      "schemaDescription": "Target akademik magang seperti konversi SKS, laporan, atau data penelitian perlu jelas sebelum penempatan disepakati."
+    },
+    {
+      "id": "fleksibilitas-jadwal",
+      "heading": "Fleksibilitas yang perlu ditanyakan ke tempat magang mahasiswa semester akhir",
+      "paragraphs": [
+        "Fleksibilitas yang perlu ditanyakan meliputi izin bimbingan, jadwal seminar, dan penyesuaian jam kegiatan, karena kebijakan ini berbeda di setiap tempat magang dan periode.",
+        "Tanyakan secara tertulis apakah kamu boleh meninggalkan kegiatan untuk bimbingan atau seminar, berapa lama pemberitahuan yang dibutuhkan, dan bagaimana tugas yang tertinggal diselesaikan. Pelajari dulu pilihan di halaman <a href=\"https://magang.web.id/program/\">program magang</a> agar pertanyaanmu spesifik dan mudah dijawab."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagaimana membedakan data aktual dan contoh fleksibilitas yang perlu ditanyakan?",
+          "paragraphs": [
+            "Data aktual adalah jawaban tertulis dari tempat magang untuk periodemu, misalnya izin bimbingan yang disetujui mentor. Contoh dalam artikel ini hanya gambaran pertanyaan yang lazim diajukan. Jangan menganggap sebuah keringanan berlaku sebelum ada konfirmasi tertulis dari pihak tempat magang."
+          ]
+        }
+      ],
+      "schemaDescription": "Fleksibilitas seperti izin bimbingan dan jadwal seminar perlu ditanyakan tertulis karena kebijakannya berbeda di setiap tempat magang."
+    },
+    {
+      "id": "perencanaan-laporan",
+      "heading": "Bagaimana menilai perencanaan laporan magang?",
+      "paragraphs": [
+        "Perencanaan laporan magang yang baik dimulai sejak minggu pertama, dengan catatan kegiatan harian yang langsung dipetakan ke bab laporan sesuai format kampus.",
+        "Laporan magang dan naskah skripsi sering dikerjakan pada bulan yang sama. Supaya tidak bertumpuk, siapkan kerangka laporan di awal, isi catatan kegiatan setiap hari, dan tandai dokumentasi yang relevan. Contoh kegiatan nyata peserta bisa kamu lihat di halaman <a href=\"https://magang.web.id/aktivitas-magang/\">aktivitas magang</a> sebagai gambaran isi laporan."
+      ],
+      "subSections": [
+        {
+          "heading": "Pihak yang bertanggung jawab atas perencanaan laporan",
+          "paragraphs": [
+            "Mahasiswa menyusun catatan dan draf laporan. Mentor di tempat magang memeriksa kebenaran isi pekerjaan dan dokumentasi. Dosen pembimbing menilai kesesuaian laporan dengan capaian akademik. Koordinator magang kampus memastikan format dan tenggat pengumpulan dipenuhi oleh semua mahasiswa."
+          ]
+        }
+      ],
+      "schemaDescription": "Perencanaan laporan magang dimulai sejak minggu pertama dengan catatan kegiatan yang dipetakan ke bab laporan."
+    },
+    {
+      "id": "persetujuan-pembimbing",
+      "heading": "Apa yang harus dikonfirmasi terkait persetujuan pembimbing?",
+      "paragraphs": [
+        "Persetujuan pembimbing memastikan magang tidak menghambat penyelesaian tugas akhir, sehingga periode, target, dan jadwal bimbingan perlu disetujui tertulis sebelum penempatan.",
+        "Bawa rencana periode magang, daftar target akademik, dan jadwal skripsi saat menemui dosen pembimbing. Minta catatan persetujuan atau tanda tangan pada surat pengantar agar tempat magang tahu kampus sudah menyetujui rencanamu."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagaimana menindaklanjuti persetujuan pembimbing melalui kanal resmi?",
+          "paragraphs": [
+            "Setelah persetujuan didapat, kamu atau koordinator kampus dapat <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">menanyakan ketersediaan periode magang kepada admin magang.web.id lewat WhatsApp</a>, lalu meneruskan jawabannya kepada dosen pembimbing. Gunakan hanya kanal yang tercantum di situs resmi."
+          ]
+        },
+        {
+          "heading": "Bukti yang diperiksa sebelum menetapkan penempatan",
+          "paragraphs": [
+            "Rujuk halaman <a href=\"https://magang.web.id/tempat-magang-malang/\">Magang Mahasiswa Malang</a> sebagai sumber resmi informasi penempatan. Jangan menganggap periode, posisi, atau keringanan jadwal sudah pasti sebelum ada konfirmasi tertulis dari tempat magang dan persetujuan dosen pembimbing."
+          ]
+        }
+      ],
+      "schemaDescription": "Persetujuan pembimbing atas periode, target, dan jadwal bimbingan perlu didapat tertulis sebelum penempatan magang dimulai."
+    }
+  ],
+  "faqId": "faq-magang-semester-akhir",
+  "faqHeading": "Pertanyaan sebelum mengajukan program magang semester akhir",
+  "faqIntro": "Pertanyaan berikut sering muncul dari mahasiswa semester akhir, dosen pembimbing, dan koordinator magang di Malang.",
+  "faqs": [
+    [
+      "Apakah perusahaan menerima mahasiswa semester akhir untuk magang?",
+      "Ya, tempat magang mahasiswa semester akhir di Malang melalui magang.web.id tetap menerima pengajuan. Syaratnya, kamu menyebutkan jurusan, periode yang diinginkan, target akademik, dan kondisi tugas akhir sejak awal, lalu menunggu konfirmasi tertulis tentang kapasitas dan jadwal penempatan yang tersedia pada periode tersebut."
+    ],
+    [
+      "Apakah magang bisa dijalani bersamaan dengan pengerjaan skripsi?",
+      "Bisa, selama beban skripsi sudah dipetakan dan dosen pembimbing menyetujui periode magang. Kuncinya adalah menyepakati waktu bimbingan dan seminar sebelum mulai. Tanyakan fleksibilitas jadwal secara tertulis kepada tempat magang agar kewajiban kampus dan tanggung jawab pekerjaan tidak saling mengorbankan selama periode berjalan."
+    ],
+    [
+      "Bolehkah data dari tempat magang dipakai untuk skripsi?",
+      "Hal ini harus ditanyakan dan disetujui secara tertulis sebelum data diambil. Sampaikan topik skripsi, jenis data yang dibutuhkan, dan cara data akan ditampilkan. Tempat magang berhak membatasi data tertentu, sehingga dosen pembimbing juga perlu mengetahui batas penggunaan data tersebut sejak awal rencana penelitian disusun."
+    ],
+    [
+      "Kapan sebaiknya mahasiswa semester akhir mulai mengajukan magang?",
+      "Ajukan setelah kamu memegang kalender akademik, tenggat skripsi, dan persetujuan dosen pembimbing. Pengajuan yang lebih awal memberi waktu bagi tempat magang untuk memeriksa kapasitas mentor. Cantumkan rentang tanggal yang realistis, termasuk ruang untuk seminar atau revisi, agar jadwal tidak perlu diubah di tengah periode magang."
+    ],
+    [
+      "Dokumen apa yang perlu disiapkan mahasiswa semester akhir?",
+      "Siapkan surat pengantar dari kampus, pedoman atau capaian pembelajaran magang, rencana periode, dan catatan persetujuan dosen pembimbing. Jika magang dikonversi ke SKS, sertakan ketentuan konversinya. Dokumen yang lengkap memudahkan tempat magang memberi jawaban tertulis tentang penempatan, target proyek, dan kemungkinan fleksibilitas jadwal yang kamu butuhkan."
+    ]
+  ],
+  "closingSection": {
+    "id": "langkah-berikutnya",
+    "heading": "Langkah berikutnya setelah menilai persetujuan pembimbing",
+    "paragraphs": [
+      "Setelah beban skripsi, target akademik, fleksibilitas jadwal, rencana laporan, dan persetujuan pembimbing jelas, kamu siap mengajukan penempatan magang secara resmi.",
+      "Ajukan kebutuhan spesifikmu: jurusan, periode, target akademik, dan jadwal tugas akhir. Pelajari pilihan di halaman <a href=\"https://magang.web.id/program/\">program magang</a>, lihat <a href=\"https://magang.web.id/aktivitas-magang/\">aktivitas peserta</a>, lalu <a href=\"https://magang.web.id/daftar/\">ajukan lewat halaman pendaftaran</a> atau <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">diskusikan persetujuan pembimbing dan jadwal dengan admin magang.web.id</a>."
+    ],
+    "schemaDescription": "Setelah beban skripsi, target akademik, fleksibilitas, laporan, dan persetujuan pembimbing jelas, ajukan penempatan magang secara resmi."
+  },
+  "related": [
+    [
+      "Magang Mahasiswa Malang",
+      "/tempat-magang-malang/"
+    ],
+    [
+      "Program magang dan PKL",
+      "/program/"
+    ],
+    [
+      "Aktivitas peserta magang",
+      "/aktivitas-magang/"
+    ]
+  ],
+  "aboutName": "Tempat magang mahasiswa semester akhir",
+  "citations": [
+    "https://repositori.kemendikdasmen.go.id/34870/",
+    "https://magang.web.id/tempat-magang-malang/",
+    "https://magang.web.id/program/"
+  ],
+  "itemList": {
+    "name": "Langkah mengajukan magang mahasiswa semester akhir",
+    "items": [
+      "Petakan beban skripsi per bulan",
+      "Periksa target akademik dari prodi",
+      "Tanyakan fleksibilitas jadwal secara tertulis",
+      "Rencanakan laporan magang sejak awal",
+      "Kantongi persetujuan dosen pembimbing"
+    ]
+  }
+},
     {
       "slug": "tempat-kerja-praktik-mahasiswa-malang",
       "category": "Kerja Praktik Mahasiswa",
