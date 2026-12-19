@@ -233,6 +233,184 @@ export interface Article {
 }
 
 export const articles: Article[] = [
+    {
+      "slug": "tempat-kerja-praktik-mahasiswa-malang",
+      "category": "Kerja Praktik Mahasiswa",
+      "title": "Tempat Kerja Praktik Mahasiswa Malang Sesuai Proposal Kampus",
+      "metaTitle": "Tempat Kerja Praktik Mahasiswa Malang Sesuai Proposal Kampus",
+      "description": "Cari tempat kerja praktik mahasiswa Malang yang cocok dengan proposal akademikmu, lalu cek ruang lingkup tugas dan ajukan penempatan sekarang.",
+      "thumbnail": "/blog/tempat-kerja-praktik-mahasiswa-malang.webp",
+      "thumbnailAlt": "Tiga profesional muda berdiskusi sambil melihat katalog produk di meja kerja, menggambarkan suasana kerja praktik mahasiswa di tempat magang Malang",
+      "publishedAt": "19 Desember 2026",
+      "datePublished": "2026-12-19T08:20:00+07:00",
+      "dateModified": "2026-12-19T08:20:00+07:00",
+      "readTime": "7 menit baca",
+      "lead": "Bisa. Banyak perusahaan di Malang menerima mahasiswa kerja praktik asalkan proposal akademik, ruang lingkup tugas, dan periode yang diajukan sesuai dengan kapasitas divisi serta jadwal yang tersedia saat pengajuan dikirim.",
+      "summaryBullets": [
+        "Bandingkan proposal akademik kampus dengan ruang lingkup tugas yang ditawarkan perusahaan sebelum mengajukan.",
+        "Tentukan target proyek yang terukur, bukan sekadar daftar aktivitas harian tanpa tolok ukur.",
+        "Lengkapi dokumen persetujuan: surat pengantar, proposal, dan konfirmasi tertulis perusahaan.",
+        "Konfirmasikan periode kerja praktik lebih awal karena kapasitas pembimbing terbatas.",
+        "Gunakan kerangka laporan resmi agar hasil kerja praktik mudah dinilai dosen pembimbing."
+      ],
+      "sections": [
+        {
+          "id": "perbedaan-kebutuhan-kerja-praktik",
+          "heading": "Apa yang perlu diketahui tentang perbedaan kebutuhan kerja praktik?",
+          "paragraphs": [
+            "Kerja praktik mahasiswa berbeda dari PKL SMK karena menuntut ruang lingkup tugas setara proyek, proposal akademik resmi, dan hasil yang dapat dinilai dosen pembimbing.",
+            "Di magang.web.id, kerja praktik mahasiswa berlangsung di kantor CV. Saudagar Kaya Abadi, Cemorokandang, Kota Malang. Mahasiswa ditempatkan sesuai jurusan pada pekerjaan yang punya deliverable jelas, bukan sekadar observasi, sehingga hasilnya bisa dituliskan dalam laporan kerja praktik maupun kerangka tugas akhir. Penempatan ini juga melibatkan mentor dari divisi terkait yang membimbing mahasiswa menyelesaikan pekerjaan nyata, bukan sekadar mengikuti jadwal kunjungan singkat seperti pada program pengenalan industri untuk jenjang pendidikan lain."
+          ],
+          "subSections": [
+            {
+              "heading": "Contoh konkret perbedaan kebutuhan kerja praktik dan batas penerapannya",
+              "paragraphs": [
+                "Misalnya mahasiswa jurusan Informatika mengerjakan perbaikan fitur pada katalog produk, sementara siswa SMK pada program yang sama biasanya hanya mengenal alur kerja dasar. Batasnya, contoh ini hanya ilustrasi perbedaan beban kerja. Tugas aktual tetap mengikuti kesepakatan proposal akademik dan kapasitas divisi pada periode yang diajukan."
+              ]
+            }
+          ],
+          "schemaDescription": "Kerja praktik mahasiswa berbeda dari PKL SMK karena menuntut ruang lingkup tugas setara proyek, proposal akademik resmi, dan hasil yang dapat dinilai dosen pembimbing."
+        },
+        {
+          "id": "proposal-akademik",
+          "heading": "Bagaimana memeriksa proposal akademik sebelum mengajukan?",
+          "paragraphs": [
+            "Proposal akademik diperiksa dari kesesuaian antara capaian mata kuliah magang, ruang lingkup tugas yang ditawarkan perusahaan, dan periode yang disetujui program studi.",
+            "Baca halaman <a href=\"https://magang.web.id/tempat-magang-malang/\">Magang Mahasiswa Malang</a> untuk melihat gambaran posisi yang tersedia, lalu cocokkan dengan capaian pembelajaran yang diminta kampus. Proposal yang jelas memudahkan tim menjawab apakah ruang lingkup tugas yang diminta bisa dipenuhi pada periode tersebut."
+          ],
+          "subSections": [
+            {
+              "heading": "Checklist bukti proposal akademik",
+              "paragraphs": [
+                "Sebelum mengirim pengajuan, pastikan: (1) proposal mencantumkan capaian pembelajaran mata kuliah magang, (2) ruang lingkup tugas yang diminta sudah dicocokkan dengan posisi yang tersedia, (3) nama dosen pembimbing dan kontak kampus tercantum, dan (4) format laporan sudah disiapkan mengikuti kerangka yang berlaku."
+              ]
+            }
+          ],
+          "schemaDescription": "Proposal akademik diperiksa dari kesesuaian antara capaian mata kuliah magang, ruang lingkup tugas yang ditawarkan perusahaan, dan periode yang disetujui program studi."
+        },
+        {
+          "id": "target-proyek",
+          "heading": "Target proyek dalam konteks program kerja praktik",
+          "paragraphs": [
+            "Target proyek adalah hasil kerja terukur yang disepakati di awal penempatan, bukan sekadar daftar aktivitas harian yang dicatat tanpa tolok ukur capaian.",
+            "Target ini dirumuskan bersama mentor di divisi terkait, misalnya menyelesaikan satu modul website, satu set dokumentasi, atau satu laporan rekap data pada akhir periode. Target yang jelas membantu dosen pembimbing menilai hasil kerja praktik secara objektif."
+          ],
+          "subSections": [
+            {
+              "heading": "Bagaimana membedakan data aktual dan contoh target proyek?",
+              "paragraphs": [
+                "Data aktual adalah target proyek yang disepakati tertulis bersama mentor untuk periode kerja praktikmu. Contoh di artikel ini hanya ilustrasi jenis pekerjaan yang lazim dikerjakan. Simpan kesepakatan target tertulis itu sebagai acuan saat menyusun laporan akhir, bukan contoh umum dari artikel manapun."
+              ]
+            }
+          ],
+          "schemaDescription": "Target proyek adalah hasil kerja terukur yang disepakati di awal penempatan, bukan sekadar daftar aktivitas harian yang dicatat tanpa tolok ukur capaian."
+        },
+        {
+          "id": "dokumen-persetujuan",
+          "heading": "Bagaimana menilai dokumen persetujuan kerja praktik?",
+          "paragraphs": [
+            "Dokumen persetujuan mencakup surat pengantar kampus, proposal yang disepakati, dan konfirmasi tertulis perusahaan sebelum mahasiswa mulai bekerja pada tanggal yang diajukan.",
+            "Gunakan <a href=\"https://magang.web.id/template/kerangka-laporan-magang.md\">kerangka laporan kerja praktik</a> sebagai acuan format dokumen pendukung, lalu lengkapi dengan proposal dan surat pengantar resmi dari kampus. Dokumen yang konsisten dengan kerangka ini memudahkan tim memeriksa kelengkapan berkas sebelum memberi konfirmasi penempatan secara tertulis kepada mahasiswa dan dosen pembimbing."
+          ],
+          "subSections": [
+            {
+              "heading": "Pihak yang bertanggung jawab atas dokumen persetujuan",
+              "paragraphs": [
+                "Dosen pembimbing memastikan proposal sesuai capaian mata kuliah. Koordinator kerja praktik kampus menerbitkan surat pengantar resmi. Mahasiswa mengirim berkas lengkap dan meneruskan setiap jawaban tempat kerja praktik kepada kampus. Tempat kerja praktik kemudian mengonfirmasi dokumen yang diterima secara tertulis sebelum penempatan dimulai."
+              ]
+            }
+          ],
+          "schemaDescription": "Dokumen persetujuan mencakup surat pengantar kampus, proposal yang disepakati, dan konfirmasi tertulis perusahaan sebelum mahasiswa mulai bekerja pada tanggal yang diajukan."
+        },
+        {
+          "id": "periode-kerja-praktik",
+          "heading": "Apa yang harus dikonfirmasi terkait periode kerja praktik?",
+          "paragraphs": [
+            "Periode kerja praktik perlu dikonfirmasi lebih awal karena kapasitas pembimbing terbatas, sehingga tanggal mulai dan selesai harus disepakati sebelum berkas dikirim.",
+            "Sampaikan periode yang diinginkan kampus sejak pesan pertama, termasuk kemungkinan perpanjangan bila target proyek belum selesai pada tanggal yang diajukan semula."
+          ],
+          "subSections": [
+            {
+              "heading": "Bagaimana menindaklanjuti periode kerja praktik melalui kanal resmi?",
+              "paragraphs": [
+                "Mahasiswa atau koordinator kampus dapat <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">menanyakan periode dan kapasitas kerja praktik kepada admin magang.web.id lewat WhatsApp</a>, lalu meneruskan jawabannya kepada dosen pembimbing. Hindari kanal yang tidak tercantum di situs resmi."
+              ]
+            },
+            {
+              "heading": "Bukti yang diperiksa sebelum menetapkan periode kerja praktik",
+              "paragraphs": [
+                "Baca halaman <a href=\"https://magang.web.id/tempat-magang-malang/\">Magang Mahasiswa Malang</a> yang menyarankan pengajuan mencantumkan jurusan, target proyek, dan periode sejak awal. Jangan menganggap tanggal mulai sudah pasti sebelum ada jawaban tertulis dari tempat kerja praktik."
+              ]
+            }
+          ],
+          "schemaDescription": "Periode kerja praktik perlu dikonfirmasi lebih awal karena kapasitas pembimbing terbatas, sehingga tanggal mulai dan selesai harus disepakati sebelum berkas dikirim."
+        }
+      ],
+      "faqId": "faq-kerja-praktik-mahasiswa",
+      "faqHeading": "Pertanyaan sebelum mengajukan program kerja praktik",
+      "faqIntro": "Pertanyaan berikut sering muncul dari mahasiswa, dosen pembimbing, dan koordinator kerja praktik yang ingin mengajukan penempatan di Malang.",
+      "faqs": [
+        [
+          "Apakah perusahaan menerima program kerja praktik untuk mahasiswa?",
+          "Ya. Tempat kerja praktik mahasiswa di Malang pada magang.web.id menerima penempatan kerja praktik maupun magang reguler. Mahasiswa perlu mengirim proposal akademik, menyebutkan jurusan, ruang lingkup tugas yang diminati, serta periode yang diusulkan kampus sebelum tim memberi jawaban tertulis soal kapasitas dan jadwal penempatan yang tersedia."
+        ],
+        [
+          "Apa bedanya kerja praktik mahasiswa dengan PKL siswa SMK di tempat ini?",
+          "Kerja praktik mahasiswa menuntut ruang lingkup tugas setara proyek dengan deliverable terukur, sedangkan PKL SMK lebih berfokus pada pengenalan kompetensi dasar jurusan. Keduanya berlangsung di kantor yang sama, tetapi laporan, target capaian, dan pembimbing lapangan disesuaikan dengan jenjang pendidikan serta mata kuliah magang masing-masing peserta."
+        ],
+        [
+          "Dokumen apa saja yang perlu disiapkan sebelum pengajuan kerja praktik?",
+          "Siapkan proposal akademik dari kampus, surat pengantar resmi, dan dokumen pendukung seperti kerangka laporan sesuai templat yang tersedia. Cantumkan jurusan, target proyek, serta periode yang diinginkan. Dokumen lengkap mempercepat tim memeriksa kesesuaian ruang lingkup tugas sebelum memberi konfirmasi penempatan kepada mahasiswa dan dosen pembimbing."
+        ],
+        [
+          "Berapa lama periode kerja praktik yang bisa diajukan mahasiswa?",
+          "Periode tidak ditetapkan tunggal dalam artikel ini karena bergantung pada kesepakatan proposal akademik dan kapasitas pembimbing pada waktu tersebut. Cara paling aman adalah mencantumkan rentang tanggal yang diinginkan kampus saat mengajukan, lalu menunggu konfirmasi tertulis sebelum menetapkan jadwal akhir kerja praktik di lapangan."
+        ],
+        [
+          "Bagaimana jika format proposal akademik kampus berbeda dari templat yang diminta?",
+          "Sampaikan format proposal akademik kampusmu apa adanya saat menghubungi tim, lalu tanyakan bagian mana yang perlu disesuaikan dengan kerangka laporan kerja praktik di magang.web.id. Penyesuaian kecil pada struktur dokumen umumnya masih bisa diterima selama target proyek, periode, dan pembimbing tetap tercantum dengan jelas."
+        ]
+      ],
+      "closingSection": {
+        "id": "langkah-berikutnya",
+        "heading": "Langkah berikutnya setelah menilai periode kerja praktik",
+        "paragraphs": [
+          "Setelah perbedaan kebutuhan, proposal akademik, target proyek, dokumen persetujuan, dan periode jelas, kamu siap mengajukan penempatan kerja praktik melalui kanal resmi.",
+          "Ajukan kebutuhan spesifikmu: jurusan, target proyek, periode, dan nama dosen pembimbing. Pelajari <a href=\"https://magang.web.id/tempat-magang-malang/\">Magang Mahasiswa Malang</a>, siapkan dokumen dengan <a href=\"https://magang.web.id/dokumen-pkl/\">panduan dokumen pendukung</a>, lalu <a href=\"https://magang.web.id/daftar/\">ajukan lewat halaman pendaftaran</a> atau <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">diskusikan periode dengan admin magang.web.id</a>."
+        ],
+        "schemaDescription": "Setelah perbedaan kebutuhan, proposal akademik, target proyek, dokumen persetujuan, dan periode jelas, kamu siap mengajukan penempatan kerja praktik melalui kanal resmi."
+      },
+      "related": [
+        [
+          "Magang Mahasiswa Malang",
+          "/tempat-magang-malang/"
+        ],
+        [
+          "Dokumen pendukung PKL dan magang",
+          "/dokumen-pkl/"
+        ],
+        [
+          "Formulir pendaftaran magang",
+          "/daftar/"
+        ]
+      ],
+      "aboutName": "Tempat kerja praktik mahasiswa Malang",
+      "citations": [
+        "https://repositori.kemendikdasmen.go.id/34870/",
+        "https://magang.web.id/tempat-magang-malang/",
+        "https://magang.web.id/dokumen-pkl/"
+      ],
+      "itemList": {
+        "name": "Langkah pengajuan kerja praktik mahasiswa Malang",
+        "items": [
+          "Cocokkan proposal akademik dengan ruang lingkup tugas",
+          "Tetapkan target proyek yang terukur bersama mentor",
+          "Lengkapi dokumen persetujuan dan surat pengantar kampus",
+          "Konfirmasikan periode kerja praktik lebih awal",
+          "Ajukan lewat halaman pendaftaran atau WhatsApp resmi"
+        ]
+      }
+    },
   {
     "slug": "pembagian-divisi-pkl-kelompok-siswa-smk",
     "category": "Panduan PKL",
