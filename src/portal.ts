@@ -234,6 +234,185 @@ export interface Article {
 
 export const articles: Article[] = [
 {
+  "slug": "pendaftaran-magang-mahasiswa-malang-2027",
+  "category": "Magang Mahasiswa",
+  "title": "Pendaftaran Magang Mahasiswa Malang 2027 dan Kalender Kampus",
+  "metaTitle": "Pendaftaran Magang Mahasiswa Malang 2027 dan Kalender Kampus",
+  "description": "Pendaftaran magang mahasiswa Malang 2027 perlu selaras dengan tenggat kampus. Siapkan CV, usulkan periode, lalu cek ketersediaan lewat formulir.",
+  "thumbnail": "/blog/pendaftaran-magang-mahasiswa-malang-2027.webp",
+  "thumbnailAlt": "Mahasiswa memeriksa berkas portofolio di samping kalender meja bersama pembimbing, ilustrasi persiapan pendaftaran magang mahasiswa Malang 2027",
+  "publishedAt": "20 Desember 2026",
+  "datePublished": "2026-12-20T08:00:00+07:00",
+  "dateModified": "2026-12-20T08:00:00+07:00",
+  "readTime": "7 menit baca",
+  "lead": "Pendaftaran magang mahasiswa Malang 2027 paling aman dimulai dari kalender kampus. Catat tenggat prodi, pilih program yang sesuai jurusan, siapkan CV dan portofolio, usulkan rentang periode, lalu tunggu konfirmasi ketersediaan tertulis dari tempat magang sebelum menyerahkan berkas ke kampus.",
+  "summaryBullets": [
+    "Catat tenggat kampus: batas pengajuan, mulai magang, dan pengumpulan laporan.",
+    "Pilih program magang yang sesuai jurusan dan capaian pembelajaran prodi.",
+    "Siapkan CV, surat pengantar kampus, dan portofolio bila relevan.",
+    "Usulkan periode magang dalam rentang tanggal yang realistis.",
+    "Anggap penempatan pasti hanya setelah ada konfirmasi ketersediaan tertulis."
+  ],
+  "sections": [
+    {
+      "id": "tenggat-kampus",
+      "heading": "Apa yang perlu diketahui tentang tenggat kampus untuk pendaftaran magang mahasiswa Malang 2027?",
+      "paragraphs": [
+        "Tenggat kampus adalah batas waktu dari prodi untuk mengajukan, memulai, dan melaporkan magang, sehingga pendaftaran ke tempat magang harus disusun mundur dari tanggal tersebut.",
+        "Setiap kampus dan program studi menetapkan kalender magang sendiri. Ada prodi yang meminta pengajuan satu semester sebelumnya, ada yang hanya mensyaratkan surat penerimaan sebelum perkuliahan dimulai. Karena itu, langkah pertama pendaftaran magang mahasiswa Malang 2027 adalah meminta kalender resmi dari koordinator magang atau CDC kampus, bukan menebak dari pengalaman angkatan sebelumnya.",
+        "Tuliskan minimal tiga tanggal: batas pengajuan berkas ke prodi, tanggal paling awal magang boleh dimulai, dan batas pengumpulan laporan. Dari tiga tanggal itu kamu bisa menentukan kapan harus menghubungi tempat magang agar konfirmasi diterima sebelum tenggat prodi."
+      ],
+      "subSections": [
+        {
+          "heading": "Contoh konkret tenggat kampus dan batas penerapannya",
+          "paragraphs": [
+            "Misalnya prodi meminta surat penerimaan paling lambat akhir Januari 2027 untuk magang yang dimulai Februari. Artinya pengajuan ke tempat magang sebaiknya dikirim beberapa minggu sebelumnya agar ada waktu untuk konfirmasi. Contoh ini hanya ilustrasi cara menghitung mundur. Tanggal aktualmu tetap mengikuti kalender resmi kampus."
+          ]
+        }
+      ],
+      "schemaDescription": "Tenggat kampus menentukan kapan pendaftaran magang dikirim, sehingga jadwal pengajuan perlu dihitung mundur dari kalender prodi."
+    },
+    {
+      "id": "pilih-program",
+      "heading": "Bagaimana memeriksa pilihan program magang mahasiswa?",
+      "paragraphs": [
+        "Program magang yang tepat adalah bidang yang sesuai jurusan, capaian pembelajaran prodi, dan proyek yang benar-benar tersedia di tempat magang pada periode pengajuanmu.",
+        "Baca pedoman magang dari prodi, lalu bandingkan dengan bidang yang tercantum di halaman <a href=\"https://magang.web.id/tempat-magang-malang/\">Magang Mahasiswa Malang</a>. Halaman tersebut menjelaskan contoh pekerjaan mahasiswa, pilihan bidang, dan hal yang perlu dikonfirmasi sebelum mengajukan. Pilih satu bidang utama dan satu cadangan agar diskusi kuota lebih mudah."
+      ],
+      "subSections": [
+        {
+          "heading": "Checklist bukti pilih program",
+          "paragraphs": [
+            "Sebelum memilih, pastikan kamu memegang: (1) pedoman atau capaian pembelajaran magang dari prodi, (2) daftar mata kuliah yang relevan dengan bidang pilihan, (3) gambaran proyek di halaman <a href=\"https://magang.web.id/program/\">program magang</a>, dan (4) catatan dosen pembimbing tentang bidang yang disetujui."
+          ]
+        }
+      ],
+      "schemaDescription": "Program magang dipilih berdasarkan jurusan, capaian pembelajaran prodi, dan proyek yang tersedia pada periode pengajuan."
+    },
+    {
+      "id": "cv-portofolio",
+      "heading": "CV dan portofolio magang mahasiswa dalam konteks program",
+      "paragraphs": [
+        "CV dan portofolio membantu tempat magang menilai kesiapan dan menempatkan mahasiswa pada proyek yang sesuai, sehingga isinya perlu relevan dengan bidang yang diajukan.",
+        "Halaman <a href=\"https://magang.web.id/daftar/\">pendaftaran magang</a> menyebutkan bahwa mahasiswa bisa menyiapkan CV, surat pengantar kampus, serta portofolio jika relevan. Untuk bidang web, desain, atau konten, pilih dua sampai tiga karya terbaik dan jelaskan peranmu di setiap karya. Untuk bidang administrasi atau pemasaran, tugas kuliah berupa laporan, riset, atau presentasi juga bisa menjadi bukti kemampuan."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagaimana membedakan data aktual dan contoh CV dan portofolio?",
+          "paragraphs": [
+            "Data aktual adalah karya dan pengalaman yang benar-benar kamu kerjakan, lengkap dengan konteks dan kontribusimu. Contoh format dari internet hanya panduan susunan. Jangan mencantumkan keterampilan atau proyek yang belum pernah kamu kerjakan, karena tempat magang akan menyesuaikan tugas berdasarkan isi CV tersebut."
+          ]
+        }
+      ],
+      "schemaDescription": "CV dan portofolio yang relevan dengan bidang pilihan membantu tempat magang menilai kesiapan dan menentukan proyek mahasiswa."
+    },
+    {
+      "id": "usulkan-periode",
+      "heading": "Bagaimana menilai usulan periode magang mahasiswa?",
+      "paragraphs": [
+        "Usulan periode magang yang baik berupa rentang tanggal mulai dan selesai yang sesuai kalender kampus, durasi wajib prodi, dan jadwal kuliah yang masih berjalan.",
+        "Formulir di halaman pendaftaran meminta rencana periode, misalnya rentang tanggal mulai sampai selesai. Tuliskan rentang yang realistis, termasuk ruang untuk ujian, bimbingan, atau kegiatan kampus lain. Jika kampus mewajibkan durasi tertentu untuk konversi SKS, sebutkan durasi itu sejak pesan pertama agar tim dapat menilai kecocokan jadwal."
+      ],
+      "subSections": [
+        {
+          "heading": "Pihak yang bertanggung jawab atas usulan periode",
+          "paragraphs": [
+            "Mahasiswa menyusun usulan periode. Dosen pembimbing atau koordinator magang memastikan periode sesuai aturan prodi. CDC atau ketua prodi menerbitkan surat pengantar. Tempat magang memeriksa kapasitas mentor dan menjawab apakah periode tersebut tersedia atau perlu disesuaikan."
+          ]
+        }
+      ],
+      "schemaDescription": "Usulan periode magang berupa rentang tanggal realistis yang sesuai kalender kampus, durasi wajib, dan jadwal kuliah."
+    },
+    {
+      "id": "konfirmasi-ketersediaan",
+      "heading": "Apa yang harus dikonfirmasi terkait ketersediaan magang mahasiswa?",
+      "paragraphs": [
+        "Konfirmasi ketersediaan adalah jawaban tertulis tempat magang tentang kuota, bidang, dan periode, yang wajib diterima sebelum mahasiswa menyerahkan rencana magang ke kampus.",
+        "Ketersediaan setiap bidang berbeda dari bulan ke bulan, sehingga kuota tidak bisa dianggap pasti hanya dari informasi umum. Tanyakan bidang yang tersedia, tanggal mulai yang memungkinkan, dokumen yang diminta, dan prosedur surat penerimaan. Simpan jawaban tersebut sebagai lampiran untuk koordinator magang di kampus."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagaimana menindaklanjuti konfirmasi ketersediaan melalui kanal resmi?",
+          "paragraphs": [
+            "Isi formulir di halaman <a href=\"https://magang.web.id/daftar/\">daftar magang</a>, yang akan menyiapkan pesan untuk mengecek kuota dan jadwal. Kamu juga bisa <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">menanyakan ketersediaan magang mahasiswa kepada admin magang.web.id lewat WhatsApp</a>. Gunakan hanya kanal yang tercantum di situs resmi."
+          ]
+        },
+        {
+          "heading": "Bukti yang diperiksa sebelum menetapkan penempatan",
+          "paragraphs": [
+            "Rujuk halaman <a href=\"https://magang.web.id/tempat-magang-malang/\">Magang Mahasiswa Malang</a> sebagai sumber resmi dan baca <a href=\"https://magang.web.id/syarat-ketentuan/\">syarat dan ketentuan</a> sebelum mengirim berkas. Jangan menganggap periode, bidang, atau surat penerimaan sudah pasti sebelum ada konfirmasi tertulis dari tempat magang."
+          ]
+        }
+      ],
+      "schemaDescription": "Konfirmasi ketersediaan berupa jawaban tertulis tentang kuota, bidang, dan periode sebelum rencana magang diserahkan ke kampus."
+    }
+  ],
+  "faqId": "faq-pendaftaran-magang-2027",
+  "faqHeading": "Pertanyaan seputar pendaftaran magang mahasiswa Malang 2027",
+  "faqIntro": "Pertanyaan berikut sering diajukan mahasiswa, dosen pembimbing, dan koordinator magang saat menyiapkan pendaftaran untuk tahun 2027.",
+  "faqs": [
+    [
+      "Kapan pendaftaran magang mahasiswa Malang 2027 sebaiknya dimulai?",
+      "Mulailah setelah kamu memegang kalender magang resmi dari prodi. Hitung mundur dari batas pengajuan surat penerimaan, lalu sisihkan beberapa minggu untuk menunggu konfirmasi ketersediaan. Pengajuan yang lebih awal memberi waktu bagi tempat magang memeriksa kapasitas mentor dan bagi kamu menyiapkan bidang cadangan bila diperlukan."
+    ],
+    [
+      "Dokumen apa yang perlu disiapkan mahasiswa saat mendaftar magang?",
+      "Halaman pendaftaran magang.web.id menyebutkan CV, surat pengantar kampus, dan portofolio jika relevan. Tambahkan pedoman magang dari prodi bila ada ketentuan konversi SKS. Sebelum mengirim berkas, konfirmasikan kembali dokumen yang diminta kepada tim agar tidak ada berkas yang tertinggal atau perlu dikirim ulang di kemudian hari."
+    ],
+    [
+      "Apakah semua bidang magang tersedia setiap bulan?",
+      "Tidak selalu. Ketersediaan setiap bidang perlu dikonfirmasi langsung karena kuota dan kapasitas mentor berubah sesuai periode. Kirim tanggal mulai, target durasi, jurusan, dan bidang pilihan ketika mengecek kuota. Siapkan satu bidang cadangan agar pengajuan tetap berjalan jika bidang utama sudah penuh pada periode tersebut."
+    ],
+    [
+      "Apakah mahasiswa wajib punya portofolio untuk mendaftar magang?",
+      "Portofolio disarankan jika relevan dengan bidang yang diajukan, misalnya web, desain, atau konten. Untuk bidang lain, tugas kuliah berupa laporan atau riset bisa menunjukkan kemampuanmu. Jelaskan peran dan kontribusimu di setiap karya agar tempat magang dapat menilai kesiapan dan menyesuaikan proyek dengan kemampuan yang ingin dikembangkan."
+    ],
+    [
+      "Bagaimana jika periode yang diusulkan tidak tersedia?",
+      "Minta alternatif tanggal mulai atau bidang lain yang masih tersedia, lalu bawa jawaban tertulis tersebut ke dosen pembimbing. Selama periode baru masih memenuhi durasi dan tenggat prodi, pengajuan biasanya bisa disesuaikan. Jangan mengirim surat ke kampus sebelum periode pengganti disepakati oleh tempat magang dan pembimbing."
+    ]
+  ],
+  "closingSection": {
+    "id": "langkah-berikutnya",
+    "heading": "Langkah berikutnya setelah menilai konfirmasi ketersediaan",
+    "paragraphs": [
+      "Setelah tenggat kampus, program, CV, periode, dan ketersediaan jelas, pendaftaran magang mahasiswa Malang 2027 siap diajukan secara resmi.",
+      "Ajukan kebutuhan spesifikmu: jurusan, bidang, rentang periode, dan tenggat kampus. Pelajari pilihan di halaman <a href=\"https://magang.web.id/tempat-magang-malang/\">Magang Mahasiswa Malang</a>, baca <a href=\"https://magang.web.id/syarat-ketentuan/\">syarat dan ketentuan</a>, lalu <a href=\"https://magang.web.id/daftar/\">isi formulir pendaftaran</a> atau <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">diskusikan tenggat kampus dan ketersediaan dengan admin magang.web.id</a>."
+    ],
+    "schemaDescription": "Setelah tenggat, program, CV, periode, dan ketersediaan jelas, ajukan pendaftaran magang melalui formulir resmi."
+  },
+  "related": [
+    [
+      "Magang Mahasiswa Malang",
+      "/tempat-magang-malang/"
+    ],
+    [
+      "Daftar magang dan PKL",
+      "/daftar/"
+    ],
+    [
+      "Syarat dan ketentuan",
+      "/syarat-ketentuan/"
+    ]
+  ],
+  "aboutName": "Pendaftaran magang mahasiswa Malang 2027",
+  "citations": [
+    "https://repositori.kemendikdasmen.go.id/34870/",
+    "https://magang.web.id/tempat-magang-malang/",
+    "https://magang.web.id/daftar/"
+  ],
+  "itemList": {
+    "name": "Langkah pendaftaran magang mahasiswa Malang 2027",
+    "items": [
+      "Catat tenggat kampus dari prodi",
+      "Pilih program magang sesuai jurusan",
+      "Siapkan CV dan portofolio yang relevan",
+      "Usulkan periode magang yang realistis",
+      "Tunggu konfirmasi ketersediaan tertulis"
+    ]
+  }
+},
+{
   "slug": "tempat-magang-mahasiswa-semester-akhir",
   "category": "Magang Mahasiswa",
   "title": "Tempat Magang Mahasiswa Semester Akhir Sesuai Jadwal Skripsi",
