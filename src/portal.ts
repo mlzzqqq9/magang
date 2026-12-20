@@ -234,6 +234,205 @@ export interface Article {
 
 export const articles: Article[] = [
 {
+  "slug": "magang-mahasiswa-untuk-konversi-sks",
+  "category": "Magang Mahasiswa",
+  "title": "Magang Mahasiswa untuk Konversi SKS Tanpa Salah Asumsi Prodi",
+  "metaTitle": "Magang Mahasiswa untuk Konversi SKS Tanpa Salah Asumsi Prodi",
+  "description": "Magang mahasiswa untuk konversi SKS perlu cocok dengan aturan prodi dan rubrik kampus. Siapkan dokumennya, lalu ajukan program magangmu di sini.",
+  "thumbnail": "/blog/magang-mahasiswa-untuk-konversi-sks.webp",
+  "thumbnailAlt": "Mahasiswa dan dosen pembimbing membahas tabel rencana kegiatan di samping prototipe robot, ilustrasi pengajuan magang mahasiswa untuk konversi SKS",
+  "publishedAt": "20 Desember 2026",
+  "datePublished": "2026-12-20T09:00:00+07:00",
+  "dateModified": "2026-12-20T09:00:00+07:00",
+  "readTime": "7 menit baca",
+  "lead": "Bisa disesuaikan, tetapi tidak otomatis. Magang mahasiswa untuk konversi SKS bergantung pada aturan prodi, kesesuaian capaian pembelajaran, dan persetujuan tertulis kampus. Tempat magang membantu menyusun rencana kegiatan, jam belajar, dan bukti kerja, sedangkan keputusan jumlah SKS tetap berada di tangan program studi.",
+  "summaryBullets": [
+    "Minta aturan prodi tertulis tentang syarat konversi SKS sebelum memilih tempat magang.",
+    "Catat jumlah SKS dan jam belajar yang diminta prodi, lalu sampaikan sejak pengajuan pertama.",
+    "Petakan target capaian pembelajaran ke tugas nyata yang tersedia di tempat magang.",
+    "Pahami rubrik akademik dan siapa yang mengisi setiap bagian penilaian.",
+    "Anggap konversi SKS sah hanya setelah ada persetujuan tertulis dari kampus."
+  ],
+  "sections": [
+    {
+      "id": "aturan-prodi",
+      "heading": "Apa yang perlu diketahui tentang aturan prodi magang mahasiswa untuk konversi SKS?",
+      "paragraphs": [
+        "Aturan prodi menentukan apakah magang bisa dikonversi, berapa SKS yang diakui, mata kuliah apa yang digantikan, dan dokumen apa yang wajib dikumpulkan mahasiswa.",
+        "Setiap program studi menyusun pedoman magang sendiri, termasuk ketika kampus mengikuti kebijakan pembelajaran di luar program studi. Karena itu, langkah pertama magang mahasiswa untuk konversi SKS adalah meminta pedoman resmi dari koordinator magang atau ketua prodi, bukan mengandalkan cerita kakak tingkat atau pengalaman kampus lain.",
+        "Hal yang perlu dicari di pedoman: syarat semester minimal, bidang yang diakui, durasi minimal, bentuk laporan, siapa pembimbing lapangan, serta mata kuliah yang dapat dikonversi. Jika salah satu poin belum tertulis, tanyakan langsung ke prodi sebelum mengirim pengajuan ke tempat magang."
+      ],
+      "subSections": [
+        {
+          "heading": "Contoh konkret aturan prodi dan batas penerapannya",
+          "paragraphs": [
+            "Misalnya pedoman prodi Teknik Informatika hanya mengakui magang di bidang pengembangan perangkat lunak. Mahasiswa prodi tersebut yang memilih magang konten media sosial berisiko tidak mendapat konversi penuh. Contoh ini hanya ilustrasi cara membaca batas aturan. Ketentuan aktual tetap mengikuti pedoman tertulis prodimu."
+          ]
+        }
+      ],
+      "schemaDescription": "Aturan prodi menentukan apakah magang bisa dikonversi, jumlah SKS yang diakui, dan dokumen yang wajib dikumpulkan."
+    },
+    {
+      "id": "sks-jam-belajar",
+      "heading": "Bagaimana memeriksa jumlah SKS dan jam belajar magang mahasiswa?",
+      "paragraphs": [
+        "Jumlah SKS dan jam belajar wajib diambil dari dokumen prodi, lalu dicocokkan dengan jadwal kegiatan harian yang benar-benar bisa disediakan tempat magang selama periode pengajuan.",
+        "Setiap SKS di perguruan tinggi setara dengan sejumlah jam kegiatan, tetapi cara prodi menghitung jam magang bisa berbeda. Ada prodi yang menghitung dari hari hadir, ada yang dari logbook kegiatan, dan ada yang dari durasi minggu. Tanyakan rumus yang dipakai prodimu, lalu tuliskan angka resmi tersebut ketika mengisi formulir di halaman <a href=\"https://magang.web.id/daftar/\">pendaftaran magang</a>.",
+        "Tempat magang kemudian menilai apakah jam belajar itu realistis untuk bidang dan mentor yang tersedia. Jika jam yang diminta prodi lebih panjang dari periode yang tersedia, diskusikan opsi menggeser tanggal mulai atau menambah durasi."
+      ],
+      "subSections": [
+        {
+          "heading": "Checklist bukti jumlah SKS dan jam belajar",
+          "paragraphs": [
+            "Sebelum mengajukan, siapkan: (1) dokumen prodi yang menyebut jumlah SKS dan jam belajar, (2) daftar mata kuliah yang akan dikonversi, (3) format logbook harian yang diminta kampus, misalnya <a href=\"https://magang.web.id/template/logbook-harian-magang.csv\">template logbook harian magang</a>, dan (4) tanggal mulai serta selesai yang disetujui dosen pembimbing."
+          ]
+        }
+      ],
+      "schemaDescription": "Jumlah SKS dan jam belajar diambil dari dokumen prodi lalu dicocokkan dengan jadwal kegiatan yang tersedia di tempat magang."
+    },
+    {
+      "id": "target-capaian",
+      "heading": "Target capaian magang mahasiswa dalam konteks program",
+      "paragraphs": [
+        "Target capaian magang adalah kemampuan yang harus dibuktikan mahasiswa selama magang, dan menjadi dasar prodi menilai apakah kegiatan lapangan layak menggantikan mata kuliah tertentu.",
+        "Target capaian penting untuk penempatan karena tempat magang perlu memberi tugas yang menghasilkan bukti sesuai capaian tersebut. Contohnya, jika capaian prodi menuntut kemampuan merancang antarmuka, mahasiswa perlu ditempatkan pada proyek desain atau pengembangan web, bukan hanya tugas administratif.",
+        "Bandingkan daftar capaian dari prodi dengan bidang yang tercantum di halaman <a href=\"https://magang.web.id/tempat-magang-malang/\">Magang Mahasiswa Malang</a>. Pilih bidang yang paling banyak menutup capaian, lalu sebutkan capaian utama dalam pesan pengajuan agar tim dapat menyusun rencana kegiatan yang sesuai."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagaimana membedakan data aktual dan contoh target capaian?",
+          "paragraphs": [
+            "Data aktual adalah rumusan capaian yang tertulis di pedoman prodi atau rencana pembelajaran semester. Contoh dalam artikel ini hanya gambaran cara memetakan capaian ke tugas. Jangan menulis target capaian sendiri di proposal tanpa persetujuan dosen pembimbing, karena rubrik penilaian kampus mengacu pada rumusan resmi."
+          ]
+        }
+      ],
+      "schemaDescription": "Target capaian magang menjadi dasar prodi menilai apakah kegiatan lapangan layak menggantikan mata kuliah."
+    },
+    {
+      "id": "rubrik-akademik",
+      "heading": "Bagaimana menilai rubrik akademik magang mahasiswa?",
+      "paragraphs": [
+        "Rubrik akademik magang adalah lembar penilaian kampus yang menjelaskan aspek yang dinilai, bobot nilai, dan pihak pengisi, sehingga perlu dipahami sebelum magang dimulai.",
+        "Rubrik umumnya memuat penilaian dari pembimbing lapangan, penilaian laporan, dan presentasi atau ujian magang. Minta salinan rubrik dari prodi, lalu tunjukkan bagian yang harus diisi pembimbing lapangan kepada tempat magang sejak awal. Dengan begitu, mentor tahu aspek apa yang perlu diamati selama mahasiswa bekerja.",
+        "Untuk laporan akhir, gunakan susunan dari prodi. Bila prodi belum memberi format, <a href=\"https://magang.web.id/template/kerangka-laporan-magang.md\">kerangka laporan magang</a> bisa menjadi titik awal yang kemudian disesuaikan dengan rubrik kampus."
+      ],
+      "subSections": [
+        {
+          "heading": "Pihak yang bertanggung jawab atas rubrik akademik",
+          "paragraphs": [
+            "Prodi menyusun dan menetapkan rubrik. Dosen pembimbing menilai laporan dan memastikan capaian terpenuhi. Pembimbing lapangan di tempat magang mengisi penilaian kinerja harian sesuai bagian yang ditugaskan. Mahasiswa bertanggung jawab menyiapkan logbook dan bukti kerja agar setiap penilai punya dasar yang jelas."
+          ]
+        }
+      ],
+      "schemaDescription": "Rubrik akademik menjelaskan aspek, bobot, dan pengisi penilaian magang sehingga perlu dipahami sebelum magang dimulai."
+    },
+    {
+      "id": "persetujuan-tertulis",
+      "heading": "Apa yang harus dikonfirmasi terkait persetujuan tertulis kampus?",
+      "paragraphs": [
+        "Persetujuan tertulis kampus adalah dokumen resmi prodi yang menyatakan tempat, bidang, periode, dan jumlah SKS magang diakui, sehingga wajib ada sebelum magang dimulai.",
+        "Tempat magang dapat memberi konfirmasi ketersediaan, surat penerimaan, dan gambaran kegiatan. Namun, tempat magang tidak bisa menjamin konversi SKS karena keputusan tersebut sepenuhnya milik kampus. Pastikan persetujuan tertulis menyebut nama tempat magang, bidang, tanggal, dan mata kuliah yang dikonversi."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagaimana menindaklanjuti persetujuan tertulis kampus melalui kanal resmi?",
+          "paragraphs": [
+            "Kirim pengajuan lewat formulir di halaman <a href=\"https://magang.web.id/daftar/\">daftar magang</a>, lalu lampirkan aturan prodi dan target SKS. Kamu juga bisa <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">mendiskusikan kebutuhan konversi SKS dengan admin magang.web.id lewat WhatsApp</a>. Teruskan jawaban tertulis dari tempat magang ke koordinator kampus untuk diproses."
+          ]
+        },
+        {
+          "heading": "Bukti yang diperiksa sebelum menetapkan penempatan",
+          "paragraphs": [
+            "Rujuk halaman <a href=\"https://magang.web.id/tempat-magang-malang/\">Magang Mahasiswa Malang</a> sebagai sumber resmi dan baca <a href=\"https://magang.web.id/syarat-ketentuan/\">syarat dan ketentuan</a>. Jangan menganggap jumlah SKS, mata kuliah konversi, atau penempatan sudah pasti sebelum prodi dan tempat magang sama-sama memberi konfirmasi tertulis."
+          ]
+        }
+      ],
+      "schemaDescription": "Persetujuan tertulis kampus menyatakan tempat, bidang, periode, dan SKS magang diakui, dan wajib ada sebelum magang dimulai."
+    },
+    {
+      "id": "pertanyaan-sebelum-mengajukan",
+      "heading": "Pertanyaan sebelum mengajukan program magang konversi SKS",
+      "paragraphs": [
+        "Sebelum mengajukan, pastikan bidang, durasi, jam belajar, rubrik, dan persetujuan prodi sudah jelas agar tempat magang dapat menilai kecocokan program dengan target SKS.",
+        "Jawab pertanyaan berikut secara tertulis: bidang apa yang diakui prodi, berapa minggu durasi minimal, berapa jam belajar yang harus tercatat, siapa pembimbing lapangan, dan dokumen apa yang harus ditandatangani tempat magang. Jawaban tersebut mempercepat diskusi karena tim dapat langsung memeriksa ketersediaan mentor dan proyek."
+      ],
+      "subSections": [
+        {
+          "heading": "Apakah program dapat disesuaikan dengan target SKS kampus?",
+          "paragraphs": [
+            "Program dapat disesuaikan dengan target SKS kampus selama bidang, jadwal, dan kapasitas mentor tersedia pada periode yang diajukan. Penyesuaian biasanya mencakup rencana kegiatan, durasi, dan format bukti kerja. Sampaikan angka resmi dari prodi agar penyesuaian dibahas berdasarkan data, bukan perkiraan. <a href=\"https://magang.web.id/program/\">Lihat pilihan program magang</a> sebagai bahan diskusi."
+          ]
+        }
+      ],
+      "schemaDescription": "Bidang, durasi, jam belajar, rubrik, dan persetujuan prodi perlu jelas sebelum program magang konversi SKS diajukan."
+    }
+  ],
+  "faqId": "faq-konversi-sks-magang",
+  "faqHeading": "Pertanyaan seputar magang mahasiswa untuk konversi SKS",
+  "faqIntro": "Pertanyaan berikut sering diajukan mahasiswa, dosen pembimbing, dan koordinator magang ketika menyiapkan magang yang akan dikonversi ke SKS.",
+  "faqs": [
+    [
+      "Apakah tempat magang bisa menjamin konversi SKS?",
+      "Tidak. Tempat magang hanya dapat memberi konfirmasi ketersediaan, surat penerimaan, rencana kegiatan, dan penilaian pembimbing lapangan. Keputusan jumlah SKS dan mata kuliah yang dikonversi sepenuhnya berada di tangan program studi. Karena itu, persetujuan tertulis dari kampus wajib dikantongi sebelum mahasiswa menganggap konversi SKS sudah pasti berlaku."
+    ],
+    [
+      "Berapa jumlah SKS yang bisa dikonversi dari magang?",
+      "Jumlah SKS yang bisa dikonversi ditetapkan oleh pedoman masing-masing program studi dan dapat berbeda antarkampus. Artikel ini tidak menyebut angka tertentu karena angka tersebut wajib berasal dari dokumen resmi prodimu. Mintalah pedoman tertulis dari koordinator magang, lalu sampaikan angka resmi itu ketika mengajukan program ke tempat magang."
+    ],
+    [
+      "Dokumen apa yang perlu dibawa saat mengajukan magang untuk konversi SKS?",
+      "Siapkan CV, surat pengantar kampus, pedoman atau aturan prodi tentang konversi, daftar mata kuliah yang dikonversi, rubrik penilaian, dan format logbook. Portofolio disarankan bila relevan dengan bidang. Dokumen lengkap membantu tempat magang menilai apakah jam belajar, target capaian, dan tugas yang tersedia sesuai kebutuhan prodi."
+    ],
+    [
+      "Siapa yang mengisi penilaian magang untuk konversi SKS?",
+      "Penilaian biasanya dibagi antara pembimbing lapangan di tempat magang dan dosen pembimbing di kampus. Pembimbing lapangan menilai kinerja dan sikap kerja, sedangkan dosen menilai laporan dan capaian akademik. Pembagian pasti mengikuti rubrik prodi, sehingga rubrik tersebut sebaiknya diserahkan ke tempat magang sejak minggu pertama kegiatan."
+    ],
+    [
+      "Bagaimana jika jam belajar yang diminta prodi lebih panjang dari periode magang?",
+      "Diskusikan opsi menggeser tanggal mulai, memperpanjang durasi, atau menyesuaikan jadwal harian dengan tempat magang dan dosen pembimbing. Pilih opsi yang tetap memenuhi aturan prodi dan kapasitas mentor. Setelah ada kesepakatan baru, minta konfirmasi tertulis dari kedua pihak sebelum memperbarui pengajuan resmi ke kampus."
+    ]
+  ],
+  "closingSection": {
+    "id": "langkah-berikutnya",
+    "heading": "Langkah berikutnya setelah menilai persetujuan tertulis kampus",
+    "paragraphs": [
+      "Setelah aturan prodi, jam belajar, target capaian, rubrik, dan persetujuan tertulis jelas, magang mahasiswa untuk konversi SKS siap diajukan secara resmi ke tempat magang.",
+      "Ajukan kebutuhan spesifikmu: jurusan, bidang, periode, jumlah SKS, dan jam belajar resmi dari prodi. Pelajari pilihan di halaman <a href=\"https://magang.web.id/tempat-magang-malang/\">Magang Mahasiswa Malang</a>, lalu <a href=\"https://magang.web.id/daftar/\">ajukan aturan prodi lewat formulir pendaftaran</a> atau <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">diskusikan persetujuan tertulis kampus dengan admin magang.web.id</a>."
+    ],
+    "schemaDescription": "Setelah aturan prodi, jam belajar, capaian, rubrik, dan persetujuan tertulis jelas, ajukan magang konversi SKS lewat formulir resmi."
+  },
+  "related": [
+    [
+      "Magang Mahasiswa Malang",
+      "/tempat-magang-malang/"
+    ],
+    [
+      "Daftar magang dan PKL",
+      "/daftar/"
+    ],
+    [
+      "Kerangka laporan magang",
+      "/template/kerangka-laporan-magang.md"
+    ]
+  ],
+  "aboutName": "Magang mahasiswa untuk konversi SKS",
+  "citations": [
+    "https://repositori.kemendikdasmen.go.id/34870/",
+    "https://magang.web.id/tempat-magang-malang/",
+    "https://magang.web.id/daftar/"
+  ],
+  "itemList": {
+    "name": "Langkah mengajukan magang mahasiswa untuk konversi SKS",
+    "items": [
+      "Minta aturan prodi tertulis tentang konversi SKS",
+      "Catat jumlah SKS dan jam belajar resmi",
+      "Petakan target capaian ke tugas magang",
+      "Pahami rubrik akademik dan pengisinya",
+      "Kantongi persetujuan tertulis kampus"
+    ]
+  }
+},
+{
   "slug": "pendaftaran-magang-mahasiswa-malang-2027",
   "category": "Magang Mahasiswa",
   "title": "Pendaftaran Magang Mahasiswa Malang 2027 dan Kalender Kampus",
