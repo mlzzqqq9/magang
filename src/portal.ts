@@ -789,6 +789,406 @@ export const articles: Article[] = [
     ]
   }
 },
+  {
+    "slug": "magang-mahasiswa-berbasis-proyek",
+    "category": "Magang Mahasiswa",
+    "title": "Magang Mahasiswa Berbasis Proyek Industri untuk Pembelajaran",
+    "metaTitle": "Magang Mahasiswa Berbasis Proyek Industri untuk Pembelajaran",
+    "description": "Magang mahasiswa berbasis proyek industri memberi tugas dengan deliverable dan mentor jelas. Cek brief proyek lalu ajukan penempatan di sini.",
+    "thumbnail": "/blog/magang-mahasiswa-berbasis-proyek.webp",
+    "thumbnailAlt": "Tiga mahasiswa dan mentor industri mendiskusikan brief magang mahasiswa berbasis proyek di studio kerja",
+    "publishedAt": "21 Desember 2026",
+    "datePublished": "2026-12-21T09:00:00+07:00",
+    "dateModified": "2026-12-21T09:00:00+07:00",
+    "readTime": "7 menit baca",
+    "lead": "Magang mahasiswa berbasis proyek memberi kesempatan mengerjakan tugas dengan keluaran terukur, arahan mentor, dan dokumentasi, sesuai kebutuhan perusahaan serta kesepakatan akademik.",
+    "summaryBullets": [
+      "Pastikan brief proyek mencantumkan keluaran terukur, bukan sekadar daftar aktivitas harian.",
+      "Periksa bukti deliverable sebelum menyepakati target proyek dengan mentor.",
+      "Konfirmasikan akses data dan izin penggunaan dokumentasi sejak awal penempatan.",
+      "Diskusikan jadwal review mentor secara berkala, bukan hanya di akhir periode.",
+      "Siapkan laporan akademik sesuai kerangka yang berlaku di kampus masing-masing."
+    ],
+    "sections": [
+      {
+        "id": "brief-proyek",
+        "heading": "Apa yang perlu diketahui tentang brief proyek?",
+        "paragraphs": [
+          "Brief proyek adalah dokumen ringkas yang menjelaskan keluaran yang diminta, tenggat pengerjaan, dan alat kerja yang dipakai, sehingga mahasiswa tahu target yang harus dicapai sejak hari pertama magang.",
+          "Di magang.web.id, brief proyek disusun oleh mentor divisi sesuai jurusan mahasiswa yang ditempatkan, misalnya pengembangan fitur website untuk RPL atau penyusunan dashboard data untuk Informatika. Lihat contoh pada halaman <a href=\"https://magang.web.id/portofolio/\">portofolio magang.web.id</a>."
+        ],
+        "subSections": [
+          {
+            "heading": "Contoh konkret brief proyek dan batas penerapannya",
+            "paragraphs": [
+              "Misalnya brief proyek berisi perbaikan satu fitur katalog produk dengan tenggat dua minggu. Contoh ini hanya ilustrasi; tugas aktual tetap mengikuti kesepakatan brief tertulis antara mentor dan mahasiswa pada periode magang masing-masing."
+            ]
+          }
+        ],
+        "schemaDescription": "Brief proyek adalah dokumen ringkas yang menjelaskan keluaran yang diminta, tenggat pengerjaan, dan alat kerja yang dipakai selama magang berbasis proyek."
+      },
+      {
+        "id": "deliverable",
+        "heading": "Bagaimana memeriksa deliverable?",
+        "paragraphs": [
+          "Deliverable diperiksa dari bentuk keluaran akhir yang diminta, format penyerahan, dan standar kualitas yang disepakati bersama mentor sebelum mahasiswa mulai mengerjakan tugas pada periode magang.",
+          "Standar kualitas ini membantu dosen pembimbing menilai hasil kerja secara objektif, karena deliverable yang jelas lebih mudah dibandingkan dengan capaian pembelajaran yang disyaratkan mata kuliah magang."
+        ],
+        "subSections": [
+          {
+            "heading": "Checklist bukti deliverable",
+            "paragraphs": [
+              "Sebelum mengirim pengajuan, pastikan: (1) bentuk keluaran akhir dijelaskan tertulis, (2) format penyerahan file atau dokumen disepakati, (3) standar kualitas minimum dicantumkan, dan (4) tenggat penyerahan setiap tahap proyek sudah jelas."
+            ]
+          }
+        ],
+        "schemaDescription": "Deliverable diperiksa dari bentuk keluaran akhir yang diminta, format penyerahan, dan standar kualitas yang disepakati bersama mentor."
+      },
+      {
+        "id": "akses-data-izin",
+        "heading": "Akses data dan izin dalam konteks program",
+        "paragraphs": [
+          "Akses data dan izin mencakup batasan informasi yang boleh dipakai mahasiswa untuk laporan akademik, termasuk apakah data perlu disamarkan sebelum dicantumkan dalam dokumen kampus.",
+          "Perusahaan dapat memberi akses terbatas pada data operasional yang relevan dengan brief proyek, sementara data pelanggan atau dokumen bisnis yang bersifat rahasia umumnya tidak diberikan kepada mahasiswa magang."
+        ],
+        "subSections": [
+          {
+            "heading": "Bagaimana membedakan data aktual dan contoh akses data dan izin?",
+            "paragraphs": [
+              "Data aktual adalah ketentuan akses yang disepakati tertulis untuk proyekmu sendiri. Contoh pada artikel ini hanya ilustrasi batasan yang lazim berlaku, bukan daftar akses pasti yang akan diperoleh setiap mahasiswa baru."
+            ]
+          }
+        ],
+        "schemaDescription": "Akses data dan izin mencakup batasan informasi yang boleh dipakai mahasiswa untuk laporan akademik, termasuk kebutuhan menyamarkan data sensitif."
+      },
+      {
+        "id": "review-mentor",
+        "heading": "Bagaimana menilai review mentor?",
+        "paragraphs": [
+          "Review mentor dinilai dari frekuensi pertemuan, kejelasan umpan balik terhadap progres proyek, dan kesediaan mentor membantu mahasiswa menyesuaikan target bila kendala muncul di tengah periode.",
+          "Review berkala membantu mahasiswa mengetahui apakah pekerjaan yang dikerjakan masih sesuai brief, sehingga revisi besar di akhir periode dapat dihindari."
+        ],
+        "subSections": [
+          {
+            "heading": "Pihak yang bertanggung jawab atas review mentor",
+            "paragraphs": [
+              "Mentor divisi di CV Saudagar Kaya Abadi bertanggung jawab memberi umpan balik rutin atas pekerjaan mahasiswa. Dosen pembimbing kampus tetap menjadi pihak yang menilai laporan akademik akhir berdasarkan catatan review tersebut."
+            ]
+          }
+        ],
+        "schemaDescription": "Review mentor dinilai dari frekuensi pertemuan, kejelasan umpan balik terhadap progres proyek, dan kesediaan membantu penyesuaian target."
+      },
+      {
+        "id": "laporan-akademik",
+        "heading": "Apa yang harus dikonfirmasi terkait laporan akademik?",
+        "paragraphs": [
+          "Laporan akademik perlu mengikuti kerangka yang berlaku di kampus masing-masing, mencantumkan brief proyek, deliverable yang dicapai, serta catatan review mentor sepanjang periode magang.",
+          "Konfirmasikan format laporan kepada dosen pembimbing sejak awal, agar dokumentasi yang dikumpulkan selama magang sudah sesuai kebutuhan penilaian akademik tanpa perlu disusun ulang di akhir periode."
+        ],
+        "subSections": [
+          {
+            "heading": "Bagaimana menindaklanjuti laporan akademik melalui kanal resmi?",
+            "paragraphs": [
+              "Mahasiswa dapat <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">menanyakan format dokumentasi proyek kepada admin magang.web.id lewat WhatsApp</a>, lalu meneruskan jawabannya kepada dosen pembimbing sebagai acuan laporan akademik."
+            ]
+          },
+          {
+            "heading": "Bukti yang diperiksa: Magang Mahasiswa Malang",
+            "paragraphs": [
+              "Baca halaman <a href=\"https://magang.web.id/tempat-magang-malang/\">Magang Mahasiswa Malang</a> untuk melihat gambaran program yang tersedia. Gunakan sumber resmi ini sebagai acuan dan jangan menjamin informasi yang belum disetujui secara tertulis."
+            ]
+          }
+        ],
+        "schemaDescription": "Laporan akademik perlu mengikuti kerangka kampus, mencantumkan brief proyek, deliverable yang dicapai, serta catatan review mentor selama magang."
+      },
+      {
+        "id": "pertanyaan-sebelum-mengajukan",
+        "heading": "Pertanyaan sebelum mengajukan program",
+        "paragraphs": [
+          "Dua pertanyaan berikut paling sering muncul sebelum mahasiswa memutuskan mengajukan magang berbasis proyek di magang.web.id."
+        ],
+        "subSections": [
+          {
+            "heading": "Apakah tugas magang bisa disesuaikan dengan bidang keilmuan?",
+            "paragraphs": [
+              "Bisa. Brief proyek disusun mentor sesuai divisi penempatan yang dipilih mahasiswa, misalnya pengembangan website untuk RPL atau riset pemasaran untuk BDP. Penyesuaian detail tugas tetap dibahas bersama mentor di awal periode."
+            ]
+          },
+          {
+            "heading": "Apakah perusahaan dapat menyesuaikan target proyek dengan kebutuhan program studi?",
+            "paragraphs": [
+              "Penyesuaian target proyek dapat didiskusikan apabila program studi memiliki capaian pembelajaran khusus yang perlu dipenuhi. Sampaikan kebutuhan tersebut saat mengajukan penempatan agar mentor dapat menyusun brief yang relevan."
+            ]
+          }
+        ],
+        "schemaDescription": "Pertanyaan yang paling sering muncul sebelum mahasiswa mengajukan magang berbasis proyek industri di Malang."
+      }
+    ],
+    "faqId": "faq-magang-berbasis-proyek",
+    "faqHeading": "Pertanyaan sebelum mengajukan program",
+    "faqIntro": "Pertanyaan berikut sering muncul dari mahasiswa dan dosen pembimbing yang ingin mengajukan magang berbasis proyek industri.",
+    "faqs": [
+      [
+        "Apa itu magang mahasiswa berbasis proyek industri?",
+        "Magang berbasis proyek industri adalah penempatan yang memberi mahasiswa brief tugas dengan keluaran terukur, bukan sekadar observasi harian tanpa tolok ukur. Mahasiswa mengerjakan deliverable nyata di bawah arahan mentor, dengan dokumentasi yang dapat dijadikan bukti hasil belajar untuk laporan akademik kampus masing-masing."
+      ],
+      [
+        "Bagaimana jika deliverable proyek belum selesai di akhir periode magang?",
+        "Sampaikan kendala kepada mentor sesegera mungkin agar target dapat disesuaikan atau periode diperpanjang bila kapasitas divisi memungkinkan. Dokumentasikan progres yang sudah dicapai sebagai bahan laporan akademik sementara, meski deliverable akhir belum sepenuhnya rampung saat periode magang resmi berakhir sesuai kesepakatan awal."
+      ],
+      [
+        "Apakah mahasiswa bisa memilih sendiri proyek yang dikerjakan?",
+        "Brief proyek umumnya disusun mentor sesuai kebutuhan divisi, namun mahasiswa dapat menyampaikan minat atau capaian pembelajaran khusus saat pengajuan penempatan dikirim. Mentor akan mempertimbangkan masukan tersebut selama sesuai dengan kapasitas, jadwal, dan jenis pekerjaan yang tersedia di divisi terkait saat itu."
+      ],
+      [
+        "Apakah data yang dipakai dalam proyek boleh dicantumkan di laporan akademik?",
+        "Data operasional yang relevan dengan brief proyek umumnya boleh dicantumkan setelah disamarkan sesuai arahan mentor. Data pelanggan atau dokumen bisnis yang bersifat rahasia tidak boleh dicantumkan tanpa izin tertulis dari perusahaan tempat magang berlangsung, sesuai kesepakatan akses data di awal."
+      ],
+      [
+        "Siapa yang menilai hasil akhir magang berbasis proyek?",
+        "Dosen pembimbing kampus menilai laporan akademik berdasarkan deliverable dan catatan review mentor selama periode magang berlangsung. Mentor lapangan memberi masukan tertulis soal kualitas pekerjaan, namun keputusan nilai akhir tetap berada pada dosen pembimbing di kampus masing-masing mahasiswa."
+      ]
+    ],
+    "closingSection": {
+      "id": "langkah-berikutnya",
+      "heading": "Langkah berikutnya setelah menilai laporan akademik",
+      "paragraphs": [
+        "Setelah brief proyek, deliverable, akses data dan izin, review mentor, dan laporan akademik jelas, kamu siap mengajukan magang mahasiswa berbasis proyek industri melalui kanal resmi.",
+        "Pelajari <a href=\"https://magang.web.id/tempat-magang-malang/\">Magang Mahasiswa Malang</a>, lihat contoh pekerjaan pada <a href=\"https://magang.web.id/portofolio/\">halaman portofolio</a>, lalu <a href=\"https://magang.web.id/aktivitas-magang/\">pelajari aktivitas magang</a> atau diskusikan brief proyekmu lewat WhatsApp resmi."
+      ],
+      "schemaDescription": "Setelah brief proyek, deliverable, akses data dan izin, review mentor, dan laporan akademik jelas, kamu siap mengajukan magang berbasis proyek industri."
+    },
+    "related": [
+      [
+        "Magang Mahasiswa Malang",
+        "/tempat-magang-malang/"
+      ],
+      [
+        "Portofolio magang.web.id",
+        "/portofolio/"
+      ],
+      [
+        "Aktivitas Magang",
+        "/aktivitas-magang/"
+      ]
+    ],
+    "aboutName": "Magang mahasiswa berbasis proyek",
+    "citations": [
+      "https://repositori.kemendikdasmen.go.id/34870/",
+      "https://magang.web.id/tempat-magang-malang/",
+      "https://magang.web.id/portofolio/"
+    ],
+    "itemList": {
+      "name": "Langkah mengajukan magang mahasiswa berbasis proyek",
+      "items": [
+        "Pelajari brief proyek sesuai divisi penempatan",
+        "Periksa bukti deliverable pada halaman portofolio",
+        "Konfirmasikan akses data dan izin dokumentasi",
+        "Sepakati jadwal review mentor secara berkala",
+        "Susun laporan akademik sesuai kerangka kampus"
+      ]
+    }
+  },
+  {
+    "slug": "tempat-magang-mahasiswa-sesuai-jurusan",
+    "category": "Magang Mahasiswa",
+    "title": "Memilih Magang Mahasiswa Sesuai Jurusan dan Target Akademik",
+    "metaTitle": "Memilih Magang Mahasiswa Sesuai Jurusan dan Target Akademik",
+    "description": "Memilih magang mahasiswa sesuai jurusan perlu cek kecocokan prodi, lingkup proyek, dan pembimbing. Pelajari kriteria lalu ajukan penempatan.",
+    "thumbnail": "/blog/tempat-magang-mahasiswa-sesuai-jurusan.webp",
+    "thumbnailAlt": "Mahasiswa dan dosen pembimbing berdiskusi memilih tempat magang mahasiswa sesuai jurusan di ruang kerja modern",
+    "publishedAt": "21 Desember 2026",
+    "datePublished": "2026-12-21T08:00:00+07:00",
+    "dateModified": "2026-12-21T08:00:00+07:00",
+    "readTime": "7 menit baca",
+    "lead": "Pilih magang mahasiswa sesuai jurusan berdasarkan hubungan antara bidang keilmuan, tugas proyek, pembimbing, dan capaian pembelajaran yang dapat diakui program studi.",
+    "summaryBullets": [
+      "Cocokkan bidang keilmuan dengan ruang lingkup proyek sebelum mengajukan penempatan.",
+      "Periksa bukti ruang lingkup proyek, bukan sekadar nama divisi pada brosur program.",
+      "Pastikan hasil belajar bisa dinilai dan diakui oleh program studi.",
+      "Konfirmasikan pilihan pembimbing bersama koordinator kampus dan perusahaan.",
+      "Tindak lanjuti pengajuan penempatan hanya lewat kanal resmi magang.web.id."
+    ],
+    "sections": [
+      {
+        "id": "kecocokan-prodi",
+        "heading": "Apa yang perlu diketahui tentang kecocokan prodi?",
+        "paragraphs": [
+          "Kecocokan prodi dinilai dari kesesuaian antara kompetensi yang diajarkan program studi dan jenis pekerjaan yang benar-benar dikerjakan selama magang, bukan hanya nama bidang pada brosur.",
+          "Di magang.web.id, penempatan tersedia untuk program RPL, DKV, BDP, TKJ, Informatika dan Perkantoran di kantor CV Saudagar Kaya Abadi, Cemorokandang, Kota Malang. Mahasiswa perlu membandingkan capaian mata kuliah magang dengan jenis tugas yang ditawarkan sebelum mengajukan penempatan."
+        ],
+        "subSections": [
+          {
+            "heading": "Contoh konkret kecocokan prodi dan batas penerapannya",
+            "paragraphs": [
+              "Mahasiswa RPL dapat mendiskusikan proyek pengembangan website katalog, sementara mahasiswa BDP dapat meninjau pekerjaan riset keyword dan konten pemasaran. Contoh ini hanya ilustrasi; tugas aktual tetap mengikuti kesepakatan dengan mentor pada periode yang diajukan."
+            ]
+          }
+        ],
+        "schemaDescription": "Kecocokan prodi dinilai dari kesesuaian antara kompetensi yang diajarkan program studi dan jenis pekerjaan yang benar-benar dikerjakan selama magang."
+      },
+      {
+        "id": "ruang-lingkup-proyek",
+        "heading": "Bagaimana memeriksa ruang lingkup proyek?",
+        "paragraphs": [
+          "Ruang lingkup proyek diperiksa dari deliverable yang diminta, alat kerja yang dipakai, dan batas tanggung jawab mahasiswa dibanding karyawan tetap pada divisi yang sama.",
+          "Lihat contoh pekerjaan pada halaman <a href=\"https://magang.web.id/portofolio/\">portofolio magang.web.id</a> untuk menilai apakah jenis tugas yang pernah dikerjakan sesuai dengan ekspektasi program studi sebelum mengajukan."
+        ],
+        "subSections": [
+          {
+            "heading": "Checklist bukti ruang lingkup proyek",
+            "paragraphs": [
+              "Sebelum mengirim pengajuan, pastikan: (1) deliverable akhir yang diminta tertulis jelas, (2) alat atau sistem kerja yang dipakai disebutkan, (3) tenggat pengerjaan disepakati, dan (4) batas tanggung jawab mahasiswa dibanding staf tetap sudah dijelaskan mentor."
+            ]
+          }
+        ],
+        "schemaDescription": "Ruang lingkup proyek diperiksa dari deliverable yang diminta, alat kerja yang dipakai, dan batas tanggung jawab mahasiswa dibanding karyawan tetap."
+      },
+      {
+        "id": "hasil-belajar",
+        "heading": "Hasil belajar dalam konteks program",
+        "paragraphs": [
+          "Hasil belajar adalah capaian yang bisa ditunjukkan dan dinilai dosen pembimbing di akhir periode magang, bukan sekadar kehadiran atau daftar aktivitas harian tanpa tolok ukur.",
+          "Program di magang.web.id mencantumkan contoh keluaran seperti dashboard data, form pendaftaran, kalender konten, dan dokumentasi jaringan pada halaman portofolio, yang dapat dijadikan acuan jenis hasil belajar yang lazim dicapai."
+        ],
+        "subSections": [
+          {
+            "heading": "Bagaimana membedakan data aktual dan contoh hasil belajar?",
+            "paragraphs": [
+              "Data aktual adalah hasil belajar yang disepakati tertulis bersama mentor untuk periode magangmu sendiri. Contoh pada artikel ini hanya ilustrasi jenis pekerjaan yang lazim dikerjakan peserta sebelumnya, bukan jaminan hasil yang sama untuk setiap peserta baru."
+            ]
+          }
+        ],
+        "schemaDescription": "Hasil belajar adalah capaian yang bisa ditunjukkan dan dinilai dosen pembimbing di akhir periode magang, bukan sekadar kehadiran tanpa tolok ukur."
+      },
+      {
+        "id": "pilihan-pembimbing",
+        "heading": "Bagaimana menilai pilihan pembimbing?",
+        "paragraphs": [
+          "Pilihan pembimbing dinilai dari kesediaan mentor di lapangan memberi arahan rutin dan kesediaan dosen pembimbing kampus memantau laporan kemajuan mahasiswa selama periode magang.",
+          "Mentor lapangan di CV Saudagar Kaya Abadi mendampingi mahasiswa sesuai divisi penempatan, sementara dosen pembimbing kampus tetap menjadi pihak yang menilai laporan akademik akhir."
+        ],
+        "subSections": [
+          {
+            "heading": "Pihak yang bertanggung jawab atas pilihan pembimbing",
+            "paragraphs": [
+              "Koordinator kampus menetapkan dosen pembimbing akademik. Perusahaan menetapkan mentor lapangan sesuai divisi penempatan. Mahasiswa bertugas menjembatani komunikasi antara keduanya, terutama saat target proyek perlu disesuaikan di tengah periode magang."
+            ]
+          }
+        ],
+        "schemaDescription": "Pilihan pembimbing dinilai dari kesediaan mentor lapangan memberi arahan rutin dan kesediaan dosen pembimbing kampus memantau laporan kemajuan."
+      },
+      {
+        "id": "pengajuan-penempatan",
+        "heading": "Apa yang harus dikonfirmasi terkait pengajuan penempatan?",
+        "paragraphs": [
+          "Pengajuan penempatan perlu mencantumkan jurusan, target proyek yang diinginkan, periode magang, dan nama dosen pembimbing sebelum tim memberi konfirmasi tertulis soal kapasitas yang tersedia.",
+          "Jangan menganggap pengiriman formulir sebagai persetujuan akhir. Simpan hasil komunikasi dan sampaikan kembali kepada dosen pembimbing sebelum membuat keputusan penempatan."
+        ],
+        "subSections": [
+          {
+            "heading": "Bagaimana menindaklanjuti pengajuan penempatan melalui kanal resmi?",
+            "paragraphs": [
+              "Mahasiswa dapat <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">menanyakan kapasitas dan jadwal magang kepada admin magang.web.id lewat WhatsApp</a>, lalu meneruskan jawabannya kepada dosen pembimbing. Hindari kanal yang tidak tercantum di situs resmi."
+            ]
+          },
+          {
+            "heading": "Bukti yang diperiksa: Magang Mahasiswa Malang",
+            "paragraphs": [
+              "Baca halaman <a href=\"https://magang.web.id/tempat-magang-malang/\">Magang Mahasiswa Malang</a> untuk melihat gambaran program yang tersedia. Gunakan sumber resmi ini sebagai acuan dan jangan menjamin informasi yang belum disetujui secara tertulis oleh tim."
+            ]
+          }
+        ],
+        "schemaDescription": "Pengajuan penempatan perlu mencantumkan jurusan, target proyek, periode magang, dan nama dosen pembimbing sebelum tim memberi konfirmasi tertulis."
+      },
+      {
+        "id": "pertanyaan-sebelum-mengajukan",
+        "heading": "Pertanyaan sebelum mengajukan program",
+        "paragraphs": [
+          "Dua pertanyaan berikut paling sering muncul sebelum mahasiswa memutuskan mengajukan penempatan di magang.web.id."
+        ],
+        "subSections": [
+          {
+            "heading": "Di mana tempat magang mahasiswa yang relevan dengan jurusan saya di Malang?",
+            "paragraphs": [
+              "CV Saudagar Kaya Abadi di Cemorokandang, Kota Malang menyediakan penempatan untuk jurusan RPL, DKV, BDP, TKJ, Informatika dan Perkantoran. Cocokkan jurusanmu dengan daftar program pada halaman resmi sebelum mengirim pengajuan."
+            ]
+          },
+          {
+            "heading": "Apa saja keterampilan yang bisa dikembangkan selama magang?",
+            "paragraphs": [
+              "Keterampilan yang dikembangkan mengikuti divisi penempatan, misalnya pengembangan website untuk RPL, desain visual untuk DKV, riset pemasaran untuk BDP, atau dukungan jaringan untuk TKJ. Rincian tugas tetap disepakati bersama mentor pada awal periode."
+            ]
+          }
+        ],
+        "schemaDescription": "Pertanyaan yang paling sering muncul sebelum mahasiswa mengajukan penempatan magang sesuai jurusan di Malang."
+      }
+    ],
+    "faqId": "faq-tempat-magang-sesuai-jurusan",
+    "faqHeading": "Pertanyaan sebelum mengajukan program",
+    "faqIntro": "Pertanyaan berikut sering muncul dari mahasiswa dan dosen pembimbing yang ingin mengajukan magang sesuai jurusan di Malang.",
+    "faqs": [
+      [
+        "Bagaimana cara memilih tempat magang mahasiswa sesuai jurusan?",
+        "Bandingkan kompetensi yang diajarkan program studimu dengan jenis tugas yang ditawarkan perusahaan. Periksa contoh pekerjaan pada halaman portofolio, lalu konfirmasikan ruang lingkup proyek dan target hasil belajar kepada mentor sebelum mengirim pengajuan penempatan secara resmi melalui kanal yang tercantum di situs."
+      ],
+      [
+        "Apakah mahasiswa dari jurusan berbeda bisa magang di tempat yang sama?",
+        "Bisa. magang.web.id menerima penempatan untuk beberapa jurusan sekaligus seperti RPL, DKV, BDP, TKJ, Informatika dan Perkantoran. Setiap mahasiswa ditempatkan pada divisi yang sesuai bidang keilmuannya, dengan tugas, mentor, dan target proyek yang berbeda meski berada dalam satu periode magang yang sama."
+      ],
+      [
+        "Apa yang terjadi jika ruang lingkup proyek tidak sesuai ekspektasi?",
+        "Sampaikan ketidaksesuaian kepada mentor dan dosen pembimbing sesegera mungkin, idealnya di awal periode magang. Penyesuaian target proyek masih mungkin dilakukan selama kapasitas divisi memungkinkan, namun keputusan akhir tetap bergantung pada kesepakatan tertulis antara kampus, mahasiswa, dan perusahaan tempat magang berlangsung."
+      ],
+      [
+        "Apakah hasil belajar magang dijamin sama untuk setiap mahasiswa?",
+        "Tidak. Hasil belajar mengikuti kesepakatan target proyek pada periode masing-masing mahasiswa, bukan jaminan keluaran yang seragam untuk semua peserta. Contoh deliverable pada halaman portofolio hanya ilustrasi jenis pekerjaan yang lazim dikerjakan, bukan daftar hasil pasti yang akan diperoleh setiap peserta baru nanti."
+      ],
+      [
+        "Bagaimana jika dosen pembimbing meminta penyesuaian jadwal magang?",
+        "Sampaikan permintaan penyesuaian jadwal kepada admin magang.web.id melalui WhatsApp resmi sesegera mungkin setelah dosen pembimbing menyampaikannya. Cantumkan periode baru yang diinginkan beserta alasan penyesuaian, lalu tunggu konfirmasi tertulis sebelum menetapkan tanggal mulai yang baru kepada dosen pembimbing dan koordinator kampus."
+      ]
+    ],
+    "closingSection": {
+      "id": "langkah-berikutnya",
+      "heading": "Langkah berikutnya setelah menilai pengajuan penempatan",
+      "paragraphs": [
+        "Setelah kecocokan prodi, ruang lingkup proyek, hasil belajar, pilihan pembimbing, dan pengajuan penempatan jelas, kamu siap memilih magang mahasiswa sesuai jurusan melalui kanal resmi.",
+        "Pelajari <a href=\"https://magang.web.id/program/\">program magang.web.id</a> untuk melihat daftar bidang yang tersedia, lalu <a href=\"https://magang.web.id/daftar/\">ajukan lewat halaman pendaftaran</a> atau <a href=\"https://magang.web.id/tempat-magang-malang/\">pelajari dulu gambaran program di Magang Mahasiswa Malang</a>."
+      ],
+      "schemaDescription": "Setelah kecocokan prodi, ruang lingkup proyek, hasil belajar, pilihan pembimbing, dan pengajuan penempatan jelas, kamu siap memilih magang sesuai jurusan."
+    },
+    "related": [
+      [
+        "Program magang.web.id",
+        "/program/"
+      ],
+      [
+        "Magang Mahasiswa Malang",
+        "/tempat-magang-malang/"
+      ],
+      [
+        "Formulir pendaftaran magang",
+        "/daftar/"
+      ]
+    ],
+    "aboutName": "Magang mahasiswa sesuai jurusan",
+    "citations": [
+      "https://repositori.kemendikdasmen.go.id/34870/",
+      "https://magang.web.id/tempat-magang-malang/",
+      "https://magang.web.id/program/"
+    ],
+    "itemList": {
+      "name": "Langkah memilih magang mahasiswa sesuai jurusan",
+      "items": [
+        "Cocokkan bidang keilmuan dengan ruang lingkup proyek",
+        "Periksa bukti ruang lingkup proyek pada halaman portofolio",
+        "Pastikan hasil belajar bisa dinilai dosen pembimbing",
+        "Konfirmasikan pilihan pembimbing bersama koordinator kampus",
+        "Ajukan penempatan lewat halaman pendaftaran atau WhatsApp resmi"
+      ]
+    }
+  },
     {
       "slug": "tempat-kerja-praktik-mahasiswa-malang",
       "category": "Kerja Praktik Mahasiswa",
