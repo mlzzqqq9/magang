@@ -234,6 +234,189 @@ export interface Article {
 
 export const articles: Article[] = [
 {
+  "slug": "pkl-wordpress-malang",
+  "category": "Panduan PKL",
+  "title": "PKL WordPress Malang dan GitHub untuk Website Siswa RPL PPLG",
+  "metaTitle": "PKL WordPress Malang dan GitHub untuk Website Siswa RPL PPLG",
+  "description": "PKL WordPress Malang untuk siswa RPL perlu alur CMS, akses GitHub, dan dokumentasi yang jelas. Cek program RPL dan ajukan PKL lewat formulir.",
+  "thumbnail": "/blog/pkl-wordpress-malang.webp",
+  "thumbnailAlt": "Siswa RPL dan mentor membahas tampilan katalog CMS dan grafik cabang repositori di dua monitor, ilustrasi PKL WordPress Malang dan GitHub",
+  "publishedAt": "22 Desember 2026",
+  "datePublished": "2026-12-22T09:00:00+07:00",
+  "dateModified": "2026-12-22T09:00:00+07:00",
+  "readTime": "7 menit baca",
+  "lead": "PKL WordPress Malang layak dipilih jika alur CMS, repositori versi, akses akun, dan dokumentasi perubahan sudah jelas sejak awal. Untuk menilai kesesuaian alur CMS dan repositori versi, periksa akses dan izin, sepakati target bersama pembimbing, serta konfirmasikan kebutuhan dokumentasi perubahan sebelum penempatan. Di Divisi Digital Marketing CV. Saudagar Kaya Abadi, peserta RPL bekerja pada lini website dengan perangkat seperti Astro, WordPress, JavaScript, serta Git dan GitHub, sehingga pilihan stack tetap dibicarakan bersama mentor.",
+  "summaryBullets": [
+    "Pahami alur CMS: siapa yang membuat draf, meninjau, dan menerbitkan halaman.",
+    "Minta gambaran repositori versi, termasuk cabang kerja dan aturan pesan commit.",
+    "Pastikan akses akun peserta PKL bersifat terbatas dan dicatat oleh mentor.",
+    "Biasakan dokumentasi perubahan agar laporan PKL punya bukti kerja yang jelas.",
+    "Sepakati stack bersama mentor sebelum menulis target di laporan sekolah."
+  ],
+  "sections": [
+    {
+      "id": "alur-cms",
+      "heading": "Apa yang perlu diketahui tentang alur CMS saat PKL WordPress Malang?",
+      "paragraphs": [
+        "Alur CMS adalah urutan kerja konten di website, mulai dari draf, peninjauan, sampai terbit, sehingga peserta PKL tahu batas tugas dan siapa yang menyetujui perubahan.",
+        "CMS (Content Management System) adalah sistem pengelola konten seperti WordPress yang memungkinkan halaman diperbarui tanpa menulis ulang seluruh kode. Dalam PKL WordPress Malang, siswa RPL atau PPLG biasanya tidak langsung menerbitkan halaman. Siswa menyusun draf, mentor meninjau, lalu halaman diterbitkan setelah isi dan tampilannya dicek.",
+        "Di lini website Divisi Digital Marketing, contoh tugas yang tercantum di halaman <a href=\"https://magang.web.id/program/rpl/\">program PKL RPL</a> meliputi pembaruan halaman katalog produk dengan struktur heading yang rapi, pengujian formulir pemesanan, dan pengecekan tampilan responsif di ponsel. Tugas seperti ini cocok untuk belajar alur CMS karena setiap perubahan punya hasil yang bisa dilihat."
+      ],
+      "subSections": [
+        {
+          "heading": "Contoh konkret alur CMS dan batas penerapannya",
+          "paragraphs": [
+            "Contoh alur sederhana: siswa membuat draf halaman katalog tote bag, menambahkan gambar dengan teks alternatif, lalu meminta mentor meninjau. Mentor memeriksa judul, tautan, dan tampilan di ponsel sebelum halaman terbit. Contoh ini hanya ilustrasi. Alur aktual, termasuk siapa yang boleh menerbitkan, mengikuti arahan mentor di divisi."
+          ]
+        }
+      ],
+      "schemaDescription": "Alur CMS adalah urutan kerja konten dari draf, peninjauan, sampai terbit yang menentukan batas tugas peserta PKL."
+    },
+    {
+      "id": "repositori-versi",
+      "heading": "Bagaimana memeriksa repositori versi untuk PKL GitHub siswa SMK?",
+      "paragraphs": [
+        "Repositori versi adalah tempat menyimpan riwayat kode website, biasanya di Git dan GitHub, sehingga setiap perubahan peserta PKL tercatat, bisa ditinjau, dan bisa dibatalkan.",
+        "Git adalah sistem kontrol versi yang mencatat perubahan berkas, sedangkan GitHub adalah layanan untuk menyimpan repositori Git secara daring dan bekerja bersama tim. Menurut <a href=\"https://docs.github.com/en\" target=\"_blank\" rel=\"noopener\">dokumentasi resmi GitHub</a>, alur kerja tim umumnya memakai branch (cabang kerja) dan pull request agar perubahan ditinjau sebelum digabungkan ke cabang utama.",
+        "Untuk siswa PKL, hal yang perlu ditanyakan adalah apakah proyek website memakai repositori, apakah peserta bekerja di cabang sendiri, dan bagaimana format pesan commit yang diminta. Jawaban ini menentukan seberapa banyak bukti kerja yang bisa dimasukkan ke laporan PKL."
+      ],
+      "subSections": [
+        {
+          "heading": "Checklist bukti repositori versi",
+          "paragraphs": [
+            "Siapkan daftar berikut bersama mentor: (1) nama repositori atau proyek yang boleh disebut di laporan, (2) cabang kerja peserta, (3) contoh pesan commit yang disepakati, (4) cara meminta peninjauan perubahan, dan (5) bagian kode yang boleh ditampilkan di portofolio tanpa membuka data internal."
+          ]
+        }
+      ],
+      "schemaDescription": "Repositori versi di Git dan GitHub menyimpan riwayat kode sehingga perubahan peserta PKL tercatat dan bisa ditinjau."
+    },
+    {
+      "id": "akses-izin",
+      "heading": "Akses dan izin PKL dalam konteks program website",
+      "paragraphs": [
+        "Akses dan izin PKL menentukan akun, peran, dan bagian website yang boleh diubah peserta, sehingga pekerjaan siswa aman dan tidak mengganggu halaman yang dipakai pelanggan.",
+        "WordPress mengenal beberapa peran pengguna, misalnya Contributor yang hanya bisa menulis draf dan Editor yang bisa menerbitkan. GitHub juga membedakan izin baca, tulis, dan admin pada repositori. Peserta PKL sebaiknya mendapat akses paling terbatas yang tetap cukup untuk menyelesaikan tugas.",
+        "Akses akun juga terkait tanggung jawab. Jangan membagikan kata sandi ke teman, jangan memakai akun mentor, dan laporkan bila akses tidak lagi dibutuhkan setelah PKL selesai."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagaimana membedakan data aktual dan contoh akses dan izin?",
+          "paragraphs": [
+            "Data aktual adalah peran dan izin yang benar-benar diberikan mentor pada akun peserta. Nama peran di artikel ini hanya contoh cara membaca izin. Tulis di laporan PKL peran yang sungguh dipakai, bukan peran yang diasumsikan, agar penilaian guru pembimbing sesuai kenyataan."
+          ]
+        }
+      ],
+      "schemaDescription": "Akses dan izin menentukan akun, peran, dan bagian website yang boleh diubah peserta PKL."
+    },
+    {
+      "id": "dokumentasi-perubahan",
+      "heading": "Bagaimana menilai dokumentasi perubahan PKL?",
+      "paragraphs": [
+        "Dokumentasi perubahan PKL adalah catatan singkat tentang apa yang diubah, alasannya, dan hasil ujinya, sehingga mentor mudah meninjau dan siswa punya bukti untuk laporan.",
+        "Bentuk dokumentasi bisa berupa pesan commit yang jelas, catatan di logbook harian, atau tabel skenario uji. Contohnya ada di halaman <a href=\"https://magang.web.id/portofolio/\">portofolio peserta</a>, misalnya proyek landing page katalog seminar kit yang mencatat skenario uji formulir dan perbandingan kecepatan muat halaman.",
+        "Dokumentasi yang baik menyebut halaman yang diubah, tanggal, alat yang dipakai, dan hasil pengecekan. Format ini membantu ketika siswa harus mempresentasikan pekerjaan di depan guru atau penguji sekolah."
+      ],
+      "subSections": [
+        {
+          "heading": "Pihak yang bertanggung jawab atas dokumentasi perubahan",
+          "paragraphs": [
+            "Peserta PKL menulis catatan perubahan setiap selesai mengerjakan tugas. Mentor divisi meninjau catatan dan memberi masukan teknis. Guru pembimbing sekolah memakai catatan tersebut sebagai bahan penilaian sesuai format laporan sekolah."
+          ]
+        }
+      ],
+      "schemaDescription": "Dokumentasi perubahan mencatat apa yang diubah, alasan, dan hasil uji sebagai bukti kerja PKL."
+    },
+    {
+      "id": "pilihan-stack",
+      "heading": "Apa yang harus dikonfirmasi terkait pilihan stack bersama mentor PKL?",
+      "paragraphs": [
+        "Pilihan stack bersama mentor PKL adalah kesepakatan perangkat dan teknologi yang dipakai selama penempatan, misalnya WordPress, Astro, JavaScript, dan GitHub, sesuai proyek yang sedang berjalan.",
+        "Halaman program RPL mencantumkan perangkat seperti HTML5 dan CSS3, Astro, WordPress, JavaScript, Git dan GitHub, Chrome DevTools, serta PageSpeed Insights. Daftar ini bukan janji bahwa setiap peserta memakai semua perangkat. Penggunaan aktual mengikuti proyek yang tersedia pada periode PKL.",
+        "Konfirmasikan tiga hal: perangkat utama yang akan dipakai, perangkat yang perlu dipelajari sebelum datang, dan target hasil yang realistis. Halaman program menyebut target seperti satu sampai dua halaman landing page atau fitur katalog produk siap pakai."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagaimana menindaklanjuti pilihan stack bersama mentor melalui kanal resmi?",
+          "paragraphs": [
+            "Ajukan pertanyaan stack lewat formulir di halaman <a href=\"https://magang.web.id/daftar/\">pendaftaran PKL</a>, lalu sebutkan jurusan, periode, dan perangkat yang sudah dikuasai. Kamu juga bisa <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">bertanya soal pilihan stack PKL RPL ke admin magang.web.id</a>. Simpan jawaban tertulis untuk dilampirkan ke laporan sekolah."
+          ]
+        },
+        {
+          "heading": "Bukti yang diperiksa sebelum memilih program PKL RPL",
+          "paragraphs": [
+            "Rujuk halaman <a href=\"https://magang.web.id/program/rpl/\">Magang dan PKL RPL di Malang</a> sebagai sumber resmi. Jangan menganggap perangkat, proyek, atau penempatan divisi sudah pasti sebelum ada konfirmasi tertulis dari tim, karena kebutuhan proyek bisa berubah antarperiode."
+          ]
+        }
+      ],
+      "schemaDescription": "Pilihan stack disepakati bersama mentor sesuai proyek yang berjalan, bukan diasumsikan dari daftar perangkat."
+    }
+  ],
+  "faqId": "faq-pkl-wordpress-malang",
+  "faqHeading": "Pertanyaan seputar PKL WordPress Malang dan GitHub",
+  "faqIntro": "Pertanyaan berikut sering muncul dari siswa RPL, PPLG, dan guru pembimbing yang menyiapkan PKL di bidang pengembangan website.",
+  "faqs": [
+    [
+      "Apakah siswa PKL harus sudah mahir WordPress sebelum mendaftar?",
+      "Tidak harus mahir. Halaman program RPL menyarankan siswa menyiapkan dasar HTML dan CSS serta contoh proyek web sekolah untuk diskusi penempatan awal. Pemahaman dasar tentang cara kerja CMS akan membantu, tetapi keterampilan WordPress yang lebih spesifik dipelajari bersama mentor sesuai proyek yang sedang berjalan pada periode PKL."
+    ],
+    [
+      "Apakah peserta PKL RPL pasti memakai GitHub?",
+      "Belum tentu. Git dan GitHub tercantum sebagai salah satu perangkat di program RPL, tetapi penggunaan aktual mengikuti proyek yang tersedia. Tanyakan langsung saat pendaftaran apakah proyek memakai repositori, lalu minta konfirmasi tertulis. Jika memakai GitHub, sepakati cabang kerja dan format pesan commit sejak minggu pertama."
+    ],
+    [
+      "Apa bedanya WordPress dan GitHub dalam PKL pengembangan website?",
+      "WordPress adalah CMS untuk mengelola isi dan halaman website lewat dasbor, sedangkan GitHub adalah layanan penyimpanan repositori Git untuk mencatat riwayat kode. Dalam satu proyek, WordPress dipakai untuk konten dan GitHub untuk kode tema atau situs statis. Siswa perlu tahu bagian mana yang diubah lewat dasbor dan bagian mana lewat kode."
+    ],
+    [
+      "Bagaimana cara memasukkan pekerjaan WordPress dan GitHub ke laporan PKL?",
+      "Gunakan dokumentasi perubahan sebagai bahan utama, misalnya logbook harian, pesan commit, tangkapan layar sebelum dan sesudah, serta tabel skenario uji. Minta izin mentor sebelum menampilkan kode atau data internal. Susun laporan sesuai format sekolah dan tunjukkan bagian yang dinilai pembimbing lapangan sejak awal kegiatan."
+    ],
+    [
+      "Apakah siswa dari luar Malang bisa mengikuti PKL WordPress di Malang?",
+      "Siswa dari luar Malang dapat mengajukan PKL selama sekolah memberi izin dan kuota pada periode tersebut tersedia. Kegiatan berlangsung di kantor Malang, sehingga tempat tinggal dan transportasi perlu diatur bersama sekolah dan orang tua. Kirim pengajuan lewat formulir pendaftaran agar tim dapat memeriksa ketersediaan mentor dan proyek."
+    ]
+  ],
+  "closingSection": {
+    "id": "langkah-berikutnya",
+    "heading": "Langkah berikutnya setelah menilai pilihan stack bersama mentor",
+    "paragraphs": [
+      "Setelah alur CMS, repositori versi, akses akun, dan dokumentasi perubahan jelas, PKL WordPress Malang siap diajukan dengan target yang realistis dan bisa dibuktikan.",
+      "Ajukan kebutuhan spesifikmu: jurusan, periode PKL, perangkat yang sudah dikuasai, dan format laporan sekolah. Pelajari pilihan program untuk alur CMS di halaman <a href=\"https://magang.web.id/program/rpl/\">program PKL RPL</a>, lihat contoh hasil di <a href=\"https://magang.web.id/portofolio/\">portofolio</a>, lalu <a href=\"https://magang.web.id/daftar/\">kirim pengajuan PKL lewat formulir pendaftaran</a> atau <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">diskusikan pilihan stack bersama mentor lewat admin magang.web.id</a>."
+    ],
+    "schemaDescription": "Setelah alur CMS, repositori, akses, dan dokumentasi jelas, ajukan PKL WordPress Malang lewat formulir resmi."
+  },
+  "related": [
+    [
+      "Program PKL RPL",
+      "/program/rpl/"
+    ],
+    [
+      "Portofolio peserta",
+      "/portofolio/"
+    ],
+    [
+      "Daftar magang dan PKL",
+      "/daftar/"
+    ]
+  ],
+  "aboutName": "PKL WordPress Malang",
+  "citations": [
+    "https://magang.web.id/program/rpl/",
+    "https://docs.github.com/en",
+    "https://magang.web.id/portofolio/"
+  ],
+  "itemList": {
+    "name": "Langkah menilai PKL WordPress Malang dan GitHub",
+    "items": [
+      "Pahami alur CMS dari draf sampai terbit",
+      "Periksa repositori versi dan cabang kerja",
+      "Pastikan akses dan izin akun terbatas",
+      "Biasakan dokumentasi perubahan",
+      "Sepakati pilihan stack bersama mentor"
+    ]
+  }
+},
+{
   "slug": "magang-mahasiswa-untuk-konversi-sks",
   "category": "Magang Mahasiswa",
   "title": "Magang Mahasiswa untuk Konversi SKS Tanpa Salah Asumsi Prodi",
