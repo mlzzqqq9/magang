@@ -234,6 +234,218 @@ export interface Article {
 
 export const articles: Article[] = [
 {
+  "slug": "pkl-frontend-developer",
+  "category": "PKL SMK",
+  "title": "PKL Frontend Developer untuk Proyek Website Bisnis di Malang",
+  "metaTitle": "PKL Frontend Developer untuk Proyek Website Bisnis di Malang",
+  "description": "PKL frontend developer di Malang melatih HTML CSS JavaScript, layout responsif, dan uji ponsel. Cek kesiapanmu, lalu ajukan program RPL di sini.",
+  "thumbnail": "/blog/pkl-frontend-developer.webp",
+  "thumbnailAlt": "Pembimbing menunjuk layout website di laptop sementara siswa memeriksa tampilan versi ponsel, ilustrasi PKL frontend developer di Malang",
+  "publishedAt": "22 Desember 2026",
+  "datePublished": "2026-12-22T10:00:00+07:00",
+  "dateModified": "2026-12-22T10:00:00+07:00",
+  "readTime": "7 menit baca",
+  "lead": "PKL frontend developer cocok untuk siswa RPL atau PPLG yang sudah menguasai dasar HTML, CSS, dan JavaScript. Sebelum memilih program di Malang, periksa komponen antarmuka yang akan dikerjakan, sepakati target layout responsif bersama pembimbing, dan pastikan ada kebutuhan uji pada ponsel serta review kode. Di magang.web.id, peserta RPL ditempatkan di Divisi Digital Marketing lini Website untuk merawat halaman katalog souvenir dan merchandise corporate.",
+  "summaryBullets": [
+    "Pastikan dasar HTML, CSS, dan JavaScript sudah cukup untuk membaca dan mengubah halaman sederhana.",
+    "Tanyakan target layout responsif dan ukuran layar yang menjadi acuan pengujian.",
+    "Minta gambaran komponen antarmuka yang akan dikerjakan, misalnya formulir atau grid katalog.",
+    "Sepakati siapa yang melakukan uji pada ponsel dan bagaimana hasilnya dicatat.",
+    "Konfirmasikan alur review kode sebelum perubahan dipakai di halaman yang tayang."
+  ],
+  "sections": [
+    {
+      "id": "html-css-javascript",
+      "heading": "Apa yang perlu diketahui tentang HTML CSS JavaScript untuk PKL frontend developer?",
+      "paragraphs": [
+        "Untuk menilai kesesuaian HTML CSS JavaScript dan layout responsif, periksa komponen antarmuka, sepakati target bersama pembimbing, serta konfirmasikan kebutuhan uji pada ponsel sebelum penempatan.",
+        "HTML, CSS, dan JavaScript adalah tiga kompetensi dasar pekerjaan frontend. Menurut <a href=\"https://developer.mozilla.org/en-US/docs/Learn_web_development\" target=\"_blank\" rel=\"noopener\">MDN Web Docs, Learn web development</a>, HTML menyusun struktur dan makna konten, CSS mengatur tampilan dan tata letak, sedangkan JavaScript menambahkan interaksi seperti validasi formulir atau menu yang bisa dibuka tutup.",
+        "Dalam PKL frontend developer di magang.web.id, ketiga kompetensi itu dipakai untuk merawat website katalog souvenir corporate. Tugas harian di halaman <a href=\"https://magang.web.id/program/rpl/\">program PKL RPL</a> mencakup merancang dan memotong layout landing page, memperbarui halaman katalog dengan struktur semantik yang ramah SEO, serta menguji formulir pemesanan."
+      ],
+      "subSections": [
+        {
+          "heading": "Contoh konkret HTML CSS JavaScript dan batas penerapannya",
+          "paragraphs": [
+            "Contoh HTML: menyusun heading H1 sampai H3 dan daftar spesifikasi paket seminar kit. Contoh CSS: membuat grid produk yang tetap rapi di layar sempit. Contoh JavaScript: menampilkan pesan wajib diisi ketika jumlah order kosong. Batasnya jelas: siswa PKL mengerjakan bagian yang disepakati pembimbing, bukan mengubah seluruh sistem website tanpa persetujuan."
+          ]
+        }
+      ],
+      "image": {
+        "src": "/galeri/pkl-magang-jurusan-rpl-coding-website.webp",
+        "alt": "Peserta PKL frontend developer jurusan RPL sedang coding website di CV. Saudagar Kaya Abadi Malang",
+        "width": 1086,
+        "height": 1448
+      },
+      "schemaDescription": "HTML menyusun struktur, CSS mengatur tampilan, dan JavaScript menambah interaksi; ketiganya dipakai untuk merawat website katalog."
+    },
+    {
+      "id": "layout-responsif",
+      "heading": "Bagaimana memeriksa layout responsif sebelum PKL frontend developer?",
+      "paragraphs": [
+        "Layout responsif adalah tata letak halaman yang menyesuaikan diri dengan lebar layar, sehingga konten tetap terbaca tanpa geser horizontal di ponsel, tablet, maupun desktop.",
+        "Calon peserta perlu tahu ukuran layar yang menjadi acuan pengujian. Pada contoh <a href=\"https://magang.web.id/portofolio/prototipe-form-pendaftaran/\">proyek landing page katalog dan form order</a>, salah satu skenario uji adalah akses layar 375px dengan hasil yang diharapkan grid produk rapi tanpa geser horizontal.",
+        "Sebelum mengajukan PKL, coba buka satu proyek sekolahmu di mode perangkat Chrome DevTools. Catat bagian yang rusak di layar sempit, lalu bawa catatan itu saat diskusi penempatan. Catatan seperti ini menunjukkan cara berpikir frontend yang lebih jelas daripada daftar kemampuan."
+      ],
+      "subSections": [
+        {
+          "heading": "Checklist bukti layout responsif",
+          "paragraphs": [
+            "Siapkan: (1) tangkapan layar versi ponsel dan desktop dari proyek yang sama, (2) daftar ukuran layar yang diuji, (3) catatan elemen yang perlu diperbaiki, seperti gambar melebar atau tombol terlalu kecil, dan (4) tautan repositori atau berkas proyek. Bukti ini membantu pembimbing menilai titik awal kemampuanmu."
+          ]
+        }
+      ],
+      "schemaDescription": "Layout responsif menyesuaikan tata letak dengan lebar layar; buktikan dengan tangkapan layar ponsel dan desktop serta catatan perbaikan."
+    },
+    {
+      "id": "komponen-antarmuka",
+      "heading": "Komponen antarmuka dalam konteks program PKL frontend developer",
+      "paragraphs": [
+        "Komponen antarmuka adalah bagian halaman yang bisa dipakai ulang, seperti header, kartu produk, tombol konsultasi, dan formulir, yang menentukan pengalaman pengunjung website bisnis.",
+        "Komponen antarmuka penting untuk penempatan karena pekerjaan PKL frontend developer di website bisnis jarang dimulai dari halaman kosong. Peserta biasanya memperbarui komponen yang sudah ada, misalnya kartu produk tumbler, tote bag, seminar kit, atau gift box, lalu memastikan perubahan tidak merusak halaman lain.",
+        "Tools yang tercantum di program RPL meliputi HTML5 dan CSS3, Astro, WordPress atau JavaScript, Git dan GitHub, Chrome DevTools, serta PageSpeed Insights. Kenali minimal nama dan fungsi tools tersebut sebelum hari pertama."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagaimana membedakan data aktual dan contoh komponen antarmuka?",
+          "paragraphs": [
+            "Data aktual adalah komponen, tugas, dan tools yang tertulis di halaman program resmi atau disampaikan pembimbing. Contoh dalam artikel ini hanya gambaran cara membaca pekerjaan frontend. Jenis komponen yang benar-benar dikerjakan tetap mengikuti kebutuhan proyek pada periode PKL-mu."
+          ]
+        }
+      ],
+      "schemaDescription": "Komponen antarmuka seperti kartu produk dan formulir menentukan pengalaman pengunjung dan menjadi fokus pekerjaan frontend."
+    },
+    {
+      "id": "uji-pada-ponsel",
+      "heading": "Bagaimana menilai uji pada ponsel dalam PKL frontend developer?",
+      "paragraphs": [
+        "Uji pada ponsel adalah pemeriksaan tampilan dan fungsi halaman di layar ponsel, termasuk formulir, tombol WhatsApp, dan kecepatan muat, sebelum perubahan dianggap selesai.",
+        "Website katalog corporate banyak dibuka calon klien dari ponsel, sehingga uji pada ponsel termasuk tugas harian peserta RPL. Contoh skenario di portofolio magang.web.id meliputi pesan wajib diisi saat jumlah order kosong dan pesan WhatsApp otomatis terisi nama paket ketika tombol minta penawaran diklik.",
+        "Hasil uji sebaiknya ditulis dalam tabel sederhana berisi skenario, hasil yang diharapkan, dan hasil aktual. Format ini mudah diperiksa pembimbing dan bisa dipakai lagi untuk laporan PKL."
+      ],
+      "table": {
+        "headers": [
+          "Skenario uji",
+          "Yang diperiksa"
+        ],
+        "rows": [
+          [
+            "Akses layar ponsel",
+            "Grid dan teks rapi tanpa geser horizontal"
+          ],
+          [
+            "Formulir dikirim kosong",
+            "Pesan wajib diisi muncul"
+          ],
+          [
+            "Tombol konsultasi diklik",
+            "Tautan WhatsApp terbuka dengan pesan yang sesuai"
+          ],
+          [
+            "Halaman dibuka pertama kali",
+            "Kecepatan muat dicek dengan PageSpeed Insights"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Pihak yang bertanggung jawab atas uji pada ponsel",
+          "paragraphs": [
+            "Peserta PKL menjalankan skenario uji dan mencatat hasilnya. Pembimbing lapangan di Divisi Digital Marketing menentukan skenario prioritas dan memeriksa catatan. Guru pembimbing sekolah dapat meminta hasil uji sebagai bukti kegiatan dalam laporan PKL."
+          ]
+        }
+      ],
+      "schemaDescription": "Uji pada ponsel memeriksa tampilan, formulir, tombol WhatsApp, dan kecepatan muat sebelum perubahan dianggap selesai."
+    },
+    {
+      "id": "review-kode",
+      "heading": "Apa yang harus dikonfirmasi terkait review kode PKL frontend developer?",
+      "paragraphs": [
+        "Review kode adalah pemeriksaan perubahan kode oleh pembimbing sebelum dipakai di halaman yang tayang, untuk memastikan kode rapi, tidak merusak fitur lain, dan mudah dirawat.",
+        "Sebelum memilih program, tanyakan bagaimana review kode dilakukan, misalnya lewat Git dan GitHub atau lewat pemeriksaan langsung bersama pembimbing. Review kode membuat peserta belajar dari koreksi nyata, bukan hanya menyelesaikan tugas. Hasil program RPL juga menyebut portofolio kode yang rapi untuk kebutuhan sidang PKL dan melamar kerja."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagaimana menindaklanjuti review kode melalui kanal resmi?",
+          "paragraphs": [
+            "Ajukan pertanyaan tentang review kode saat mengisi formulir di halaman <a href=\"https://magang.web.id/daftar/\">pendaftaran PKL</a>. Kamu juga bisa <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">menanyakan alur review kode PKL RPL kepada admin magang.web.id lewat WhatsApp</a>. Simpan jawaban tertulis agar bisa diteruskan ke guru pembimbing sekolah."
+          ]
+        },
+        {
+          "heading": "Bukti yang diperiksa sebelum menetapkan penempatan",
+          "paragraphs": [
+            "Rujuk halaman <a href=\"https://magang.web.id/program/rpl/\">Magang dan PKL RPL di Malang</a> sebagai sumber resmi untuk tugas, tools, dan hasil program. Jangan menganggap divisi, jadwal, atau jenis proyek sudah pasti sebelum ada konfirmasi tertulis dari magang.web.id dan sekolah."
+          ]
+        }
+      ],
+      "schemaDescription": "Review kode memeriksa perubahan sebelum tayang; konfirmasikan alurnya melalui formulir pendaftaran atau WhatsApp resmi."
+    }
+  ],
+  "faqId": "faq-pkl-frontend-developer",
+  "faqHeading": "Pertanyaan seputar PKL frontend developer di Malang",
+  "faqIntro": "Pertanyaan berikut sering muncul dari siswa RPL, PPLG, dan guru pembimbing yang menilai kesiapan PKL di bidang frontend.",
+  "faqs": [
+    [
+      "Apakah PKL frontend developer wajib sudah mahir JavaScript?",
+      "Tidak harus mahir. Peserta PKL frontend developer sebaiknya sudah memahami dasar HTML dan CSS, lalu bisa membaca JavaScript sederhana seperti validasi formulir. Kemampuan JavaScript akan berkembang lewat tugas nyata dan review kode. Bawa contoh proyek sekolah agar pembimbing dapat menilai titik awal kemampuanmu secara jujur."
+    ],
+    [
+      "Apa saja tugas harian PKL frontend developer di magang.web.id?",
+      "Tugas harian peserta RPL mencakup merancang dan memotong layout landing page, memperbarui halaman katalog produk dengan struktur semantik ramah SEO, menguji formulir pemesanan serta tombol WhatsApp di ponsel, dan mengaudit kecepatan halaman. Rincian tugas pada setiap periode tetap menyesuaikan kebutuhan proyek Divisi Digital Marketing saat itu."
+    ],
+    [
+      "Tools apa yang perlu dikenal sebelum PKL frontend developer?",
+      "Program RPL di magang.web.id mencantumkan HTML5 dan CSS3, Astro, WordPress atau JavaScript, Git dan GitHub, Chrome DevTools, serta PageSpeed Insights. Siswa tidak harus menguasai semuanya sebelum mulai. Namun, mengenal fungsi dasar setiap tools membuat diskusi penempatan dan minggu pertama PKL berjalan lebih lancar."
+    ],
+    [
+      "Bagaimana cara membuktikan kemampuan layout responsif saat mendaftar?",
+      "Siapkan tangkapan layar satu proyek dalam versi ponsel dan desktop, daftar ukuran layar yang sudah diuji, serta catatan bagian yang masih perlu diperbaiki. Sertakan tautan repositori bila ada. Bukti tersebut lebih mudah dinilai pembimbing dibanding pernyataan umum bahwa siswa sudah bisa membuat website responsif."
+    ],
+    [
+      "Apakah hasil PKL frontend developer bisa dipakai untuk portofolio?",
+      "Bisa, selama penggunaannya disepakati dengan pembimbing. Hasil yang tercantum di program RPL meliputi halaman landing page atau fitur katalog siap pakai, laporan pengujian responsivitas dan performa, serta portofolio kode yang rapi. Tanyakan bagian mana yang boleh ditampilkan publik sebelum memasukkannya ke portofolio pribadi atau laporan sekolah."
+    ]
+  ],
+  "closingSection": {
+    "id": "langkah-berikutnya",
+    "heading": "Langkah berikutnya setelah menilai review kode",
+    "paragraphs": [
+      "Setelah dasar HTML CSS JavaScript, layout responsif, komponen antarmuka, uji pada ponsel, dan review kode jelas, PKL frontend developer siap diajukan sesuai kebutuhan sekolahmu.",
+      "Ajukan kebutuhan spesifik: jurusan, periode PKL, jumlah siswa, dan target kompetensi dari sekolah. <a href=\"https://magang.web.id/program/rpl/\">Pelajari pilihan program PKL RPL untuk HTML CSS JavaScript</a>, bandingkan dengan <a href=\"https://magang.web.id/program/\">program magang lainnya</a>, lalu <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">diskusikan review kode dan penempatan dengan admin magang.web.id</a>."
+    ],
+    "schemaDescription": "Setelah kompetensi dan alur review kode jelas, ajukan PKL frontend developer lewat halaman program RPL atau WhatsApp resmi."
+  },
+  "related": [
+    [
+      "Magang dan PKL RPL di Malang",
+      "/program/rpl/"
+    ],
+    [
+      "Portofolio landing page katalog dan form order",
+      "/portofolio/prototipe-form-pendaftaran/"
+    ],
+    [
+      "Pilihan program magang",
+      "/program/"
+    ]
+  ],
+  "aboutName": "PKL frontend developer",
+  "citations": [
+    "https://magang.web.id/program/rpl/",
+    "https://magang.web.id/portofolio/prototipe-form-pendaftaran/",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+  ],
+  "itemList": {
+    "name": "Langkah menilai PKL frontend developer",
+    "items": [
+      "Periksa dasar HTML CSS JavaScript",
+      "Uji layout responsif proyek sekolah",
+      "Kenali komponen antarmuka yang dikerjakan",
+      "Sepakati uji pada ponsel",
+      "Konfirmasikan alur review kode"
+    ]
+  }
+},
+{
   "slug": "pkl-wordpress-malang",
   "category": "Panduan PKL",
   "title": "PKL WordPress Malang dan GitHub untuk Website Siswa RPL PPLG",
