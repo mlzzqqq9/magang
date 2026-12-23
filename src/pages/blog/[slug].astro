@@ -27,9 +27,33 @@ const shareUrl = 'https://magang.web.id' + path;
 const waShare =
   'https://wa.me/?text=' + encodeURIComponent(`${article.title} — ${shareUrl}`);
 
-// Pick 3 related articles (other articles from the catalog)
-const otherArticles = articles.filter((a) => a.slug !== article.slug).slice(0, 3);
-const sidebarArticles = articles.filter((a) => a.slug !== article.slug).slice(0, 4);
+// Pick related articles: prioritas kategori sama, lalu rotasi deterministik per-slug
+// supaya link internal tersebar ke semua artikel (bukan selalu 3-4 artikel terbaru saja).
+function hashSlug(s: string): number {
+  let h = 0;
+  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
+  return h;
+}
+function rotate<T>(list: T[], seed: number, count: number): T[] {
+  if (list.length === 0) return [];
+  const offset = seed % list.length;
+  return [...list.slice(offset), ...list.slice(0, offset)].slice(0, count);
+}
+const seed = hashSlug(article.slug);
+const others = articles.filter((a) => a.slug !== article.slug);
+const sameCategory = others.filter((a) => a.category === article.category);
+const diffCategory = others.filter((a) => a.category !== article.category);
+
+function pickRelated(count: number, seedOffset: number) {
+  const primary = rotate(sameCategory, seed + seedOffset, count);
+  const seen = new Set(primary.map((a) => a.slug));
+  const fillerPool = diffCategory.filter((a) => !seen.has(a.slug));
+  const filler = rotate(fillerPool, seed + seedOffset + 5, count - primary.length);
+  return [...primary, ...filler];
+}
+
+const otherArticles = pickRelated(3, 1);
+const sidebarArticles = pickRelated(4, 11);
 
 const faqAnchorId = article.faqId || 'faq-artikel';
 const faqTitle = article.faqHeading || 'Pertanyaan yang Sering Diajukan';
