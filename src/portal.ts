@@ -234,6 +234,239 @@ export interface Article {
 
 export const articles: Article[] = [
 {
+  "slug": "pkl-pengujian-website",
+  "category": "PKL SMK",
+  "title": "PKL Pengujian Website dan Optimasi Performa untuk Siswa RPL",
+  "metaTitle": "PKL Pengujian Website dan Optimasi Performa untuk Siswa RPL",
+  "description": "PKL pengujian website melatih siswa RPL menulis skenario uji, melacak bug form, dan membaca Core Web Vitals. Cek kesiapanmu lalu ajukan program.",
+  "thumbnail": "/blog/pkl-pengujian-website.webp",
+  "thumbnailAlt": "Siswa menguji form di ponsel dan laptop didampingi pembimbing, ilustrasi PKL pengujian website untuk siswa RPL",
+  "publishedAt": "23 Desember 2026",
+  "datePublished": "2026-12-23T10:00:00+07:00",
+  "dateModified": "2026-12-23T10:00:00+07:00",
+  "readTime": "8 menit baca",
+  "lead": "PKL pengujian website layak dipilih jika programnya punya halaman nyata untuk diuji, skenario pengujian yang tertulis, dan pembimbing yang memeriksa laporan perbaikan. Di magang.web.id, peserta RPL menguji formulir pemesanan, tombol WhatsApp, dan tampilan responsif, lalu mengaudit kecepatan halaman katalog souvenir corporate.",
+  "summaryBullets": [
+    "Minta contoh skenario pengujian: langkah, data masukan, dan hasil yang diharapkan.",
+    "Latih cara melaporkan bug form dengan langkah ulang dan tangkapan layar.",
+    "Kenali tiga metrik Core Web Vitals, yaitu LCP, INP, dan CLS.",
+    "Sepakati siapa yang boleh mengganti gambar hasil kompresi di halaman tayang.",
+    "Pastikan laporan perbaikan boleh dipakai untuk laporan PKL dari sekolah."
+  ],
+  "sections": [
+    {
+      "id": "skenario-pengujian",
+      "heading": "Apa yang perlu diketahui tentang skenario pengujian saat PKL pengujian website?",
+      "paragraphs": [
+        "Untuk menilai kesesuaian skenario pengujian dan bug form, periksa Core Web Vitals, sepakati target bersama pembimbing, serta konfirmasikan kebutuhan kompresi aset sebelum penempatan.",
+        "Skenario pengujian adalah catatan berisi langkah yang dilakukan penguji, data yang dimasukkan, dan hasil yang seharusnya muncul. Dengan catatan ini, dua orang yang menguji halaman yang sama akan memeriksa hal yang sama pula.",
+        "Skenario yang baik menguji satu hal saja. “Cek form” terlalu luas. “Kirim form dengan kolom jumlah order kosong” langsung memberi tahu apa yang harus dilakukan dan kapan hasilnya dianggap gagal."
+      ],
+      "table": {
+        "headers": [
+          "Skenario",
+          "Langkah uji",
+          "Hasil yang diharapkan"
+        ],
+        "rows": [
+          [
+            "Jumlah order kosong",
+            "Isi semua kolom kecuali jumlah order, lalu kirim",
+            "Pesan wajib diisi muncul"
+          ],
+          [
+            "Tombol minta penawaran",
+            "Klik tombol dari halaman paket",
+            "Pesan WhatsApp terisi nama paket"
+          ],
+          [
+            "Layar ponsel 375px",
+            "Buka halaman lewat mode perangkat Chrome DevTools",
+            "Grid produk rapi tanpa geser horizontal"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Contoh konkret skenario pengujian dan batas penerapannya",
+          "paragraphs": [
+            "Hasil yang diharapkan pada tabel di atas diambil dari contoh proyek <a href=\"https://magang.web.id/portofolio/prototipe-form-pendaftaran/\">landing page katalog dan form order</a> di portofolio magang.web.id. Kolom langkah uji ditambahkan sebagai ilustrasi cara menuliskannya.",
+            "Batasnya perlu jelas. Siswa menguji halaman yang ditunjuk pembimbing dan memakai data contoh, bukan data klien. Uji beban atau uji keamanan pada website yang sedang tayang tidak boleh dilakukan tanpa izin tertulis."
+          ]
+        }
+      ],
+      "schemaDescription": "Skenario pengujian memuat langkah, data masukan, dan hasil yang diharapkan untuk satu kondisi pada halaman website."
+    },
+    {
+      "id": "bug-form",
+      "heading": "Bagaimana memeriksa bug form?",
+      "paragraphs": [
+        "Bug form diperiksa dengan mengirim formulir dalam kondisi normal, kosong, dan salah format, lalu mencatat perbedaan antara hasil yang muncul dan hasil yang diharapkan.",
+        "Mulailah dari kondisi normal. Kalau pengiriman dengan data lengkap saja gagal, kondisi lain belum perlu diuji. Setelah itu, kosongkan kolom wajib satu per satu, masukkan huruf pada kolom angka, dan coba nama instansi yang panjang.",
+        "Ulangi pengujian di ponsel. Papan ketik virtual bisa menutupi tombol kirim, dan masalah seperti ini tidak terlihat saat kamu hanya menguji lewat laptop."
+      ],
+      "subSections": [
+        {
+          "heading": "Checklist bukti bug form",
+          "paragraphs": [
+            "Satu laporan bug form sebaiknya memuat: (1) alamat halaman, (2) perangkat dan browser yang dipakai, (3) langkah ulang dari awal, (4) hasil yang diharapkan dan hasil yang muncul, serta (5) tangkapan layar. Tanpa langkah ulang, orang yang memperbaiki harus menebak penyebabnya."
+          ]
+        }
+      ],
+      "tip": "Tulis laporan bug seolah pembacanya belum pernah membuka halaman itu. Kalau temanmu bisa mengulang masalahnya hanya dari catatanmu, laporannya sudah cukup jelas.",
+      "schemaDescription": "Bug form diperiksa lewat pengiriman normal, kosong, dan salah format, lalu dicatat dengan langkah ulang dan tangkapan layar."
+    },
+    {
+      "id": "core-web-vitals",
+      "heading": "Core Web Vitals dalam konteks program",
+      "paragraphs": [
+        "Core Web Vitals adalah tiga metrik Google untuk menilai pengalaman pengguna halaman web, yaitu kecepatan tampil konten utama, respons terhadap interaksi, dan kestabilan tata letak.",
+        "Audit kecepatan halaman termasuk tugas harian yang tercantum di <a href=\"https://magang.web.id/program/rpl/\">program PKL RPL</a>. Ambang “baik” berikut berasal dari dokumentasi <a href=\"https://web.dev/articles/vitals/\" target=\"_blank\" rel=\"noopener\">Web Vitals di web.dev</a>, dinilai pada persentil ke-75 kunjungan dan dipisah antara ponsel dan desktop."
+      ],
+      "table": {
+        "headers": [
+          "Metrik",
+          "Yang diukur",
+          "Ambang baik"
+        ],
+        "rows": [
+          [
+            "LCP (Largest Contentful Paint)",
+            "Waktu tampil konten terbesar di layar",
+            "2,5 detik atau kurang"
+          ],
+          [
+            "INP (Interaction to Next Paint)",
+            "Respons halaman terhadap klik, ketukan, dan ketikan",
+            "200 milidetik atau kurang"
+          ],
+          [
+            "CLS (Cumulative Layout Shift)",
+            "Pergeseran tata letak yang tidak terduga",
+            "0,1 atau kurang"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Bagaimana membedakan data aktual dan contoh Core Web Vitals?",
+          "paragraphs": [
+            "Data lapangan berasal dari kunjungan pengguna sungguhan. Data lab berasal dari simulasi terkendali, misalnya lewat Lighthouse di Chrome DevTools. Angka lab berguna untuk membandingkan sebelum dan sesudah perbaikan, tetapi belum tentu sama dengan pengalaman pengunjung.",
+            "PageSpeed Insights bisa menampilkan keduanya bila data lapangan untuk halaman itu tersedia. Saat menulis laporan, sebutkan jenis datanya, tanggal pengujian, dan perangkat yang disimulasikan. Jangan menyalin skor dari contoh orang lain."
+          ]
+        }
+      ],
+      "schemaDescription": "Core Web Vitals terdiri atas LCP, INP, dan CLS; siswa perlu membedakan data lapangan dan data lab saat melaporkannya."
+    },
+    {
+      "id": "kompresi-aset",
+      "heading": "Bagaimana menilai kompresi aset?",
+      "paragraphs": [
+        "Kompresi aset dinilai dari dua sisi, yaitu ukuran berkas yang mengecil dan tampilan gambar yang tetap layak dilihat pada ukuran tayang di halaman.",
+        "Website katalog memuat banyak foto produk, sehingga gambar menjadi hal pertama yang patut diperiksa. Bandingkan ukuran berkas sebelum dan sesudah kompresi, lalu lihat detail logo dan tulisan kecil pada foto di layar ponsel maupun desktop.",
+        "Periksa juga dimensinya. Foto selebar 3.000 piksel yang tampil pada kotak 400 piksel tetap memboroskan data meskipun sudah dikompresi."
+      ],
+      "subSections": [
+        {
+          "heading": "Pihak yang bertanggung jawab atas kompresi aset",
+          "paragraphs": [
+            "Pembagian yang masuk akal: peserta PKL mendata gambar yang terlalu besar dan menyiapkan versi ringannya, pemilik foto memeriksa kualitas visualnya, dan pembimbing menyetujui penggantian di halaman tayang. Tanyakan pembagian yang berlaku pada periode PKL-mu, lalu simpan berkas asli sebelum mengganti apa pun."
+          ]
+        }
+      ],
+      "schemaDescription": "Kompresi aset dinilai dari ukuran berkas dan mutu tampilan, dengan persetujuan pembimbing sebelum gambar diganti."
+    },
+    {
+      "id": "laporan-perbaikan",
+      "heading": "Apa yang harus dikonfirmasi terkait laporan perbaikan?",
+      "paragraphs": [
+        "Konfirmasikan format laporan perbaikan, orang yang memeriksanya, dan bagian yang boleh dibawa ke sekolah sebelum memilih program PKL pengujian website.",
+        "Laporan perbaikan menghubungkan temuan dengan hasil akhirnya: masalah apa yang ditemukan, perubahan apa yang dilakukan, dan bagaimana hasil uji ulangnya. Uji ulang penting karena perbaikan pada satu bagian bisa memunculkan masalah di bagian lain.",
+        "Laporan pengujian responsivitas dan optimasi performa web tercantum sebagai salah satu hasil program RPL. Tanyakan lebih awal apakah laporan itu bisa disesuaikan dengan format laporan PKL sekolahmu."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagaimana menindaklanjuti laporan perbaikan melalui kanal resmi?",
+          "paragraphs": [
+            "Tulis pertanyaanmu saat mengisi formulir <a href=\"https://magang.web.id/daftar/\">pendaftaran PKL</a>, atau <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">tanyakan format laporan perbaikan kepada admin magang.web.id lewat WhatsApp</a>. Simpan jawabannya agar bisa diteruskan kepada guru pembimbing."
+          ]
+        },
+        {
+          "heading": "Bukti yang diperiksa sebelum menetapkan penempatan",
+          "paragraphs": [
+            "Cocokkan tugas, tools, dan hasil di halaman <a href=\"https://magang.web.id/program/rpl/\">Magang dan PKL RPL di Malang</a> dengan target sekolah. Lihat juga <a href=\"https://magang.web.id/portofolio/\">portofolio proyek</a> dan <a href=\"https://magang.web.id/aktivitas-magang/\">aktivitas magang</a> untuk mendapat gambaran suasana kerjanya. Divisi, jadwal, dan jenis halaman yang diuji baru pasti setelah ada konfirmasi dari magang.web.id dan sekolah."
+          ]
+        }
+      ],
+      "schemaDescription": "Laporan perbaikan memuat temuan, perubahan, dan hasil uji ulang; format dan izin pemakaiannya dikonfirmasi sebelum penempatan."
+    }
+  ],
+  "faqId": "faq-pkl-pengujian-website",
+  "faqHeading": "Pertanyaan seputar PKL pengujian website",
+  "faqIntro": "Jawaban singkat untuk siswa RPL, PPLG, dan guru pembimbing yang sedang menimbang penempatan di bidang pengujian website.",
+  "faqs": [
+    [
+      "Apakah PKL pengujian website harus bisa coding?",
+      "Dasar HTML dan CSS sangat membantu karena kamu akan lebih mudah menemukan elemen yang bermasalah lewat Chrome DevTools. Kemampuan membuat aplikasi dari nol tidak menjadi inti pekerjaan pengujian. Ketelitian mencatat langkah, membandingkan hasil, dan menulis laporan yang bisa diulang orang lain justru lebih sering dipakai sehari-hari."
+    ],
+    [
+      "Apa saja yang diuji peserta PKL RPL di magang.web.id?",
+      "Halaman program RPL mencantumkan pengujian formulir pemesanan, tombol konsultasi WhatsApp, dan tampilan responsif di berbagai ukuran layar ponsel. Peserta juga melakukan audit kecepatan halaman, kompresi aset gambar, serta dokumentasi perbaikan bug. Halaman yang dikerjakan pada setiap periode menyesuaikan kebutuhan Divisi Digital Marketing dan arahan pembimbing."
+    ],
+    [
+      "Tools apa yang dipakai untuk PKL optimasi performa website?",
+      "Dua tools yang tercantum di program RPL adalah Chrome DevTools dan PageSpeed Insights. Chrome DevTools dipakai untuk mensimulasikan layar ponsel dan memeriksa elemen halaman, sedangkan PageSpeed Insights menampilkan hasil audit kecepatan. Keduanya gratis, sehingga kamu bisa berlatih pada website sekolah atau proyek pribadi sebelum PKL dimulai."
+    ],
+    [
+      "Apakah skor PageSpeed 100 menjadi target PKL?",
+      "Jangan menganggap skor tertentu sebagai target sebelum pembimbing menetapkannya. Skor lab dapat berubah antarpengujian, dan halaman katalog dengan banyak foto punya tantangan sendiri. Target yang lebih berguna adalah perbaikan yang bisa dijelaskan, misalnya gambar utama lebih ringan atau tata letak tidak lagi bergeser, disertai bukti sebelum dan sesudahnya."
+    ],
+    [
+      "Apa yang perlu disiapkan sebelum mendaftar PKL pengujian website?",
+      "Siapkan dasar HTML dan CSS, laptop pribadi jika ada, serta tautan repositori atau tangkapan layar proyek web sekolah. Tambahkan satu contoh laporan bug dari proyekmu sendiri, lengkap dengan langkah ulang dan tangkapan layar. Contoh kecil itu membantu pembimbing melihat cara berpikirmu saat membahas penempatan awal."
+    ]
+  ],
+  "closingSection": {
+    "id": "langkah-berikutnya",
+    "heading": "Langkah berikutnya setelah menilai laporan perbaikan",
+    "paragraphs": [
+      "Pilih PKL pengujian website bila kamu senang mencari penyebab masalah dan sabar mencatat detail. Sebelum mengajukan, uji satu halaman proyek sekolahmu memakai tiga skenario di atas dan simpan hasilnya.",
+      "Setelah itu, <a href=\"https://magang.web.id/program/rpl/\">pelajari program PKL RPL untuk skenario pengujian</a> dan siapkan data jurusan, periode PKL, jumlah siswa, serta target kompetensi. Kamu juga bisa <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">mendiskusikan laporan perbaikan dan penempatan dengan admin magang.web.id</a>."
+    ],
+    "schemaDescription": "Uji satu halaman proyek sekolah, lalu ajukan PKL pengujian website lewat halaman program RPL atau WhatsApp resmi."
+  },
+  "related": [
+    [
+      "Magang dan PKL RPL di Malang",
+      "/program/rpl/"
+    ],
+    [
+      "Portofolio proyek peserta",
+      "/portofolio/"
+    ],
+    [
+      "Aktivitas magang",
+      "/aktivitas-magang/"
+    ]
+  ],
+  "aboutName": "PKL pengujian website",
+  "citations": [
+    "https://magang.web.id/program/rpl/",
+    "https://magang.web.id/portofolio/prototipe-form-pendaftaran/",
+    "https://web.dev/articles/vitals/"
+  ],
+  "itemList": {
+    "name": "Langkah menilai PKL pengujian website",
+    "items": [
+      "Baca contoh skenario pengujian",
+      "Latih laporan bug form",
+      "Pahami Core Web Vitals",
+      "Sepakati tanggung jawab kompresi aset",
+      "Konfirmasikan format laporan perbaikan"
+    ]
+  }
+},
+{
   "slug": "pkl-pengembangan-landing-page",
   "category": "PKL SMK",
   "title": "PKL Pengembangan Landing Page dan Katalog Website Perusahaan",
