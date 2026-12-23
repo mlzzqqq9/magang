@@ -2846,23 +2846,23 @@ export const articles: Article[] = [
     faqs: [
       [
         'Perusahaan apa saja yang menerima PKL SMK di Malang?',
-        'Perusahaan yang menerima PKL SMK di Malang meliputi bidang pengembangan web, desain, pemasaran digital, jaringan, dan administrasi. Salah satu contohnya CV. Saudagar Kaya Abadi di Cemorokandang. Periksa kuota dan periode melalui kanal resmi tiap perusahaan.',
+        'Perusahaan yang menerima PKL SMK di Malang tersebar di lima bidang kerja: pengembangan website dan SEO, desain dan foto produk, pemasaran digital, jaringan dan dukungan IT, serta administrasi operasional sesuai jurusan RPL, DKV, BDP, TKJ, dan Perkantoran. Salah satu contohnya CV. Saudagar Kaya Abadi di Cemorokandang. Periksa kuota dan periode melalui kanal resmi tiap perusahaan.',
       ],
       [
         'Kapan siswa SMK sebaiknya mulai mencari tempat PKL?',
-        'Siswa sebaiknya mulai mencari tempat PKL setelah sekolah mengumumkan periode pelaksanaan dan tenggat surat balasan. Dengan begitu, siswa bisa menanyakan kuota untuk tanggal yang tepat dan masih punya waktu menyiapkan pilihan cadangan.',
+        'Siswa sebaiknya mulai mencari tempat PKL segera setelah sekolah mengumumkan periode pelaksanaan dan tenggat surat balasan. Catat tanggal mulai, tanggal selesai, dan tenggat tersebut sebagai acuan utama. Dengan waktu yang cukup, siswa bisa mengecek kanal resmi perusahaan, menanyakan kuota untuk tanggal yang tepat, dan tetap punya waktu menyiapkan dua atau tiga pilihan cadangan jika tempat pertama belum merespons.',
       ],
       [
         'Apakah PKL bisa diajukan secara berkelompok?',
-        'PKL dapat diajukan berkelompok bila perusahaan memiliki kapasitas. Sebutkan jumlah siswa dan jurusan masing-masing pada pesan pertama agar perusahaan dapat menilai pembagian divisi sebelum menyetujui periode.',
+        'PKL dapat diajukan secara berkelompok bila perusahaan memiliki kapasitas dan bidang yang cukup untuk menampung beberapa peserta sekaligus. Sebutkan jumlah siswa, jurusan masing-masing, dan bidang kerja yang diminati pada pesan pertama ke kanal resmi perusahaan, agar tim di sana bisa menilai pembagian divisi sebelum menyetujui periode penempatan kelompok.',
       ],
       [
         'Dokumen apa yang biasanya diminta perusahaan?',
-        'Perusahaan biasanya meminta surat pengantar dari sekolah, data siswa, dan periode PKL. Beberapa perusahaan juga meminta contoh karya untuk bidang desain atau web. Konfirmasikan daftar dokumen final kepada perusahaan sebelum mengirim berkas.',
+        'Perusahaan biasanya meminta surat pengantar resmi dari sekolah, data lengkap siswa seperti nama dan jurusan, serta periode PKL yang sudah disetujui. Untuk bidang desain, foto produk, atau pengembangan web, beberapa perusahaan juga meminta contoh karya atau portofolio sederhana sebagai bahan penilaian awal. Konfirmasikan daftar dokumen final langsung ke perusahaan sebelum mengirim berkas lengkap.',
       ],
       [
         'Bagaimana jika perusahaan pilihan belum menjawab?',
-        'Jika perusahaan belum menjawab, kirim satu pengingat melalui kanal resmi dan siapkan dua pilihan cadangan dengan bidang serupa. Informasikan perkembangan ini kepada guru pembimbing agar tenggat sekolah tetap terpenuhi.',
+        'Jika perusahaan pilihan belum menjawab dalam beberapa hari kerja, kirim satu pengingat sopan melalui kanal resmi yang sama, bukan grup pihak ketiga. Sambil menunggu, siapkan dua pilihan cadangan dengan bidang kerja serupa sesuai tabel di atas. Informasikan perkembangan ini kepada guru pembimbing agar tenggat surat balasan sekolah tetap terpenuhi.',
       ],
     ],
     closingSection: {
