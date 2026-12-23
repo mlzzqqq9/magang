@@ -234,6 +234,238 @@ export interface Article {
 
 export const articles: Article[] = [
 {
+  "slug": "pkl-pengembangan-landing-page",
+  "category": "PKL SMK",
+  "title": "PKL Pengembangan Landing Page dan Katalog Website Perusahaan",
+  "metaTitle": "PKL Pengembangan Landing Page dan Katalog Website Perusahaan",
+  "description": "PKL pengembangan landing page melatih siswa RPL menyusun brief katalog, struktur produk, dan CTA formulir. Cek programnya, lalu ajukan sekarang.",
+  "thumbnail": "/blog/pkl-pengembangan-landing-page.webp",
+  "thumbnailAlt": "Mentor dan siswa mencocokkan produk botol dan pouch dengan rancangan halaman katalog di monitor, ilustrasi PKL pengembangan landing page",
+  "publishedAt": "23 Desember 2026",
+  "datePublished": "2026-12-23T10:07:00+07:00",
+  "dateModified": "2026-12-23T10:07:00+07:00",
+  "readTime": "7 menit baca",
+  "lead": "PKL pengembangan landing page cocok untuk siswa RPL atau PPLG yang ingin mengerjakan halaman untuk kebutuhan bisnis nyata. Nilai programnya dari brief katalog: siapa pembaca halaman, produk apa yang ditampilkan, dan tindakan apa yang diharapkan. Setelah itu, periksa struktur produk, CTA formulir, cara uji responsivitas, dan aturan serah terima aset bersama pembimbing sebelum memilih program di Malang.",
+  "summaryBullets": [
+    "Minta gambaran brief katalog: tujuan halaman, calon pembaca, dan daftar produk.",
+    "Bedakan landing page yang fokus pada satu penawaran dengan katalog yang memuat banyak produk.",
+    "Periksa apakah struktur produk punya kolom data yang sama untuk setiap item.",
+    "Pastikan CTA formulir meminta data yang memang dibutuhkan untuk membuat penawaran.",
+    "Sepakati uji responsivitas dan serah terima aset sebelum hari pertama."
+  ],
+  "sections": [
+    {
+      "id": "brief-katalog",
+      "heading": "Apa yang perlu diketahui tentang brief katalog dalam PKL pengembangan landing page?",
+      "paragraphs": [
+        "Brief katalog adalah ringkasan kebutuhan halaman yang memuat tujuan, calon pembaca, daftar produk, dan tindakan yang diharapkan sebelum peserta PKL mulai merancang tampilan.",
+        "Brief perusahaan biasanya mengarah ke salah satu dari dua keluaran website. Landing page berfokus pada satu penawaran dan satu tindakan utama. Katalog menampilkan banyak produk yang bisa dibandingkan pengunjung. Keduanya memakai kemampuan dasar yang sama, tetapi susunan informasinya berbeda.",
+        "Di magang.web.id, contoh brief bisa dibaca pada <a href=\"https://magang.web.id/portofolio/prototipe-form-pendaftaran/\">proyek landing page katalog seminar kit dan form order</a>. Tim Digital Marketing membutuhkan halaman khusus paket seminar kit agar calon klien dapat melihat pilihan item, memperkirakan jumlah minimum, dan meminta penawaran dari ponsel."
+      ],
+      "table": {
+        "headers": [
+          "Aspek brief",
+          "Landing page",
+          "Katalog"
+        ],
+        "rows": [
+          [
+            "Tujuan",
+            "Mendorong satu tindakan, misalnya meminta penawaran",
+            "Membantu pengunjung membandingkan produk"
+          ],
+          [
+            "Isi utama",
+            "Satu paket atau satu promo",
+            "Banyak produk dalam beberapa kategori"
+          ],
+          [
+            "Data yang disiapkan",
+            "Manfaat, isi paket, dan syarat pemesanan",
+            "Nama, foto, bahan, ukuran, dan jumlah minimum"
+          ],
+          [
+            "Ajakan utama",
+            "Satu CTA yang diulang di titik penting",
+            "CTA pada setiap produk"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Contoh konkret brief katalog dan batas penerapannya",
+          "paragraphs": [
+            "Contoh brief singkat: “Buat halaman paket seminar kit untuk panitia acara kantor. Tampilkan isi paket, jumlah minimum, dan tombol minta penawaran.” Dari kalimat itu kamu sudah tahu pembaca, isi, dan tindakan halaman.",
+            "Batasnya juga perlu jelas. Harga, stok, dan klaim produk harus berasal dari perusahaan. Peserta PKL menyusun dan menampilkan data tersebut, bukan mengisinya dengan perkiraan sendiri."
+          ]
+        }
+      ],
+      "schemaDescription": "Brief katalog memuat tujuan halaman, calon pembaca, daftar produk, dan tindakan yang diharapkan sebelum perancangan dimulai."
+    },
+    {
+      "id": "struktur-produk",
+      "heading": "Bagaimana memeriksa struktur produk sebelum membuat halaman katalog?",
+      "paragraphs": [
+        "Struktur produk diperiksa dengan memastikan setiap item memakai kolom data yang sama, seperti nama, kategori, foto, bahan, ukuran, jumlah minimum, dan pilihan kustomisasi.",
+        "PKL pembuatan website katalog sering terhambat karena data tidak seragam, bukan karena kodenya sulit. Satu tumbler ditulis dengan kapasitas, sementara tumbler lain hanya punya nama. Kartu produk akhirnya tampak timpang dan pengunjung sulit membandingkan.",
+        "Susun data dalam spreadsheet lebih dulu, lalu tandai kolom yang masih kosong. Setelah data lengkap, pindahkan ke heading, daftar spesifikasi, dan kartu produk. Cara ini membuat perubahan data lebih mudah dilacak daripada langsung mengetik di halaman."
+      ],
+      "subSections": [
+        {
+          "heading": "Checklist bukti struktur produk",
+          "paragraphs": [
+            "Siapkan: (1) spreadsheet dengan nama kolom yang konsisten, (2) daftar kategori produk, (3) nama berkas foto yang mengikuti satu pola, (4) catatan data yang belum dikonfirmasi, dan (5) sketsa kartu produk. Lima bukti ini bisa kamu buat dari proyek sekolah untuk bahan diskusi dengan pembimbing."
+          ]
+        }
+      ],
+      "image": {
+        "src": "/galeri/pkl-jurusan-dkv-foto-produk-studio.webp",
+        "alt": "Peserta PKL memotret produk gift box di mini studio sebagai bahan foto halaman katalog",
+        "width": 1600,
+        "height": 914
+      },
+      "schemaDescription": "Struktur produk yang baik memakai kolom data seragam untuk setiap item sehingga kartu katalog mudah dibandingkan."
+    },
+    {
+      "id": "cta-formulir",
+      "heading": "CTA formulir dalam konteks program PKL pengembangan landing page",
+      "paragraphs": [
+        "CTA formulir adalah ajakan yang membawa pengunjung mengisi data kebutuhan, sehingga tim perusahaan dapat menyiapkan penawaran tanpa bertanya ulang tentang informasi dasar.",
+        "CTA formulir PKL penting karena bagian inilah yang menghubungkan tampilan dengan kebutuhan bisnis. Halaman yang rapi belum selesai bila tombolnya tidak jelas atau data pengunjung tidak terkirim. Pada contoh proyek seminar kit, data yang diuji meliputi nama instansi, jumlah order, dan jenis paket.",
+        "Setiap kolom perlu punya alasan. Panduan <a href=\"https://developer.mozilla.org/en-US/docs/Learn_web_development\" target=\"_blank\" rel=\"noopener\">MDN Web Docs, Learn web development</a> bisa dipakai untuk mempelajari label, jenis input, dan validasi formulir HTML. Mulailah dari kolom minimum, lalu tambah hanya jika tim benar-benar memakainya."
+      ],
+      "items": [
+        "Nama instansi: membantu tim mengenali calon klien.",
+        "Jenis paket: menunjukkan produk yang diminati.",
+        "Jumlah order: menjadi dasar penyusunan penawaran.",
+        "Tanggal kebutuhan: contoh kolom tambahan yang perlu disepakati dengan tim."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagaimana membedakan data aktual dan contoh CTA formulir?",
+          "paragraphs": [
+            "Data aktual adalah kolom dan alur yang disetujui pembimbing untuk halaman yang akan tayang. Contoh dalam artikel ini hanya latihan membaca kebutuhan bisnis. Saat menguji formulir, gunakan data rekaan yang jelas tertulis sebagai data uji, bukan nama atau kontak klien."
+          ]
+        }
+      ],
+      "schemaDescription": "CTA formulir mengumpulkan data kebutuhan yang diperlukan tim untuk menyiapkan penawaran kepada calon klien."
+    },
+    {
+      "id": "uji-responsivitas",
+      "heading": "Bagaimana menilai uji responsivitas pada halaman katalog?",
+      "paragraphs": [
+        "Uji responsivitas dinilai dari keterbacaan teks, kerapian grid produk, kemudahan mengisi formulir, dan fungsi tombol saat halaman dibuka pada beberapa lebar layar.",
+        "Uji responsivitas PKL sebaiknya memakai skenario yang sama untuk semua halaman. Contoh proyek di portofolio memakai layar 375px sebagai salah satu acuan, dengan hasil yang diharapkan grid produk rapi tanpa geser horizontal.",
+        "Catat hasil dalam empat kolom: skenario, hasil yang diharapkan, hasil aktual, dan perbaikan. Sertakan tangkapan layar sebelum dan sesudah perbaikan. Catatan ini berguna untuk pembimbing sekaligus bahan laporan PKL."
+      ],
+      "orderedItems": [
+        "Buka halaman di layar ponsel, tablet, dan desktop.",
+        "Periksa nama produk yang panjang dan foto dengan rasio berbeda.",
+        "Kirim formulir kosong, lalu pastikan pesan wajib diisi muncul.",
+        "Klik tombol minta penawaran dan cek nama paket di pesan WhatsApp.",
+        "Ulangi pengujian setelah perbaikan selesai."
+      ],
+      "subSections": [
+        {
+          "heading": "Pihak yang bertanggung jawab atas uji responsivitas",
+          "paragraphs": [
+            "Peserta PKL menjalankan skenario dan mencatat temuan. Pembimbing lapangan menentukan prioritas perbaikan serta menyetujui hasilnya. Bila masalah berasal dari foto atau isi produk, libatkan rekan yang menyiapkan konten. Guru pembimbing dapat memakai catatan uji sebagai bukti kegiatan."
+          ]
+        }
+      ],
+      "schemaDescription": "Uji responsivitas menilai teks, grid produk, formulir, dan tombol pada beberapa lebar layar dengan skenario yang sama."
+    },
+    {
+      "id": "serah-terima-aset",
+      "heading": "Apa yang harus dikonfirmasi terkait serah terima aset?",
+      "paragraphs": [
+        "Serah terima aset perlu mengonfirmasi berkas yang diserahkan, lokasi penyimpanan, pihak penerima, hak akses, dan bagian pekerjaan yang boleh masuk portofolio peserta PKL.",
+        "Aset proyek bukan hanya kode. Foto produk, spreadsheet data, berkas desain, hasil uji, dan catatan perubahan ikut menentukan apakah halaman bisa dirawat setelah masa PKL berakhir.",
+        "Buat satu dokumen serah terima PKL berisi daftar berkas, tautan repositori atau folder, status pekerjaan, dan hal yang belum selesai. Jangan menyimpan kata sandi di dokumen tersebut. Pengalihan akses dilakukan pemilik akun atau pembimbing."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagaimana menindaklanjuti serah terima aset melalui kanal resmi?",
+          "paragraphs": [
+            "Sampaikan pertanyaanmu saat mengisi <a href=\"https://magang.web.id/daftar/\">formulir pendaftaran</a> atau <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">tanyakan aturan serah terima aset kepada admin magang.web.id lewat WhatsApp</a>. Simpan jawaban tertulisnya dan teruskan kepada guru pembimbing."
+          ]
+        },
+        {
+          "heading": "Bukti yang diperiksa sebelum memilih program",
+          "paragraphs": [
+            "Rujuk halaman <a href=\"https://magang.web.id/program/rpl/\">Magang dan PKL RPL di Malang</a> untuk tugas harian, tools, dan hasil program. Halaman itu mencantumkan minimal 1–2 landing page atau fitur katalog siap pakai sebagai hasil. Pembagian proyek, jadwal, dan izin portofolio tetap perlu dikonfirmasi untuk periode PKL-mu."
+          ]
+        }
+      ],
+      "schemaDescription": "Serah terima aset mengonfirmasi berkas, lokasi penyimpanan, penerima, hak akses, dan izin portofolio."
+    }
+  ],
+  "faqId": "faq-pkl-pengembangan-landing-page",
+  "faqHeading": "Pertanyaan seputar PKL pengembangan landing page",
+  "faqIntro": "Jawaban berikut membantu siswa RPL, PPLG, dan guru pembimbing menyiapkan diskusi penempatan.",
+  "faqs": [
+    [
+      "Apa bedanya PKL landing page dan PKL pembuatan website katalog?",
+      "PKL landing page berfokus pada satu penawaran dengan satu tindakan utama, misalnya meminta penawaran. PKL pembuatan website katalog mengelola banyak produk yang perlu dikelompokkan dan dibandingkan. Dasar kemampuannya sama, yaitu HTML, CSS, dan formulir, tetapi katalog menuntut struktur data yang lebih rapi serta konsisten."
+    ],
+    [
+      "Apa yang perlu disiapkan sebelum mendaftar PKL pengembangan landing page?",
+      "Siapkan dasar HTML dan CSS, laptop pribadi jika ada, serta tautan repositori atau tangkapan layar proyek web sekolah. Tambahkan sketsa kartu produk atau contoh spreadsheet katalog bila memungkinkan. Bahan tersebut membantu pembimbing memahami titik awal kemampuanmu dan membahas tugas yang paling sesuai pada awal penempatan."
+    ],
+    [
+      "Siapa yang menentukan isi dan harga produk di halaman katalog?",
+      "Isi dan harga produk ditentukan perusahaan melalui pembimbing atau tim yang bertanggung jawab. Peserta PKL menyusun data tersebut ke dalam halaman, menandai informasi yang belum lengkap, lalu meminta konfirmasi. Jangan mengisi harga, stok, spesifikasi, atau testimoni berdasarkan perkiraan karena halaman itu dapat dibaca calon klien."
+    ],
+    [
+      "Apakah landing page buatan peserta PKL langsung ditayangkan?",
+      "Tidak selalu. Halaman perlu melewati pemeriksaan pembimbing, termasuk kelengkapan data, tampilan ponsel, fungsi formulir, dan persetujuan perusahaan. Sebagian pekerjaan bisa berupa pembaruan fitur, bukan halaman baru. Tanyakan alur persetujuan sejak awal supaya target laporan PKL tidak bergantung hanya pada status tayang sebuah halaman."
+    ],
+    [
+      "Bolehkah hasil katalog PKL dimasukkan ke portofolio pribadi?",
+      "Boleh jika perusahaan memberi izin. Sepakati bagian yang dapat ditampilkan, misalnya tangkapan layar, potongan kode, atau catatan pengujian. Hapus data klien dan informasi internal sebelum membagikannya. Jelaskan juga peranmu secara jujur, terutama ketika halaman dikerjakan bersama mentor, peserta lain, atau tim konten perusahaan."
+    ]
+  ],
+  "closingSection": {
+    "id": "langkah-berikutnya",
+    "heading": "Langkah berikutnya setelah menilai serah terima aset",
+    "paragraphs": [
+      "Bawa brief contoh, struktur produk, rancangan CTA formulir, catatan uji, dan pertanyaan serah terima aset saat membahas PKL pengembangan landing page dengan calon pembimbing.",
+      "Tuliskan jurusan, periode PKL, jumlah siswa, dan target kompetensi dari sekolah. <a href=\"https://magang.web.id/program/rpl/\">Pelajari program PKL RPL untuk proyek landing page dan katalog</a>, lihat <a href=\"https://magang.web.id/portofolio/\">contoh portofolio proyek</a>, lalu <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">diskusikan kebutuhan penempatanmu dengan admin magang.web.id</a>."
+    ],
+    "schemaDescription": "Bawa brief contoh, struktur produk, rancangan formulir, dan pertanyaan serah terima aset saat mengajukan PKL."
+  },
+  "related": [
+    [
+      "Magang dan PKL RPL di Malang",
+      "/program/rpl/"
+    ],
+    [
+      "Landing page katalog dan form order",
+      "/portofolio/prototipe-form-pendaftaran/"
+    ],
+    [
+      "Portofolio proyek magang",
+      "/portofolio/"
+    ]
+  ],
+  "aboutName": "PKL pengembangan landing page",
+  "citations": [
+    "https://magang.web.id/program/rpl/",
+    "https://magang.web.id/portofolio/prototipe-form-pendaftaran/",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+  ],
+  "itemList": {
+    "name": "Langkah menilai PKL pengembangan landing page",
+    "items": [
+      "Baca brief katalog",
+      "Periksa struktur produk",
+      "Tinjau CTA formulir",
+      "Sepakati uji responsivitas",
+      "Konfirmasikan serah terima aset"
+    ]
+  }
+},
+{
   "slug": "pkl-frontend-developer",
   "category": "PKL SMK",
   "title": "PKL Frontend Developer untuk Proyek Website Bisnis di Malang",
