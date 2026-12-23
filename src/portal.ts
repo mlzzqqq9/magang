@@ -2895,9 +2895,10 @@ export const articles: Article[] = [
   {
     slug: 'perusahaan-yang-menerima-magang-mahasiswa-di-malang',
     category: 'Perbandingan',
-    title: 'Perusahaan yang Menerima Magang Mahasiswa di Malang',
+    title: 'Daftar Perusahaan yang Menerima Magang Mahasiswa di Malang',
+    metaTitle: 'Daftar Perusahaan yang Menerima Magang Mahasiswa di Malang',
     description:
-      'Bandingkan perusahaan yang menerima magang mahasiswa di Malang menurut bidang, sumber resmi, dan periode. Cek syarat posisi dan cara daftar sebelum mendaftar.',
+      'Bandingkan perusahaan yang menerima magang mahasiswa di Malang menurut bidang dan sumber resmi. Cek syarat dan cara daftar sebelum mendaftar.',
     thumbnail: '/ruang-magang.webp',
     thumbnailAlt: 'Mahasiswa membandingkan program magang di Malang melalui laman resmi',
     publishedAt: '5 Desember 2026',
@@ -3048,9 +3049,10 @@ export const articles: Article[] = [
   {
     slug: 'cara-mulai-magang-mahasiswa-di-malang',
     category: 'Panduan Langkah',
-    title: 'Cara Mulai Magang bagi Mahasiswa di Malang',
+    title: 'Cara Mulai Magang Mahasiswa di Malang Langkah Demi Langkah',
+    metaTitle: 'Cara Mulai Magang Mahasiswa di Malang Langkah Demi Langkah',
     description:
-      'Pelajari cara mulai magang bagi mahasiswa di Malang, dari cek aturan kampus dan menyiapkan CV hingga mengirim pengajuan. Ikuti langkah sampai hari pertama.',
+      'Pelajari cara mulai magang bagi mahasiswa di Malang, dari cek aturan kampus dan CV hingga kirim pengajuan. Ikuti langkah sampai hari pertama.',
     thumbnail: '/portofolio/mentoring-peserta-pkl-dan-magang.webp',
     thumbnailAlt: 'Mahasiswa menyiapkan CV, jadwal, dan surat pengantar untuk magang',
     publishedAt: '5 Desember 2026',
@@ -3184,9 +3186,10 @@ export const articles: Article[] = [
   {
     slug: 'tempat-magang-di-malang-jurusan-akuntansi',
     category: 'Jurusan Akuntansi',
-    title: 'Tempat Magang di Malang untuk Jurusan Akuntansi',
+    title: 'Tempat Magang di Malang Khusus Jurusan Akuntansi Kampus',
+    metaTitle: 'Tempat Magang di Malang Khusus Jurusan Akuntansi Kampus',
     description:
-      'Cari tempat magang Akuntansi di Malang? Bandingkan program akuntansi, finance, dan pajak lewat sumber resmi. Cek tugas, syarat, serta periode sebelum mendaftar.',
+      'Cari tempat magang Akuntansi di Malang? Bandingkan program akuntansi, finance, dan pajak lewat sumber resmi. Cek tugas dan syaratnya di sini.',
     thumbnail: '/galeri/pkl-jurusan-perkantoran-administrasi-order.webp',
     thumbnailAlt: 'Mahasiswa Akuntansi memeriksa rekap transaksi dengan data simulasi',
     publishedAt: '5 Desember 2026',
