@@ -212,6 +212,19 @@ const current = (path: string) =>
       <p class="plane-status">Mempersiapkan landasan...</p>
     </div>
   </div>
+  <script is:inline>
+    (function () {
+      try {
+        if (sessionStorage.getItem('magang_visited')) {
+          var l = document.getElementById('page-loader');
+          if (l) {
+            l.style.transition = 'none';
+            l.classList.add('is-hidden');
+          }
+        }
+      } catch (e) {}
+    })();
+  </script>
   <a class="skip" href="#main">Lewati ke konten</a>
   <header class="header">
     <div class="wrap header-inner">
@@ -334,37 +347,54 @@ const current = (path: string) =>
 
     const loader = document.querySelector<HTMLElement>('#page-loader');
     if (loader) {
-      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      const statusEl = loader.querySelector<HTMLElement>('.plane-status');
-      let dismissed = false;
-
-      const finishLoader = () => {
-        if (dismissed) return;
-        dismissed = true;
-        if (reduced) {
-          loader.classList.add('is-hidden');
-          loader.setAttribute('aria-hidden', 'true');
-          return;
+      const alreadyVisited = (() => {
+        try {
+          return sessionStorage.getItem('magang_visited') === '1';
+        } catch (e) {
+          return false;
         }
-        if (statusEl) statusEl.textContent = 'Lepas landas...';
-        loader.classList.add('is-takeoff');
-        window.setTimeout(() => {
-          loader.classList.add('is-hidden');
-          loader.setAttribute('aria-hidden', 'true');
-        }, 560);
-      };
+      })();
+      try {
+        sessionStorage.setItem('magang_visited', '1');
+      } catch (e) {}
 
-      if (reduced) {
-        finishLoader();
+      if (loader.classList.contains('is-hidden')) {
+        // Splash sudah disembunyikan lebih awal (kunjungan ulang dalam sesi yang sama).
+        loader.setAttribute('aria-hidden', 'true');
       } else {
-        const minDisplay = new Promise((r) => window.setTimeout(r, 650));
-        const pageLoaded =
-          document.readyState === 'complete'
-            ? Promise.resolve()
-            : new Promise((r) => window.addEventListener('load', r, { once: true }));
-        const maxWait = new Promise((r) => window.setTimeout(r, 1500));
+        const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const statusEl = loader.querySelector<HTMLElement>('.plane-status');
+        let dismissed = false;
 
-        Promise.race([Promise.all([minDisplay, pageLoaded]), maxWait]).then(finishLoader);
+        const finishLoader = () => {
+          if (dismissed) return;
+          dismissed = true;
+          if (reduced) {
+            loader.classList.add('is-hidden');
+            loader.setAttribute('aria-hidden', 'true');
+            return;
+          }
+          if (statusEl) statusEl.textContent = 'Lepas landas...';
+          loader.classList.add('is-takeoff');
+          window.setTimeout(() => {
+            loader.classList.add('is-hidden');
+            loader.setAttribute('aria-hidden', 'true');
+          }, 560);
+        };
+
+        if (reduced || alreadyVisited) {
+          // Kunjungan berikutnya di sesi yang sama: langsung sembunyikan tanpa animasi panjang.
+          finishLoader();
+        } else {
+          const minDisplay = new Promise((r) => window.setTimeout(r, 650));
+          const pageLoaded =
+            document.readyState === 'complete'
+              ? Promise.resolve()
+              : new Promise((r) => window.addEventListener('load', r, { once: true }));
+          const maxWait = new Promise((r) => window.setTimeout(r, 1500));
+
+          Promise.race([Promise.all([minDisplay, pageLoaded]), maxWait]).then(finishLoader);
+        }
       }
     }
   </script>
