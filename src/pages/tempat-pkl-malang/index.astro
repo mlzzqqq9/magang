@@ -1,0 +1,453 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import {
+  ArrowUpRight,
+  ListOrdered,
+  MessageCircle,
+  Plus,
+  MapPin,
+  Calendar,
+  GraduationCap,
+  BriefcaseBusiness,
+  Award,
+  Star,
+  Quote,
+} from 'lucide';
+import {
+  brand,
+  whatsapp,
+  partnerSchools,
+  pklSchoolHighlights,
+  pklCampusMentions,
+  webProjectCaseStudies,
+  galleryPhotos,
+  testimonials,
+} from '../../content';
+import { articles } from '../../portal';
+
+const pageUrl = 'https://magang.web.id/tempat-pkl-malang/';
+const pageTitle = 'Tempat PKL di Malang untuk Siswa SMK | magang.web.id';
+const pageH1 = 'Tempat PKL di Malang untuk Siswa SMK bersama Saka';
+const pageDesc =
+  'Cari tempat PKL di Malang? Lihat sekolah mitra, contoh proyek nyata siswa, testimoni alumni, dan cara mengajukan PKL di CV. Saudagar Kaya Abadi, Cemorokandang.';
+
+const smkPartners = partnerSchools.filter((s) => s.name.startsWith('SMK'));
+const smkAlumniProjects = webProjectCaseStudies.filter((p) => p.school);
+
+const tocItems = [
+  ['sekolah-mitra', 'Sekolah mana saja yang sudah mengirim siswa PKL ke sini?'],
+  ['pilihan-jurusan', 'Jurusan apa saja yang bisa PKL di sini?'],
+  ['proyek-nyata', 'Seperti apa proyek nyata yang pernah dikerjakan siswa PKL?'],
+  ['rekrutmen', 'Benarkah ada siswa PKL yang direkrut sebelum lulus?'],
+  ['galeri-kegiatan', 'Seperti apa dokumentasi kegiatan PKL di sini?'],
+  ['testimoni', 'Apa kata alumni yang pernah PKL di sini?'],
+  ['syarat-dan-periode', 'Apa yang perlu disiapkan sekolah sebelum mengajukan PKL?'],
+  ['cara-daftar', 'Bagaimana cara mengajukan PKL di Saka?'],
+  ['panduan-terkait', 'Bacaan untuk merencanakan PKL'],
+  ['pertanyaan', 'Pertanyaan calon peserta PKL'],
+];
+
+const faqs: [string, string][] = [
+  [
+    'Apakah hanya sekolah yang sudah jadi mitra yang bisa mengajukan PKL di sini?',
+    'Tidak harus. Sekolah-sekolah pada daftar mitra adalah yang sudah rutin mengirim siswa, tapi sekolah baru dari Malang maupun luar kota tetap bisa mengajukan PKL dengan mengirim data jurusan dan jumlah siswa melalui WhatsApp.',
+  ],
+  [
+    'Apakah program PKL di sini berbayar?',
+    'Tidak. Program PKL dan magang di CV. Saudagar Kaya Abadi gratis, tanpa biaya pendaftaran.',
+  ],
+  [
+    'Bisa mengajukan PKL secara berkelompok dari satu sekolah?',
+    'Bisa. Saat mengajukan, sebutkan jumlah siswa dan jurusan masing-masing supaya tim bisa mengecek kuota per divisi sebelum menyepakati jadwal.',
+  ],
+  [
+    'Jurusan apa saja yang bisa PKL di CV. Saudagar Kaya Abadi?',
+    'Tersedia penempatan untuk jurusan RPL, DKV/Multimedia, BDP, TKJ, dan Perkantoran, dengan pembagian ke tiga divisi: Digital Marketing, DKV/Multimedia, dan Produksi. Lihat halaman tiap jurusan untuk detail tugas hariannya.',
+  ],
+  [
+    'Apakah siswa PKL benar-benar dibimbing atau cuma numpang observasi?',
+    'Dibimbing langsung. Peserta mendapat onboarding, mentor praktisi di tiap divisi, kelas skill internal, dan evaluasi mingguan — bukan sekadar duduk mengamati.',
+  ],
+  [
+    'Apakah dapat sertifikat dan bisa dipakai untuk laporan PKL sekolah?',
+    'Dapat. Peserta yang menyelesaikan periode PKL mendapat sertifikat resmi dari CV. Saudagar Kaya Abadi, dan hasil proyeknya bisa dipakai sebagai lampiran laporan PKL sesuai format sekolah masing-masing.',
+  ],
+];
+
+const customGraph = [
+  {
+    '@type': 'WebPage',
+    '@id': `${pageUrl}#webpage`,
+    url: pageUrl,
+    name: pageH1,
+    description: pageDesc,
+    inLanguage: 'id-ID',
+    isPartOf: { '@id': 'https://magang.web.id/#website' },
+    publisher: { '@id': 'https://magang.web.id/#organization' },
+    breadcrumb: { '@id': `${pageUrl}#breadcrumb` },
+    relatedLink: [
+      'https://magang.web.id/daftar/',
+      'https://magang.web.id/',
+      'https://magang.web.id/program/rpl/',
+      'https://magang.web.id/program/dkv/',
+      'https://magang.web.id/program/bdp/',
+      'https://magang.web.id/program/tkj/',
+      'https://magang.web.id/program/perkantoran/',
+      'https://magang.web.id/portofolio/',
+      'https://magang.web.id/tempat-magang-malang/',
+      'https://magang.web.id/blog/perusahaan-yang-menerima-pkl-smk-di-malang/',
+      'https://magang.web.id/blog/pendaftaran-pkl-smk-malang-2027/',
+    ],
+    hasPart: tocItems.map(([id]) => ({ '@id': `${pageUrl}#${id}` })),
+    mainEntity: { '@id': `${pageUrl}#program` },
+  },
+  {
+    '@type': 'BreadcrumbList',
+    '@id': `${pageUrl}#breadcrumb`,
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Beranda', item: 'https://magang.web.id/' },
+      { '@type': 'ListItem', position: 2, name: pageH1, item: pageUrl },
+    ],
+  },
+  {
+    '@type': 'Service',
+    '@id': `${pageUrl}#program`,
+    name: 'Program PKL Siswa SMK CV. Saudagar Kaya Abadi',
+    serviceType: 'Program PKL siswa SMK',
+    provider: { '@id': 'https://magang.web.id/#organization' },
+    areaServed: { '@type': 'City', name: 'Kota Malang' },
+    availableChannel: {
+      '@type': 'ServiceChannel',
+      serviceUrl: 'https://magang.web.id/daftar/',
+      serviceLocation: {
+        '@type': 'Place',
+        name: 'Kantor CV. Saudagar Kaya Abadi',
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: 'Jl. Band. Palmerah, Cemorokandang, Kedungkandang',
+          addressLocality: 'Kota Malang',
+          addressRegion: 'Jawa Timur',
+          postalCode: '65138',
+          addressCountry: 'ID',
+        },
+      },
+    },
+  },
+  {
+    '@type': 'FAQPage',
+    '@id': `${pageUrl}#pertanyaan`,
+    url: `${pageUrl}#pertanyaan`,
+    name: 'Pertanyaan calon peserta PKL',
+    isPartOf: { '@id': `${pageUrl}#webpage` },
+    inLanguage: 'id-ID',
+    mainEntity: faqs.map(([q, a]) => ({
+      '@type': 'Question',
+      name: q,
+      acceptedAnswer: { '@type': 'Answer', text: a },
+    })),
+  },
+];
+
+const relatedArticles = [
+  'perusahaan-yang-menerima-pkl-smk-di-malang',
+  'pendaftaran-pkl-smk-malang-2027',
+  'tempat-pkl-untuk-siswa-kelas-11-smk',
+  'tempat-pkl-sesuai-jurusan-smk',
+]
+  .map((slug) => articles.find((a) => a.slug === slug))
+  .filter(Boolean);
+---
+<Layout
+  title={pageTitle}
+  headline={pageH1}
+  description={pageDesc}
+  ogImage="/galeri/pelepasan-pkl-smk-nu-smkn-11-malang.webp"
+  ogImageAlt="Pelepasan siswa PKL SMK NU Sunan Ampel dan SMKN 11 Malang di CV. Saudagar Kaya Abadi"
+  customGraph={customGraph}
+  crumbs={[[pageH1, '/tempat-pkl-malang/']]}
+>
+  <div class="wrap article-shell">
+    <header class="article-header">
+      <span class="article-cat-pill">PKL SISWA SMK · MALANG</span>
+      <h1>{pageH1}</h1>
+      <p class="article-meta-desc">
+        magang.web.id menyediakan jalur pengajuan PKL bagi siswa SMK di Cemorokandang, Kota Malang. Sudah dipercaya puluhan sekolah, dengan proyek nyata, mentor praktisi, dan sertifikat resmi di akhir periode.
+      </p>
+      <div class="article-meta-row">
+        <span><MapPin size={15} aria-hidden="true" /> Cemorokandang, Kota Malang</span>
+        <span><Calendar size={15} aria-hidden="true" /> Diperbarui 24 Desember 2026</span>
+        <span class="meta-org">{brand.company} · {brand.parentName}</span>
+      </div>
+      <div class="actions pillar-header-actions">
+        <a class="button button-lime" href="/daftar/">Ajukan PKL dan cek kuota jurusan <ArrowUpRight size={19} /></a>
+        <a class="button button-outline" href="#pilihan-jurusan">Lihat pilihan jurusan</a>
+      </div>
+    </header>
+
+    <figure class="article-cover">
+      <img
+        src="/galeri/pelepasan-pkl-smk-nu-smkn-11-malang.webp"
+        alt="Pelepasan siswa PKL SMK NU Sunan Ampel dan SMKN 11 Malang di CV. Saudagar Kaya Abadi"
+        width="1600"
+        height="900"
+        fetchpriority="high"
+      />
+      <figcaption>Pelepasan siswa PKL SMK NU Sunan Ampel Poncokusumo &amp; SMKN 11 Malang — {brand.name}</figcaption>
+    </figure>
+
+    <div class="article-layout article-layout-single">
+      <article class="article-main editorial">
+        <section class="summary-box" aria-label="Ringkasan">
+          <div class="summary-label">RINGKASAN</div>
+          <ul class="summary-list">
+            <li>Sudah dipercaya {smkPartners.length}+ SMK sebagai tempat PKL, termasuk SMKN 11 Malang dan SMK NU Sunan Ampel Poncokusumo yang rutin mengirim siswa.</li>
+            <li>Tersedia 5 jurusan: RPL, DKV/Multimedia, BDP, TKJ, dan Perkantoran, terbagi ke 3 divisi (Digital Marketing, DKV/Multimedia, Produksi).</li>
+            <li>Proyek yang dikerjakan nyata — beberapa website live milik grup usaha pernah digarap langsung oleh siswa PKL.</li>
+            <li>Beberapa alumni PKL berprestasi (Best Magang) pernah direkrut perusahaan sebelum resmi lulus sekolah.</li>
+            <li>Gratis pendaftaran, dibimbing mentor praktisi, dan mendapat sertifikat resmi di akhir periode.</li>
+          </ul>
+        </section>
+
+        <details class="toc-box toc-inline" open>
+          <summary><ListOrdered size={18} aria-hidden="true" /> Daftar Isi</summary>
+          <ol>
+            {tocItems.map(([id, label]) => (
+              <li><a href={'#' + id}>{label}</a></li>
+            ))}
+          </ol>
+        </details>
+
+        <section id="sekolah-mitra" class="article-section">
+          <h2>Sekolah mana saja yang sudah mengirim siswa PKL ke sini?</h2>
+          <p>
+            CV. Saudagar Kaya Abadi sudah menjadi tempat PKL bagi siswa dari puluhan SMK, baik dari Kota Malang maupun luar kota. Berikut beberapa sekolah mitra yang paling sering mengirim siswa:
+          </p>
+          <ul class="article-bullet-list">
+            {smkPartners.map((school) => (
+              <li>
+                <strong>{school.name}</strong>
+                {pklSchoolHighlights[school.short] && <> — {pklSchoolHighlights[school.short]}</>}
+              </li>
+            ))}
+          </ul>
+          <p>
+            Selain SMK, beberapa kampus juga rutin mengirim mahasiswa magang ke Saka, antara lain {pklCampusMentions.join(', ')}. Khusus panduan magang mahasiswa, cek <a href="/tempat-magang-malang/">halaman Tempat Magang Mahasiswa di Malang</a>.
+          </p>
+          <p>
+            Sekolahmu belum ada di daftar? Tidak masalah — sekolah baru tetap bisa mengajukan PKL dengan mengirim data jurusan dan jumlah siswa melalui WhatsApp.
+          </p>
+        </section>
+
+        <section id="pilihan-jurusan" class="article-section">
+          <h2>Jurusan apa saja yang bisa PKL di sini?</h2>
+          <p>Penempatan siswa PKL disesuaikan dengan jurusan dan kompetensi yang sudah dipelajari di sekolah.</p>
+          <div class="article-table-wrap">
+            <table class="article-table">
+              <thead>
+                <tr>
+                  <th>Jurusan SMK</th>
+                  <th>Ditempatkan di divisi</th>
+                  <th>Halaman jurusan</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>RPL / PPLG</td>
+                  <td>Digital Marketing (Website &amp; Web App)</td>
+                  <td><a href="/program/rpl/">RPL</a></td>
+                </tr>
+                <tr>
+                  <td>DKV / Multimedia</td>
+                  <td>DKV/Multimedia (Konten) atau Produksi (teknik grafika)</td>
+                  <td><a href="/program/dkv/">DKV</a></td>
+                </tr>
+                <tr>
+                  <td>BDP / Bisnis Digital</td>
+                  <td>Digital Marketing (SEO &amp; Marketing)</td>
+                  <td><a href="/program/bdp/">BDP</a></td>
+                </tr>
+                <tr>
+                  <td>TKJ / TJKT</td>
+                  <td>Dukungan IT + Digital Marketing</td>
+                  <td><a href="/program/tkj/">TKJ</a></td>
+                </tr>
+                <tr>
+                  <td>Perkantoran / MPLB / OTKP</td>
+                  <td>Produksi &amp; Administrasi Operasional</td>
+                  <td><a href="/program/perkantoran/">Perkantoran</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Jurusan sekolahmu pakai nama lain? Bandingkan kompetensi yang kamu pelajari dengan tugas pada tabel di atas, lalu sebutkan jurusanmu saat mengajukan supaya tim bisa menilai kecocokan penempatan.
+          </p>
+        </section>
+
+        <section id="proyek-nyata" class="article-section">
+          <h2>Seperti apa proyek nyata yang pernah dikerjakan siswa PKL?</h2>
+          <p>
+            Siswa jurusan RPL yang PKL di sini ikut mengerjakan website katalog souvenir & merchandise yang benar-benar live, bukan simulasi. Beberapa di antaranya dikerjakan oleh siswa PKL dari SMKN 11 Malang:
+          </p>
+          <ul class="case-study-grid">
+            {webProjectCaseStudies.map((item) => (
+              <li class="case-study-card">
+                <a href={item.url} target="_blank" rel="noopener nofollow">
+                  {item.image && (
+                    <img src={item.image} alt={'Tangkapan layar website ' + item.domain + ' hasil proyek siswa PKL'} width="300" height="188" loading="lazy" />
+                  )}
+                  <div class="case-study-card-body">
+                    <strong>{item.domain}</strong>
+                    <span>{item.focus}</span>
+                    {item.alumni && (
+                      <span class="case-study-alumni">
+                        Dikerjakan oleh: {item.alumni}{item.school ? ` (${item.school})` : ''}
+                      </span>
+                    )}
+                  </div>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p>Lihat gambaran tugas harian lengkapnya di <a href="/program/rpl/#proyek-nyata">halaman jurusan RPL</a>.</p>
+        </section>
+
+        <section id="rekrutmen" class="article-section">
+          <h2>Benarkah ada siswa PKL yang direkrut sebelum lulus?</h2>
+          <p>
+            Benar. Peserta PKL berprestasi (<strong>Best Magang</strong>) berpeluang langsung ditarik bergabung ke perusahaan bahkan sebelum resmi lulus sekolah. Berikut dokumentasi nyata rekrutmen alumni <strong>SMKN 11 Malang jurusan RPL</strong>.
+          </p>
+          <div class="recruitment-badges">
+            <span><Award size={16} aria-hidden="true" /> Penghargaan Best Magang</span>
+            <span><GraduationCap size={16} aria-hidden="true" /> Alumni SMKN 11 Malang · Jurusan RPL</span>
+            <span><BriefcaseBusiness size={16} aria-hidden="true" /> Ditarik ke Perusahaan Sebelum Lulus</span>
+          </div>
+          <div class="recruitment-video-grid">
+            <figure class="recruitment-video-card">
+              <div class="recruitment-video-wrap">
+                <video controls playsinline preload="metadata">
+                  <source src="/portofolio/rekrutmen-best-magang-smkn-11-malang-rpl-1.mp4" type="video/mp4" />
+                  Browser Anda tidak mendukung pemutaran video HTML5.
+                </video>
+              </div>
+              <figcaption>
+                <span class="teaching-badge">DOKUMENTASI REKRUTMEN</span>
+                <h3>Best Magang SMKN 11 Malang (RPL) — Direkrut Sebelum Lulus</h3>
+                <p>Momen apresiasi dan penarikan peserta PKL berprestasi jurusan Rekayasa Perangkat Lunak asal SMKN 11 Malang untuk langsung berkarier di perusahaan.</p>
+              </figcaption>
+            </figure>
+          </div>
+          <p>Lihat dokumentasi rekrutmen lainnya di <a href="/portofolio/#rekrutmen-best-magang">halaman Portofolio</a>.</p>
+        </section>
+
+        <section id="galeri-kegiatan" class="article-section">
+          <h2>Seperti apa dokumentasi kegiatan PKL di sini?</h2>
+          <p>Mulai dari onboarding, praktik proyek harian, hingga pelepasan dan penyerahan sertifikat — berikut cuplikan kegiatan siswa PKL di CV. Saudagar Kaya Abadi.</p>
+          <div class="aesthetic-collage" style="margin-top: 16px;">
+            {galleryPhotos.map((photo, idx) => (
+              <figure class:list={['collage-card', `collage-${idx + 1}`, `variant-${photo.variant}`]}>
+                <div class="collage-media">
+                  <img src={photo.src} alt={photo.alt} loading="lazy" />
+                  <span class="collage-tag">{photo.tag}</span>
+                </div>
+                <figcaption>{photo.caption}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+
+        <section id="testimoni" class="article-section">
+          <h2>Apa kata alumni yang pernah PKL di sini?</h2>
+          <p>Testimoni asli dari alumni PKL berbagai jurusan dan sekolah yang pernah bergabung.</p>
+          <div class="testi-grid" style="margin-top: 16px;">
+            {testimonials.map((t) => (
+              <article class:list={['testi-card', t.color]}>
+                <div class="testi-top">
+                  <span class="testi-role">{t.role}</span>
+                  <span class="testi-stars" role="img" aria-label="Rating 5 dari 5">
+                    {[0, 1, 2, 3, 4].map(() => <Star size={14} fill="currentColor" aria-hidden="true" />)}
+                  </span>
+                </div>
+                <h3>&ldquo;{t.headline}&rdquo;</h3>
+                <p class="testi-quote">
+                  <Quote size={16} class="testi-quote-icon" aria-hidden="true" />
+                  {t.quote}
+                </p>
+                <footer class="testi-author">
+                  <span class="testi-avatar" aria-hidden="true">{t.initials}</span>
+                  <div>
+                    <strong>{t.name}</strong>
+                    <span>{t.school}</span>
+                  </div>
+                </footer>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section id="syarat-dan-periode" class="article-section">
+          <h2>Apa yang perlu disiapkan sekolah sebelum mengajukan PKL?</h2>
+          <p>Siapkan hal-hal berikut agar proses pengajuan PKL lebih cepat dikonfirmasi tim:</p>
+          <ol class="article-ordered-list">
+            <li>Nama sekolah, jurusan, dan jumlah siswa yang akan diajukan.</li>
+            <li>Rentang tanggal mulai dan selesai PKL sesuai kalender akademik sekolah.</li>
+            <li>Surat pengantar resmi dari sekolah dan format jurnal/penilaian yang dipakai.</li>
+            <li>Kontak guru pembimbing untuk koordinasi selama periode PKL berlangsung.</li>
+          </ol>
+          <p>Untuk siswa dari luar Kota Malang, cek juga <a href="/panduan-peserta-luar-kota/">Panduan Peserta Luar Kota</a> untuk perencanaan perjalanan dan tempat tinggal.</p>
+        </section>
+
+        <section id="cara-daftar" class="article-section">
+          <h2>Bagaimana cara mengajukan PKL di Saka?</h2>
+          <ol class="article-ordered-list">
+            <li>Pilih jurusan yang sesuai, lalu cek gambaran tugas hariannya di halaman jurusan.</li>
+            <li>Isi formulir pendaftaran dengan data sekolah, jurusan, jumlah siswa, dan rencana periode.</li>
+            <li>Tinjau ringkasan pesan lalu kirim melalui WhatsApp untuk mengecek kuota dan jadwal.</li>
+            <li>Konfirmasikan surat pengantar dan dokumen yang diminta ke tim.</li>
+            <li>Koordinasikan jadwal mulai dengan guru pembimbing setelah kuota disetujui.</li>
+          </ol>
+          <div class="actions" style="margin-top: 16px;">
+            <a class="button button-lime" href="/daftar/">Ajukan PKL dan cek kuota <ArrowUpRight size={18} /></a>
+          </div>
+        </section>
+
+        {relatedArticles.length > 0 && (
+          <section id="panduan-terkait" class="article-section">
+            <h2>Bacaan untuk merencanakan PKL</h2>
+            <ul class="article-bullet-list">
+              {relatedArticles.map((a) => (
+                <li><a href={'/blog/' + a.slug + '/'}>{a.title}</a></li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        <section id="pertanyaan" class="article-faq">
+          <h2>Pertanyaan calon peserta PKL</h2>
+          <div class="faq-list">
+            {faqs.map(([q, a]) => (
+              <details>
+                <summary>{q} <Plus size={20} aria-hidden="true" /></summary>
+                <p>{a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+
+        <aside class="article-cta-box">
+          <div>
+            <span class="eyebrow cta-eyebrow">PKL SMK DI SAKA · MALANG</span>
+            <h3>Siap ajukan PKL sekolahmu?</h3>
+            <p>Gratis biaya pendaftaran, dibimbing mentor praktisi, plus kelas skill internal dan sertifikat resmi.</p>
+          </div>
+          <div class="actions" style="margin-top: 16px;">
+            <a class="button button-lime" href="/daftar/">Daftar PKL <ArrowUpRight size={18} /></a>
+            <a class="button cta-outline-light" href={whatsapp('Halo, saya dari sekolah SMK dan ingin menanyakan kuota PKL di CV. Saudagar Kaya Abadi Malang.')} target="_blank" rel="noopener">
+              <MessageCircle size={18} /> Konsultasi WA
+            </a>
+          </div>
+        </aside>
+      </article>
+    </div>
+  </div>
+</Layout>

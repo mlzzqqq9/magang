@@ -1357,6 +1357,9 @@
 .article-layout > * {
   min-width: 0;
 }
+.article-layout-single {
+  grid-template-columns: minmax(0, 1fr);
+}
 .summary-box {
   padding: 20px 22px;
   border-radius: 16px;
