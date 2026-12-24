@@ -2436,12 +2436,10 @@
   }
 }
 
-/* Paragraf pendek di HP: tiap 1-2 kalimat diberi jeda, desktop tetap menyatu */
-@media (max-width: 760px) {
-  .para-chunk {
-    display: block;
-  }
-  .para-chunk + .para-chunk {
-    margin-top: 0.7em;
-  }
+/* Paragraf pendek di semua layar: tiap 1-2 kalimat turun ke baris baru */
+.para-chunk {
+  display: block;
+}
+.para-chunk + .para-chunk {
+  margin-top: 0.7em;
 }

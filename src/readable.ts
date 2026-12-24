@@ -1,5 +1,5 @@
-// Memecah paragraf panjang menjadi potongan pendek (1-2 kalimat) khusus layar HP.
-// Di desktop potongan tampil menyatu seperti paragraf biasa (lihat .para-chunk di portal.css).
+// Memecah paragraf panjang menjadi potongan pendek (1-2 kalimat).
+// Tiap potongan turun ke baris baru di semua ukuran layar (lihat .para-chunk di portal.css).
 const ABBR = /(?:^|[\s(>])(?:CV|PT|UD|Jl|No|Kec|Kab|Kel|Bpk|Dr|Drs|Prof|dll|dsb|dst|dkk|vs|mis|hlm|a\.n|u\.p)\.$/i;
 const MAX_WORDS = 20;
 
