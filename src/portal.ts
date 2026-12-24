@@ -234,6 +234,283 @@ export interface Article {
 
 export const articles: Article[] = [
 {
+  "slug": "tugas-pkl-jurusan-tkj",
+  "category": "PKL SMK",
+  "title": "Tugas PKL Jurusan TKJ dan Persiapan bagi Siswa TJKT Pemula",
+  "metaTitle": "Tugas PKL Jurusan TKJ dan Persiapan bagi Siswa TJKT Pemula",
+  "description": "Tugas PKL jurusan TKJ meliputi merawat komputer, memetakan jaringan, dan backup data. Lihat contoh proyek serta laporannya, lalu daftar PKL.",
+  "thumbnail": "/blog/tugas-pkl-jurusan-tkj.webp",
+  "thumbnailAlt": "Siswa mengerjakan tugas PKL jurusan TKJ dengan menulis dokumentasi di laptop di tempat PKL Malang",
+  "publishedAt": "24 Desember 2026",
+  "datePublished": "2026-12-24T09:15:00+07:00",
+  "dateModified": "2026-12-24T09:15:00+07:00",
+  "readTime": "7 menit baca",
+  "lead": "Tugas PKL jurusan TKJ di perusahaan meliputi perawatan komputer, pemetaan jaringan kantor, dan inventaris perangkat. Hasilnya berupa log, diagram, dan bahan laporan PKL.",
+  "summaryBullets": [
+    "Tugas utama: cek komputer, petakan jaringan, catat perangkat, dan bantu backup.",
+    "Tools: router MikroTik, Windows, Linux dasar, cPanel, DNS, dan Google Sheets.",
+    "Hasil: diagram topologi, daftar inventaris, dan log perawatan.",
+    "Modal awal: catatan praktikum jaringan dan rasa ingin tahu.",
+    "Aturan penting: ubah konfigurasi hanya dengan izin pembimbing."
+  ],
+  "sections": [
+    {
+      "id": "tugas-harian-tkj",
+      "heading": "Apa saja tugas PKL jurusan TKJ sehari-hari?",
+      "paragraphs": [
+        "Tugas PKL jurusan TKJ sehari-hari meliputi mengecek komputer kerja, mendokumentasikan jaringan kantor, mencatat inventaris perangkat, serta membantu backup data dan pengelolaan hosting website.",
+        "Di <a href=\"https://magang.web.id/program/tkj/\">program PKL TKJ magang.web.id</a>, siswa mendukung Divisi Digital Marketing. Siswa juga membantu perangkat studio dan ruang produksi.",
+        "TKJ adalah singkatan Teknik Komputer dan Jaringan. Sekolahmu mungkin memakai nama TJKT, yaitu Teknik Jaringan Komputer dan Telekomunikasi."
+      ],
+      "table": {
+        "headers": [
+          "Tugas",
+          "Yang kamu kerjakan",
+          "Bukti untuk laporan"
+        ],
+        "rows": [
+          [
+            "Perawatan komputer",
+            "Cek penyimpanan, update, dan kondisi fisik",
+            "Log perawatan"
+          ],
+          [
+            "Jaringan kantor",
+            "Catat router, access point, dan alamat IP",
+            "Diagram topologi"
+          ],
+          [
+            "Inventaris perangkat",
+            "Data lokasi, fungsi, dan riwayat perbaikan",
+            "Tabel inventaris"
+          ],
+          [
+            "Backup dan hosting",
+            "Bantu jadwal backup serta cek domain",
+            "Lembar cek backup"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Perawatan komputer, jaringan kantor, dan inventaris perangkat",
+          "paragraphs": [
+            "Perawatan dimulai dari hal sederhana. Kamu mengecek ruang penyimpanan, update sistem, kabel, dan suhu komputer.",
+            "Untuk jaringan, kamu mencatat perangkat yang saling terhubung. Contohnya router, access point, komputer, dan printer label.",
+            "Inventaris adalah daftar perangkat beserta lokasinya. Dari daftar ini, tim tahu komputer mana yang sering bermasalah.",
+            "Misalnya, printer label tidak merespons. Kamu mengecek kabel, koneksi, lalu antrean cetak sebelum melapor.",
+            "Urutan ini hanya contoh. Tugas harianmu mengikuti kebutuhan kantor dan arahan pembimbing."
+          ]
+        }
+      ],
+      "schemaDescription": "Tugas harian PKL TKJ meliputi perawatan komputer, dokumentasi jaringan, inventaris, backup, dan hosting."
+    },
+    {
+      "id": "contoh-proyek-tkj",
+      "heading": "Contoh proyek PKL TKJ di perusahaan",
+      "paragraphs": [
+        "Contoh proyek PKL TKJ adalah memetakan jaringan kantor dan studio, lalu menyusun prosedur backup foto produk serta panduan mengatasi printer label yang terputus.",
+        "Kamu bisa melihat <a href=\"https://magang.web.id/portofolio/topologi-jaringan-lab/\">simulasi dokumentasi jaringan dan backup aset studio</a>. Di sana ada brief, tahapan, dan contoh lembar pemeriksaan."
+      ],
+      "items": [
+        "<strong>Peta jaringan:</strong> menggambar hubungan router, access point, komputer, dan printer.",
+        "<strong>Prosedur backup:</strong> membuat jadwal penyalinan foto produk dan database website.",
+        "<strong>Panduan troubleshooting:</strong> menulis langkah cek saat perangkat gagal terhubung."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagian yang dikerjakan siswa dan akses yang dipegang pembimbing",
+          "paragraphs": [
+            "Tidak semua pekerjaan boleh dilakukan sendiri. Pembagian ini membantu kamu belajar tanpa mengganggu jaringan kantor.",
+            "<strong>Siswa:</strong> mendata perangkat, menggambar topologi, menguji koneksi, dan mencatat hasil.",
+            "<strong>Pembimbing:</strong> memegang password admin, mengubah konfigurasi router, dan mengatur DNS.",
+            "<strong>Bersama:</strong> mencoba perubahan, memeriksa dampaknya, lalu menulis dokumentasi."
+          ]
+        },
+        {
+          "heading": "Data yang harus disamarkan",
+          "paragraphs": [
+            "Jangan memasukkan password, alamat IP publik, atau data pelanggan ke laporan. Ganti dengan contoh yang sudah disetujui pembimbing."
+          ]
+        }
+      ],
+      "schemaDescription": "Proyek PKL TKJ mencakup peta jaringan, prosedur backup, dan panduan troubleshooting dengan akses diawasi pembimbing."
+    },
+    {
+      "id": "tools-pkl-tkj",
+      "heading": "Tools apa saja yang dipakai saat PKL TKJ?",
+      "paragraphs": [
+        "Tools PKL TKJ di magang.web.id meliputi router MikroTik, Windows, Linux dasar, cPanel, DNS, alat diagnosis jaringan, dan Google Sheets untuk mencatat pekerjaan.",
+        "Kamu tidak harus menguasai semuanya sebelum masuk. Pahami dulu fungsi tiap alat dan kapan alat itu dipakai."
+      ],
+      "table": {
+        "headers": [
+          "Tools",
+          "Dipakai untuk"
+        ],
+        "rows": [
+          [
+            "Router MikroTik",
+            "Mengenal pembagian jaringan dan bandwidth"
+          ],
+          [
+            "Windows, Linux dasar",
+            "Merawat komputer dan membaca informasi sistem"
+          ],
+          [
+            "Ping, traceroute",
+            "Mengecek apakah koneksi tersambung"
+          ],
+          [
+            "cPanel, DNS",
+            "Mengenal hosting, domain, dan backup website"
+          ],
+          [
+            "Google Sheets",
+            "Mencatat inventaris serta log perawatan"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Mengenal RouterOS untuk pemula",
+          "paragraphs": [
+            "RouterOS adalah sistem operasi jaringan pada perangkat MikroTik. Fungsinya mencakup routing, firewall, VPN, dan pemantauan jaringan.",
+            "Kamu bisa membaca <a href=\"https://manual.mikrotik.com/docs/introduction\" target=\"_blank\" rel=\"noopener\">pengantar RouterOS dari MikroTik</a>. Catat istilah yang belum kamu pahami, lalu tanyakan kepada guru atau pembimbing."
+          ]
+        }
+      ],
+      "schemaDescription": "Tools PKL TKJ meliputi MikroTik, Windows, Linux dasar, alat diagnosis jaringan, cPanel, DNS, dan Google Sheets."
+    },
+    {
+      "id": "laporan-pkl-tkj",
+      "heading": "Bagaimana mengubah tugas harian menjadi laporan PKL TKJ?",
+      "paragraphs": [
+        "Tugas harian menjadi laporan PKL TKJ dengan memilih satu masalah, mencatat langkah pemeriksaan, menyertakan bukti, lalu menjelaskan hasil dan pelajaran yang kamu dapat.",
+        "Tulis jurnal pada hari yang sama. Catatan kecil lebih mudah dikembangkan daripada mengingat semuanya di akhir PKL."
+      ],
+      "orderedItems": [
+        "Tulis gejala, misalnya printer label tidak terbaca.",
+        "Catat perangkat, waktu, dan kondisi awal.",
+        "Urutkan langkah pengecekan yang kamu lakukan.",
+        "Simpan foto atau tangkapan layar yang diizinkan.",
+        "Jelaskan hasil akhir dan peran pembimbing.",
+        "Tambahkan saran supaya masalah tidak terulang."
+      ],
+      "subSections": [
+        {
+          "heading": "Contoh judul laporan PKL TKJ",
+          "paragraphs": [
+            "Judul yang baik menyebut pekerjaan dan tempatnya. Contohnya, “Dokumentasi Topologi Jaringan Kantor dan Studio Foto Produk”.",
+            "Pilihan lain adalah “Penyusunan Prosedur Backup Aset Digital di Perusahaan Souvenir”.",
+            "Untuk masalah perangkat, coba “Troubleshooting Koneksi Printer Label di Area Pengemasan”."
+          ]
+        },
+        {
+          "heading": "Contoh satu catatan jurnal",
+          "paragraphs": [
+            "“Printer label tidak mencetak. Saya mengecek kabel, koneksi lokal, dan antrean cetak.”",
+            "“Pembimbing menghapus antrean lama. Setelah uji cetak berhasil, saya mencatatnya di log.”",
+            "Catatan itu hanya contoh. Tulis kejadian yang benar-benar kamu alami."
+          ]
+        }
+      ],
+      "schemaDescription": "Laporan PKL TKJ disusun dari gejala masalah, langkah pengecekan, bukti, hasil, dan saran."
+    },
+    {
+      "id": "persiapan-pkl-tkj",
+      "heading": "Apa yang perlu disiapkan siswa TJKT yang baru belajar?",
+      "paragraphs": [
+        "Siswa TJKT yang baru belajar perlu menyiapkan catatan praktikum jaringan, pemahaman dasar komputer, kebiasaan mencatat, dan keberanian bertanya sebelum mengubah pengaturan.",
+        "Daftar ini membantu kesiapanmu. Ini bukan syarat resmi penerimaan peserta PKL."
+      ],
+      "items": [
+        "Bedakan fungsi router, switch, dan access point.",
+        "Pahami alamat IP, gateway, dan DNS secara sederhana.",
+        "Latih perintah ping dan cara membaca hasilnya.",
+        "Coba buat folder dan salin file di Windows serta Linux.",
+        "Bawa format jurnal, target kompetensi, dan periode PKL."
+      ],
+      "subSections": [
+        {
+          "heading": "Latihan singkat sebelum hari pertama",
+          "paragraphs": [
+            "Gambarlah jaringan di rumah atau lab sekolah. Tulis nama perangkat, fungsi, dan jenis koneksinya.",
+            "Setelah itu, minta teman membaca gambarmu. Kalau temanmu bingung, rapikan label dan garisnya."
+          ]
+        }
+      ],
+      "tip": "Belum pernah memegang MikroTik? Katakan dengan jujur saat perkenalan supaya pembimbing bisa memulai dari dasar.",
+      "schemaDescription": "Persiapan PKL TJKT mencakup catatan praktikum, konsep jaringan dasar, latihan ping, dan format jurnal."
+    }
+  ],
+  "faqId": "faq-tugas-pkl-jurusan-tkj",
+  "faqHeading": "FAQ tugas PKL jurusan TKJ",
+  "faqIntro": "Pertanyaan yang sering muncul sebelum siswa TKJ atau TJKT memilih tempat PKL.",
+  "faqs": [
+    [
+      "Apakah siswa TKJ harus bisa MikroTik sebelum PKL?",
+      "Tidak harus mahir. Kamu cukup mengenal konsep dasar seperti router, alamat IP, dan gateway. Sampaikan kemampuanmu saat mulai PKL. Pembimbing bisa menyesuaikan tugas awal, misalnya mendata perangkat atau menggambar topologi. Perubahan pengaturan router tetap dilakukan bersama pembimbing. Bawa catatan praktikum supaya kamu mudah mengingat istilahnya."
+    ],
+    [
+      "Apa beda TKJ dan TJKT saat memilih tempat PKL?",
+      "TKJ berarti Teknik Komputer dan Jaringan. TJKT adalah Teknik Jaringan Komputer dan Telekomunikasi. Keduanya sama-sama mempelajari komputer serta jaringan. Saat memilih tempat PKL, cocokkan tugasnya dengan kompetensi dari sekolah. Program TKJ di magang.web.id terbuka untuk siswa TKJ maupun TJKT. Tunjukkan daftar kompetensi sekolahmu kepada admin."
+    ],
+    [
+      "Apakah tugas PKL TKJ hanya memperbaiki komputer?",
+      "Tidak. Perawatan komputer hanya salah satu bagian. Kamu juga bisa mendata perangkat dan menggambar topologi jaringan. Tugas lain meliputi pengecekan printer label, backup file, serta pengenalan hosting dan domain. Pembagian tugas mengikuti kebutuhan kantor, kemampuanmu, dan arahan pembimbing. Sampaikan bagian yang ingin kamu pelajari."
+    ],
+    [
+      "Bolehkah konfigurasi jaringan kantor ditulis di laporan PKL?",
+      "Boleh jika pembimbing memberi izin dan data sensitif sudah disamarkan. Jangan menampilkan password, alamat IP publik, atau nama pengguna. Pakai contoh alamat dan label umum pada diagram. Mintalah pembimbing memeriksa laporan sebelum kamu mengirimnya ke sekolah atau mengunggahnya ke internet."
+    ],
+    [
+      "Apakah PKL TKJ di magang.web.id dipungut biaya?",
+      "Program ini tidak memungut biaya pendaftaran. Siapkan sendiri biaya pribadi seperti transportasi, makan, dan tempat tinggal. Jam kegiatan umumnya Senin sampai Jumat, pukul 08.00–16.00 WIB. Tanyakan periode yang masih tersedia kepada admin sebelum sekolah membuat surat pengantar. Bicarakan juga rencananya dengan orang tua."
+    ]
+  ],
+  "closingSection": {
+    "id": "daftar-pkl-tkj",
+    "heading": "Cara daftar PKL jurusan TKJ di Malang",
+    "paragraphs": [
+      "Daftar PKL jurusan TKJ di Malang dengan mengecek halaman program, mencocokkan target sekolah, mengisi formulir, lalu menunggu konfirmasi penempatan dari admin magang.web.id.",
+      "Pelajari dulu <a href=\"https://magang.web.id/program/tkj/\">program PKL TKJ di Malang</a>. Bandingkan juga dengan <a href=\"https://magang.web.id/program/\">pilihan program PKL lainnya</a>.",
+      "Kalau sudah cocok, <a href=\"https://magang.web.id/daftar/\">isi formulir pendaftaran PKL</a>. Tulis asal sekolah, jumlah siswa, dan periode PKL.",
+      "Mau membahas tugas awal? <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">Tanya admin tentang PKL TKJ lewat WhatsApp</a>."
+    ],
+    "schemaDescription": "Cek program TKJ, cocokkan target sekolah, isi formulir, lalu tunggu konfirmasi penempatan."
+  },
+  "related": [
+    [
+      "Program PKL TKJ di Malang",
+      "/program/tkj/"
+    ],
+    [
+      "Contoh proyek dokumentasi jaringan",
+      "/portofolio/topologi-jaringan-lab/"
+    ],
+    [
+      "Formulir pendaftaran PKL",
+      "/daftar/"
+    ]
+  ],
+  "aboutName": "Tugas PKL jurusan TKJ",
+  "citations": [
+    "https://magang.web.id/program/tkj/",
+    "https://manual.mikrotik.com/docs/introduction"
+  ],
+  "itemList": {
+    "name": "Tugas PKL jurusan TKJ di perusahaan",
+    "items": [
+      "Merawat komputer kerja",
+      "Mendokumentasikan jaringan kantor",
+      "Menyusun inventaris perangkat",
+      "Membantu backup data",
+      "Mengenal hosting dan domain website"
+    ]
+  }
+},
+{
   "slug": "tugas-pkl-jurusan-dkv",
   "category": "PKL SMK",
   "title": "Tugas PKL Jurusan DKV dari Foto Produk hingga Portofolio",
