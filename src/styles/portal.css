@@ -1240,8 +1240,13 @@
 }
 .article-cover img {
   width: 100%;
-  aspect-ratio: 16 / 8.5;
+  height: auto;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
+}
+.article-section .article-cover img {
+  aspect-ratio: auto;
+  max-height: 560px;
 }
 .article-cover figcaption {
   padding: 10px 16px;
@@ -1692,6 +1697,7 @@
 }
 .program-hero-photo img {
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 10;
   object-fit: cover;
 }
