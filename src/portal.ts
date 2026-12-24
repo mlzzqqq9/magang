@@ -234,6 +234,268 @@ export interface Article {
 
 export const articles: Article[] = [
 {
+  "slug": "tugas-pkl-jurusan-dkv",
+  "category": "PKL SMK",
+  "title": "Tugas PKL Jurusan DKV dari Foto Produk hingga Portofolio",
+  "metaTitle": "Tugas PKL Jurusan DKV dari Foto Produk hingga Portofolio",
+  "description": "Tugas PKL jurusan DKV meliputi foto produk, video pendek, mockup, dan katalog. Lihat contoh proyek dan portofolionya, lalu daftar PKL di Malang.",
+  "thumbnail": "/blog/tugas-pkl-jurusan-dkv.webp",
+  "thumbnailAlt": "Siswi mengerjakan tugas PKL jurusan DKV dengan memotret gift set souvenir di studio foto produk Malang",
+  "publishedAt": "24 Desember 2026",
+  "datePublished": "2026-12-24T08:15:00+07:00",
+  "dateModified": "2026-12-24T08:15:00+07:00",
+  "readTime": "7 menit baca",
+  "lead": "Tugas PKL jurusan DKV di perusahaan meliputi foto produk, video pendek, mockup logo, dan katalog. Di magang.web.id, siswa DKV mengerjakannya untuk produk souvenir corporate. Hasil terbaiknya bisa kamu susun menjadi laporan dan portofolio.",
+  "summaryBullets": [
+    "Tugas utama: foto produk, video pendek, mockup logo, feed, dan katalog PDF.",
+    "Tools: Photoshop, Illustrator, CorelDRAW, Figma, CapCut, Premiere Pro, dan Canva.",
+    "Hasil: kumpulan foto, video pendek, desain mockup, dan katalog promosi.",
+    "Modal awal: 3–5 karya terbaik dari sekolah atau proyek pribadi.",
+    "Kunci portofolio: simpan brief, versi awal, revisi, dan hasil akhir."
+  ],
+  "sections": [
+    {
+      "id": "tugas-harian-dkv",
+      "heading": "Apa saja tugas PKL jurusan DKV sehari-hari?",
+      "paragraphs": [
+        "Tugas PKL jurusan DKV sehari-hari meliputi memotret produk, mengedit video pendek, membuat mockup logo, serta menyusun desain feed, banner, dan katalog penawaran perusahaan.",
+        "Di <a href=\"https://magang.web.id/program/dkv/\">program PKL DKV magang.web.id</a>, siswa masuk Divisi DKV/Multimedia. Tempatnya di CV. Saudagar Kaya Abadi, Cemorokandang, Malang.",
+        "Objek yang kamu garap adalah tumbler, notebook, pouch, dan box kemasan. Program ini juga cocok untuk siswa PKL Multimedia dan Desain Grafis."
+      ],
+      "table": {
+        "headers": [
+          "Tugas",
+          "Yang kamu kerjakan",
+          "Bukti untuk laporan"
+        ],
+        "rows": [
+          [
+            "Foto produk",
+            "Mengatur lighting, komposisi, dan warna",
+            "Foto mentah dan hasil edit"
+          ],
+          [
+            "Video pendek",
+            "Membuat storyboard, merekam, dan mengedit",
+            "Storyboard dan tautan video"
+          ],
+          [
+            "Mockup logo",
+            "Menempatkan logo klien pada gambar produk",
+            "Versi awal dan versi disetujui"
+          ],
+          [
+            "Feed dan katalog",
+            "Menyusun foto, teks, dan warna dengan konsisten",
+            "File PDF atau tangkapan layar"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Foto produk, video pendek, mockup, dan katalog",
+          "paragraphs": [
+            "Empat tugas ini saling terhubung. Foto yang rapi bisa dipakai lagi untuk mockup, feed, dan katalog.",
+            "Misalnya, kamu memotret satu gift set pagi hari. Setelah itu, kamu memilih foto terbaik dan merapikan warnanya.",
+            "Foto tersebut lalu masuk ke halaman katalog. Potongan video saat box dibuka bisa menjadi bahan Reels.",
+            "Urutan ini hanya contoh. Tugas harianmu tetap mengikuti kebutuhan proyek dan arahan pembimbing."
+          ]
+        }
+      ],
+      "schemaDescription": "Tugas harian PKL DKV meliputi foto produk, video pendek, mockup logo, feed, banner, dan katalog penawaran."
+    },
+    {
+      "id": "contoh-proyek-dkv",
+      "heading": "Contoh proyek PKL DKV di perusahaan",
+      "paragraphs": [
+        "Contoh proyek PKL DKV adalah produksi visual satu paket souvenir, mulai dari foto studio, mockup logo instansi, sampai video pendek untuk media sosial perusahaan.",
+        "Kamu bisa membuka <a href=\"https://magang.web.id/portofolio/identitas-visual-acara/\">simulasi proyek foto produk, mockup, dan Reels</a>. Di sana ada brief, tahapan, dan daftar hasilnya.",
+        "Simulasi itu meminta 6 foto produk, 2 variasi mockup, dan 1 video pendek. Videonya berdurasi 30 detik."
+      ],
+      "items": [
+        "<strong>Katalog gift set:</strong> memotret paket souvenir, lalu mengolahnya menjadi katalog siap kirim.",
+        "<strong>Video unboxing:</strong> merekam proses buka box serta detail sablon atau grafir.",
+        "<strong>Mockup logo klien:</strong> menempatkan logo sesuai area cetak pada produk."
+      ],
+      "subSections": [
+        {
+          "heading": "Alur revisi dari brief sampai disetujui",
+          "paragraphs": [
+            "Brief adalah catatan kebutuhan desain. Isinya bisa berupa produk, tujuan, ukuran, warna, dan tenggat.",
+            "Baca brief dulu, lalu tanyakan bagian yang belum jelas. Setelah itu, buat versi awal untuk diperiksa pembimbing.",
+            "Catat setiap masukan dengan singkat. Contohnya, “logo terlalu dekat dengan tepi” lebih berguna daripada “desain diperbaiki”.",
+            "Simpan tiap versi dengan nama berbeda. Kamu jadi mudah menjelaskan perubahan dari draf pertama sampai versi yang disetujui.",
+            "Logo klien tidak boleh diubah sembarangan. Cek bentuk, warna, dan area cetaknya bersama pembimbing atau tim produksi."
+          ]
+        }
+      ],
+      "schemaDescription": "Proyek PKL DKV mencakup katalog gift set, video unboxing, dan mockup logo klien dengan alur revisi."
+    },
+    {
+      "id": "tools-pkl-dkv",
+      "heading": "Tools apa saja yang dipakai saat PKL DKV?",
+      "paragraphs": [
+        "Tools PKL DKV di magang.web.id meliputi Photoshop, Illustrator, CorelDRAW, Figma, CapCut, Premiere Pro, Canva Pro, serta kamera dan lampu studio sesuai tugas peserta.",
+        "Kamu tidak harus menguasai semuanya sebelum masuk. Pilih satu aplikasi desain dan satu aplikasi video untuk dilatih lebih dulu."
+      ],
+      "table": {
+        "headers": [
+          "Tools",
+          "Dipakai untuk"
+        ],
+        "rows": [
+          [
+            "Photoshop",
+            "Mengedit foto dan membuat mockup"
+          ],
+          [
+            "Illustrator, CorelDRAW",
+            "Mengolah logo dan desain siap cetak"
+          ],
+          [
+            "Figma, Canva Pro",
+            "Menyusun feed, banner, dan katalog"
+          ],
+          [
+            "CapCut, Premiere Pro",
+            "Memotong dan merangkai video pendek"
+          ],
+          [
+            "Kamera, lampu studio",
+            "Mengambil foto serta video produk"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Ukuran gambar yang perlu kamu kenali",
+          "paragraphs": [
+            "Setiap media punya rasio gambar sendiri. Contoh proyek magang.web.id memakai 16:9 untuk website, 4:5 untuk feed, dan 9:16 untuk Reels.",
+            "Karena itu, sisakan ruang kosong saat memotret. Satu foto jadi lebih mudah dipotong untuk beberapa kebutuhan."
+          ]
+        }
+      ],
+      "schemaDescription": "Tools PKL DKV meliputi Photoshop, Illustrator, CorelDRAW, Figma, Canva Pro, CapCut, Premiere Pro, kamera, dan lampu studio."
+    },
+    {
+      "id": "laporan-portofolio-dkv",
+      "heading": "Bagaimana mengubah karya PKL menjadi laporan dan portofolio?",
+      "paragraphs": [
+        "Karya PKL menjadi laporan dan portofolio dengan memilih satu proyek utama, lalu menjelaskan brief, peranmu, proses revisi, hasil akhir, dan pelajaran yang didapat.",
+        "Laporan dan portofolio punya fungsi berbeda. Laporan menjelaskan proses kepada sekolah, sedangkan portofolio menunjukkan kemampuanmu kepada orang lain."
+      ],
+      "orderedItems": [
+        "Pilih satu proyek yang paling kamu pahami.",
+        "Tulis brief dengan bahasamu sendiri.",
+        "Tampilkan foto mentah, draf, dan hasil akhir secara berurutan.",
+        "Jelaskan bagian yang kamu kerjakan sendiri.",
+        "Catat satu masukan penting dan perubahan yang kamu buat.",
+        "Minta izin pembimbing sebelum mengunggah karya atau logo klien."
+      ],
+      "subSections": [
+        {
+          "heading": "Contoh judul laporan PKL DKV",
+          "paragraphs": [
+            "Kamu bisa mengembangkan judul “Proses Foto Produk Gift Set untuk Katalog Penawaran Perusahaan”.",
+            "Pilihan lain adalah “Perancangan Mockup Logo pada Souvenir Corporate”. Untuk video, coba “Produksi Video Pendek Unboxing sebagai Media Promosi”.",
+            "Sesuaikan judul dengan pekerjaan yang benar-benar kamu lakukan. Ikuti juga format laporan dari sekolahmu."
+          ]
+        },
+        {
+          "heading": "Susunan portofolio PKL DKV yang mudah dibaca",
+          "paragraphs": [
+            "Mulai dari karya terkuat, bukan karya terlama. Beri keterangan pendek tentang tujuan, peran, dan tools yang dipakai.",
+            "Tiga proyek yang dijelaskan dengan baik lebih mudah dibaca daripada puluhan gambar tanpa konteks. Contoh susunannya ada di <a href=\"https://magang.web.id/portofolio/\">halaman portofolio proyek peserta</a>."
+          ]
+        }
+      ],
+      "schemaDescription": "Laporan dan portofolio PKL DKV disusun dari brief, peran siswa, proses revisi, hasil akhir, dan izin publikasi."
+    },
+    {
+      "id": "persiapan-pkl-dkv",
+      "heading": "Karya apa yang perlu disiapkan sebelum PKL DKV dimulai?",
+      "paragraphs": [
+        "Sebelum PKL DKV dimulai, siapkan 3–5 karya desain, foto, atau video terbaik dari tugas sekolah maupun proyek pribadi untuk ditunjukkan kepada mentor.",
+        "Karyamu tidak harus sempurna. Mentor perlu melihat minat, kemampuan awal, dan caramu menjelaskan pilihan desain."
+      ],
+      "items": [
+        "Satu foto benda dengan cahaya yang jelas dan latar rapi.",
+        "Satu desain feed, poster, atau halaman katalog.",
+        "Satu video pendek yang kamu rekam atau edit sendiri.",
+        "Catatan aplikasi yang sudah bisa dan ingin kamu pelajari.",
+        "Periode PKL, format penilaian, dan surat dari sekolah."
+      ],
+      "tip": "Belum punya karya foto? Coba potret botol minum di dekat jendela, lalu bandingkan hasil dari tiga sudut berbeda.",
+      "schemaDescription": "Persiapan PKL DKV mencakup 3–5 karya terbaik, catatan kemampuan, dan dokumen dari sekolah."
+    }
+  ],
+  "faqId": "faq-tugas-pkl-jurusan-dkv",
+  "faqHeading": "FAQ tugas PKL jurusan DKV",
+  "faqIntro": "Pertanyaan yang sering muncul sebelum siswa DKV atau Multimedia memilih tempat PKL.",
+  "faqs": [
+    [
+      "Apakah siswa PKL DKV harus punya kamera sendiri?",
+      "Memiliki kamera sendiri bukan satu-satunya cara untuk mulai belajar. Kamu bisa melatih komposisi dan cahaya memakai ponsel. Kamera dan pencahayaan studio termasuk materi yang dipelajari dalam program DKV. Tanyakan kepada admin sebelum masuk jika kamu ingin memastikan perangkat apa saja yang perlu dibawa."
+    ],
+    [
+      "Apakah tugas PKL DKV hanya mengedit foto?",
+      "Tidak. Kamu juga bisa merekam produk, mengedit video pendek, dan membuat mockup logo. Tugas lainnya adalah merancang feed, banner website, serta katalog penawaran. Pembagian tugas mengikuti proyek yang sedang berjalan. Sampaikan minatmu sejak awal supaya pembimbing dapat mempertimbangkannya saat menyusun rencana belajar."
+    ],
+    [
+      "Apakah siswa Multimedia bisa ikut program PKL DKV?",
+      "Bisa. Program ini ditujukan untuk siswa SMK atau mahasiswa DKV, Multimedia, dan Desain Grafis. Tugasnya mencakup foto, video, serta desain visual. Beri tahu admin kompetensi yang diminta sekolahmu. Dengan begitu, pembimbing bisa membantu mencocokkan kegiatan harian dengan jurnal dan penilaian PKL."
+    ],
+    [
+      "Bolehkah karya PKL DKV dimasukkan ke portofolio?",
+      "Boleh jika pembimbing sudah memberi izin untuk karya tersebut. Tanyakan bagian mana yang boleh ditampilkan. Logo, harga, dan data klien mungkin perlu ditutup. Tulis juga peranmu dengan jujur jika proyek dikerjakan bersama tim. Simpan draf dan catatan revisi karena keduanya membantu menjelaskan proses berpikirmu."
+    ],
+    [
+      "Apakah PKL DKV di magang.web.id berbayar?",
+      "Program PKL dan magang di magang.web.id tidak memungut biaya pendaftaran. Siapkan sendiri kebutuhan pribadi seperti transportasi, makan, dan tempat tinggal. Bicarakan rencana ini dengan orang tua dan sekolah. Untuk ketentuan serta periode terbaru, tanyakan kepada admin sebelum sekolah menerbitkan surat pengantar."
+    ]
+  ],
+  "closingSection": {
+    "id": "daftar-pkl-dkv",
+    "heading": "Cara daftar PKL jurusan DKV di Malang",
+    "paragraphs": [
+      "Daftar PKL jurusan DKV di Malang dengan mengecek halaman program, menyiapkan contoh karya, mengisi formulir, lalu menunggu konfirmasi penempatan dari admin magang.web.id.",
+      "Buka dulu <a href=\"https://magang.web.id/program/dkv/\">halaman program PKL DKV di Malang</a>. Cocokkan tugas dan tools-nya dengan kebutuhan jurusanmu.",
+      "Kalau sudah cocok, <a href=\"https://magang.web.id/daftar/\">isi formulir pendaftaran PKL</a>. Sebutkan asal sekolah, jumlah siswa, dan periode PKL.",
+      "Masih ragu soal tugasnya? <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">Tanya admin tentang PKL DKV lewat WhatsApp</a>."
+    ],
+    "schemaDescription": "Cek halaman program DKV, siapkan contoh karya, isi formulir, lalu tunggu konfirmasi penempatan."
+  },
+  "related": [
+    [
+      "Program PKL DKV di Malang",
+      "/program/dkv/"
+    ],
+    [
+      "Contoh proyek foto produk dan mockup",
+      "/portofolio/identitas-visual-acara/"
+    ],
+    [
+      "Formulir pendaftaran PKL",
+      "/daftar/"
+    ]
+  ],
+  "aboutName": "Tugas PKL jurusan DKV",
+  "citations": [
+    "https://magang.web.id/program/dkv/",
+    "https://magang.web.id/portofolio/identitas-visual-acara/"
+  ],
+  "itemList": {
+    "name": "Tugas PKL jurusan DKV di perusahaan",
+    "items": [
+      "Memotret produk",
+      "Merekam dan mengedit video pendek",
+      "Membuat mockup logo pada produk",
+      "Merancang feed dan banner",
+      "Menyusun katalog penawaran"
+    ]
+  }
+},
+{
   "slug": "tugas-pkl-jurusan-rpl",
   "category": "PKL SMK",
   "title": "Tugas PKL Jurusan RPL di Perusahaan dan Contoh Proyek Nyata",
