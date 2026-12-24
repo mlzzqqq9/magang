@@ -234,6 +234,241 @@ export interface Article {
 
 export const articles: Article[] = [
 {
+  "slug": "tugas-pkl-jurusan-rpl",
+  "category": "PKL SMK",
+  "title": "Tugas PKL Jurusan RPL di Perusahaan dan Contoh Proyek Nyata",
+  "metaTitle": "Tugas PKL Jurusan RPL di Perusahaan dan Contoh Proyek Nyata",
+  "description": "Tugas PKL jurusan RPL meliputi bikin landing page, update katalog, uji form, dan audit kecepatan web. Lihat contoh proyeknya, lalu daftar PKL.",
+  "thumbnail": "/blog/tugas-pkl-jurusan-rpl.webp",
+  "thumbnailAlt": "Siswa mengerjakan tugas PKL jurusan RPL dengan menulis kode website di laptop di tempat magang Malang",
+  "publishedAt": "24 Desember 2026",
+  "datePublished": "2026-12-24T07:30:00+07:00",
+  "dateModified": "2026-12-24T07:30:00+07:00",
+  "readTime": "7 menit baca",
+  "lead": "Tugas PKL jurusan RPL di perusahaan umumnya berkisar pada website: membuat landing page, memperbarui katalog produk, menguji formulir, memperbaiki tampilan di HP, dan mencatat perbaikan bug. Di magang.web.id, siswa RPL dan PPLG mengerjakannya untuk website souvenir corporate yang benar-benar dipakai, sehingga hasilnya bisa jadi bahan laporan dan portofolio.",
+  "summaryBullets": [
+    "Tugas utama: landing page, katalog produk, uji formulir, dan audit kecepatan halaman.",
+    "Tools: HTML5, CSS3, Astro, WordPress, JavaScript, Git, GitHub, dan Chrome DevTools.",
+    "Hasil: minimal 1–2 landing page atau fitur katalog, laporan pengujian, dan portofolio kode.",
+    "Modal awal: dasar HTML dan CSS serta satu proyek web sekolah untuk ditunjukkan.",
+    "Kunci laporan rapi: catat tugas, simpan tangkapan layar, dan tulis hasilnya setiap hari."
+  ],
+  "sections": [
+    {
+      "id": "tugas-harian-rpl",
+      "heading": "Apa saja tugas PKL jurusan RPL sehari-hari?",
+      "paragraphs": [
+        "Tugas PKL jurusan RPL sehari-hari meliputi membuat layout halaman, memperbarui katalog produk, menguji formulir dan tombol WhatsApp, serta memeriksa kecepatan website bersama pembimbing.",
+        "Siswa RPL di <a href=\"https://magang.web.id/program/rpl/\">program PKL RPL magang.web.id</a> masuk Divisi Digital Marketing bagian website. Produk yang ditampilkan antara lain tumbler, tote bag, seminar kit, dan gift box. Jadi, kode yang kamu tulis punya fungsi jelas: membantu calon pembeli menemukan produk dan meminta penawaran."
+      ],
+      "table": {
+        "headers": [
+          "Tugas",
+          "Yang kamu kerjakan",
+          "Bukti untuk laporan"
+        ],
+        "rows": [
+          [
+            "Landing page",
+            "Menyusun layout penawaran dengan HTML, CSS, dan framework web",
+            "Tangkapan layar versi HP dan desktop"
+          ],
+          [
+            "Katalog produk",
+            "Memperbarui nama, foto, dan spesifikasi dengan heading yang rapi",
+            "Halaman sebelum dan sesudah diperbarui"
+          ],
+          [
+            "Uji formulir",
+            "Mencoba kolom kosong, data salah, dan tombol WhatsApp",
+            "Tabel hasil pengujian"
+          ],
+          [
+            "Audit kecepatan",
+            "Memeriksa skor, mengompres gambar, dan mencatat perbaikan",
+            "Perbandingan hasil PageSpeed Insights"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Gambaran satu hari kerja siswa RPL",
+          "paragraphs": [
+            "Misalnya, pagi hari kamu menerima tugas merapikan halaman seminar kit. Kamu mengecek tampilannya di HP, menemukan foto yang terpotong, lalu memperbaiki CSS. Setelah itu, kamu mengirim hasilnya ke pembimbing dan mencatat perubahan. Urutan ini hanya contoh karena tugas mengikuti kebutuhan proyek.",
+            "Jam operasional umum adalah Senin sampai Jumat pukul 08.00–16.00 WIB. Jadwal peserta tetap dikonfirmasi saat penempatan."
+          ]
+        }
+      ],
+      "schemaDescription": "Tugas harian PKL RPL meliputi landing page, katalog produk, uji formulir, dan audit kecepatan website."
+    },
+    {
+      "id": "contoh-proyek-rpl",
+      "heading": "Contoh proyek PKL RPL di perusahaan",
+      "paragraphs": [
+        "Contoh proyek PKL RPL adalah landing page paket seminar kit, pembaruan halaman produk, dan pengujian formulir penawaran yang terhubung ke WhatsApp perusahaan.",
+        "Salah satu contoh yang bisa kamu lihat adalah <a href=\"https://magang.web.id/portofolio/prototipe-form-pendaftaran/\">landing page katalog seminar kit dan form order</a>. Halaman ini membantu calon klien memilih paket, mengisi jumlah order, dan meminta harga dari HP."
+      ],
+      "items": [
+        "<strong>Landing page:</strong> satu halaman untuk satu penawaran. Baca juga <a href=\"https://magang.web.id/blog/pkl-pengembangan-landing-page/\">cara kerja proyek landing page dan katalog</a>.",
+        "<strong>Optimasi halaman produk:</strong> merapikan heading, meta tag, dan ukuran gambar.",
+        "<strong>Pengujian website:</strong> mencari bug formulir dan tampilan. Contohnya ada di <a href=\"https://magang.web.id/blog/pkl-pengujian-website/\">panduan PKL pengujian website</a>."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagian siswa dan bagian pembimbing",
+          "paragraphs": [
+            "Siswa menulis kode, menguji halaman, dan menjelaskan perubahan yang dibuat. Pembimbing menentukan prioritas, memeriksa hasil, dan memutuskan kapan perubahan ditayangkan. Harga dan data produk juga berasal dari perusahaan. Dengan pembagian ini, kamu bisa belajar dari proyek nyata tanpa menanggung keputusan sendirian."
+          ]
+        }
+      ],
+      "schemaDescription": "Proyek PKL RPL mencakup landing page seminar kit, optimasi halaman produk, dan pengujian formulir penawaran."
+    },
+    {
+      "id": "tools-pkl-rpl",
+      "heading": "Tools apa saja yang dipakai saat PKL RPL?",
+      "paragraphs": [
+        "Tools PKL RPL di magang.web.id meliputi HTML5, CSS3, Astro, WordPress, JavaScript, Git, GitHub, Chrome DevTools, dan PageSpeed Insights sesuai tugas masing-masing peserta.",
+        "Kamu tidak perlu menghafal semuanya sebelum masuk. Kenali dulu fungsi dasarnya, lalu latih tools yang paling dekat dengan tugas pertamamu. Untuk latihan dari dasar, buka <a href=\"https://developer.mozilla.org/en-US/docs/Learn_web_development\" target=\"_blank\" rel=\"noopener\">materi belajar web dari MDN</a>, lalu coba buat satu halaman katalog sederhana."
+      ],
+      "table": {
+        "headers": [
+          "Tools",
+          "Dipakai untuk"
+        ],
+        "rows": [
+          [
+            "HTML5 dan CSS3",
+            "Menyusun isi dan tampilan halaman"
+          ],
+          [
+            "JavaScript",
+            "Menambah interaksi, misalnya validasi formulir"
+          ],
+          [
+            "Astro atau WordPress",
+            "Membangun dan mengelola halaman website"
+          ],
+          [
+            "Git dan GitHub",
+            "Menyimpan riwayat perubahan kode"
+          ],
+          [
+            "Chrome DevTools",
+            "Mengecek tampilan HP dan mencari kesalahan"
+          ],
+          [
+            "PageSpeed Insights",
+            "Memeriksa kecepatan halaman"
+          ]
+        ]
+      },
+      "schemaDescription": "Tools PKL RPL meliputi HTML, CSS, JavaScript, Astro, WordPress, Git, GitHub, DevTools, dan PageSpeed Insights."
+    },
+    {
+      "id": "laporan-pkl-rpl",
+      "heading": "Bagaimana mengubah tugas harian menjadi laporan PKL RPL?",
+      "paragraphs": [
+        "Laporan PKL RPL disusun dari catatan harian yang memuat masalah, langkah pengerjaan, hasil, dan bukti gambar, lalu dikelompokkan menjadi satu proyek utama.",
+        "Pilih satu proyek yang paling kamu pahami. Laporan tentang satu landing page yang dijelaskan lengkap lebih mudah dipertanggungjawabkan saat sidang daripada sepuluh tugas yang hanya disebutkan namanya."
+      ],
+      "orderedItems": [
+        "Tulis masalah awal, misalnya grid produk berantakan di layar HP.",
+        "Simpan tangkapan layar sebelum perbaikan.",
+        "Catat bagian kode yang diubah dan alasannya.",
+        "Uji ulang, lalu simpan hasil sesudah perbaikan.",
+        "Minta izin pembimbing sebelum menampilkan kode atau data perusahaan."
+      ],
+      "subSections": [
+        {
+          "heading": "Contoh judul laporan PKL RPL",
+          "paragraphs": [
+            "Kamu bisa mengembangkan contoh ini: “Pembuatan Landing Page Katalog Seminar Kit Responsif”, “Pengujian Formulir Permintaan Penawaran pada Website Perusahaan”, atau “Optimasi Kecepatan Halaman Produk Berbasis Web”. Sesuaikan judul dengan pekerjaan yang benar-benar kamu lakukan dan format dari sekolah."
+          ]
+        }
+      ],
+      "schemaDescription": "Laporan PKL RPL disusun dari masalah, langkah pengerjaan, hasil, dan bukti gambar pada satu proyek utama."
+    },
+    {
+      "id": "persiapan-pkl-rpl",
+      "heading": "Apa yang perlu disiapkan sebelum PKL RPL dimulai?",
+      "paragraphs": [
+        "Sebelum PKL RPL dimulai, siapkan dasar HTML dan CSS, laptop pribadi jika ada, serta tautan repositori atau tangkapan layar proyek web sekolah.",
+        "Proyek sekolahmu tidak harus sempurna. Pembimbing perlu melihat bagian yang kamu kerjakan sendiri dan cara kamu menjelaskan masalahnya. Siswa PPLG juga bisa memakai persiapan yang sama karena bidang tugasnya berdekatan."
+      ],
+      "items": [
+        "Satu halaman web buatan sendiri, misalnya profil atau katalog sederhana.",
+        "Catatan kemampuan yang sudah dikuasai dan yang masih ingin dipelajari.",
+        "Periode PKL, format penilaian, dan surat dari sekolah."
+      ],
+      "schemaDescription": "Persiapan PKL RPL mencakup dasar HTML dan CSS, laptop jika ada, contoh proyek sekolah, dan dokumen dari sekolah."
+    }
+  ],
+  "faqId": "faq-tugas-pkl-jurusan-rpl",
+  "faqHeading": "FAQ tugas PKL jurusan RPL",
+  "faqIntro": "Pertanyaan yang sering muncul sebelum siswa RPL atau PPLG memilih tempat PKL.",
+  "faqs": [
+    [
+      "Apakah siswa PKL RPL harus sudah jago coding?",
+      "Tidak harus. Dasar HTML dan CSS sudah cukup untuk memulai diskusi penempatan, sedangkan JavaScript, Git, dan framework bisa dipelajari sambil mengerjakan tugas. Tunjukkan satu proyek sekolah dan jelaskan bagian yang kamu buat sendiri. Pembimbing dapat menyesuaikan tugas awal dengan kemampuanmu, lalu menaikkan tantangannya secara bertahap."
+    ],
+    [
+      "Apakah tugas PKL RPL hanya membuat website?",
+      "Di magang.web.id, fokus siswa RPL memang website dan web app. Namun, pekerjaannya tidak hanya menulis kode. Kamu juga menguji formulir, mengecek tampilan di berbagai layar, mengompres gambar, memeriksa kecepatan, dan membuat dokumentasi. Kegiatan tersebut membantu kamu memahami proses kerja website dari permintaan sampai pemeriksaan akhir."
+    ],
+    [
+      "Apa hasil yang bisa dibawa pulang setelah PKL RPL?",
+      "Program RPL menargetkan minimal satu sampai dua landing page atau fitur katalog, laporan pengujian responsivitas dan performa, serta portofolio kode. Hasil setiap peserta dapat berbeda sesuai durasi dan proyek. Minta izin pembimbing sebelum membagikan tangkapan layar atau kode, terutama jika memuat data perusahaan maupun klien."
+    ],
+    [
+      "Apakah PKL RPL di magang.web.id berbayar?",
+      "Program PKL dan magang di magang.web.id tidak memungut biaya pendaftaran. Kebutuhan pribadi seperti transportasi, makan, dan tempat tinggal tetap perlu kamu rencanakan bersama orang tua. Untuk memastikan periode dan ketentuan terbaru, isi formulir pendaftaran atau tanyakan langsung kepada admin sebelum sekolah menerbitkan surat pengantar."
+    ],
+    [
+      "Apakah siswa PPLG bisa mengambil tugas PKL yang sama?",
+      "Bisa. Profil peserta program ini mencakup siswa SMK jurusan RPL maupun PPLG. Tugasnya sama-sama berhubungan dengan pembuatan, pembaruan, dan pengujian website. Sampaikan kompetensi yang diminta sekolah sejak awal agar pembimbing bisa membantu memilih proyek yang sesuai dengan jurnal, laporan, dan penilaian akhirmu nanti."
+    ]
+  ],
+  "closingSection": {
+    "id": "daftar-pkl-rpl",
+    "heading": "Cara daftar PKL jurusan RPL di Malang",
+    "paragraphs": [
+      "Daftar PKL jurusan RPL di Malang dengan mengecek halaman program, menyiapkan contoh proyek, mengisi formulir, lalu menunggu konfirmasi penempatan dari magang.web.id bersama sekolah.",
+      "Mulai dari <a href=\"https://magang.web.id/program/rpl/\">halaman program PKL RPL di Malang</a> untuk melihat bidang dan persiapannya. Kalau sudah cocok, <a href=\"https://magang.web.id/daftar/\">isi formulir pendaftaran PKL</a> atau <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">tanya admin soal tugas dan periode PKL RPL lewat WhatsApp</a>. Sebutkan asal sekolah, jurusan, jumlah siswa, dan periode PKL supaya jawabannya lebih tepat."
+    ],
+    "schemaDescription": "Cek halaman program RPL, siapkan contoh proyek, isi formulir, lalu tunggu konfirmasi penempatan."
+  },
+  "related": [
+    [
+      "Program PKL RPL di Malang",
+      "/program/rpl/"
+    ],
+    [
+      "Contoh proyek landing page dan form order",
+      "/portofolio/prototipe-form-pendaftaran/"
+    ],
+    [
+      "Formulir pendaftaran PKL",
+      "/daftar/"
+    ]
+  ],
+  "aboutName": "Tugas PKL jurusan RPL",
+  "citations": [
+    "https://magang.web.id/program/rpl/",
+    "https://magang.web.id/portofolio/prototipe-form-pendaftaran/",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+  ],
+  "itemList": {
+    "name": "Tugas PKL jurusan RPL di perusahaan",
+    "items": [
+      "Membuat landing page",
+      "Memperbarui katalog produk",
+      "Menguji formulir dan tombol WhatsApp",
+      "Mengecek tampilan di HP",
+      "Mengaudit kecepatan halaman"
+    ]
+  }
+},
+{
   "slug": "pkl-pengujian-website",
   "category": "PKL SMK",
   "title": "PKL Pengujian Website dan Optimasi Performa untuk Siswa RPL",
