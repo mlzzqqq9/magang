@@ -850,8 +850,7 @@
 .case-study-card a {
   display: flex;
   flex-direction: column;
-  gap: 4px;
-  padding: 14px 16px;
+  overflow: hidden;
   border-radius: 14px;
   background: var(--canvas);
   border: 1px solid var(--line);
@@ -862,6 +861,19 @@
   border-color: var(--purple);
   transform: translateY(-2px);
 }
+.case-study-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+.case-study-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px;
+}
 .case-study-card strong {
   color: var(--ink);
   font-size: 14.5px;
@@ -869,6 +881,10 @@
 .case-study-card span {
   color: var(--muted);
   font-size: 13px;
+}
+.case-study-alumni {
+  font-weight: 700;
+  color: var(--ink) !important;
 }
 .case-study-link {
   margin-top: 6px;

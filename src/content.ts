@@ -370,18 +370,19 @@ export const programs = [
 
 /**
  * Studi kasus proyek website nyata yang dikerjakan peserta magang jurusan RPL & Informatika.
- * Domain ini adalah situs produksi/live milik grup usaha, bukan simulasi. Atribusi nama alumni
- * per proyek menyusul setelah dikonfirmasi pemilik usaha.
+ * Domain ini adalah situs produksi/live milik grup usaha, bukan simulasi. Nama alumni dikonfirmasi
+ * langsung oleh pemilik usaha (24/12/2026); tangkapan layar ditambahkan untuk 4 proyek pertama,
+ * sisanya menyusul.
  */
 export const webProjectCaseStudies = [
-  { domain: 'hampherslebaran.biz.id', url: 'https://hampherslebaran.biz.id', focus: 'Katalog hampers Lebaran corporate' },
-  { domain: 'hampherscorporate.web.id', url: 'https://hampherscorporate.web.id', focus: 'Katalog hampers corporate' },
-  { domain: 'souvenirlebaran.web.id', url: 'https://souvenirlebaran.web.id', focus: 'Katalog souvenir Lebaran' },
-  { domain: 'souvenirwisuda.web.id', url: 'https://souvenirwisuda.web.id', focus: 'Katalog souvenir wisuda' },
-  { domain: 'souvenirpernikahan.web.id', url: 'https://souvenirpernikahan.web.id', focus: 'Katalog souvenir pernikahan' },
-  { domain: 'parcellebaran.web.id', url: 'https://parcellebaran.web.id', focus: 'Katalog parcel Lebaran' },
-  { domain: 'goodiebag.web.id', url: 'https://goodiebag.web.id', focus: 'Katalog goodie bag corporate' },
-  { domain: 'totebag.my.id', url: 'https://totebag.my.id', focus: 'Katalog tote bag custom' },
+  { domain: 'hampherslebaran.biz.id', url: 'https://hampherslebaran.biz.id', focus: 'Katalog hampers Lebaran corporate', alumni: 'Regina', image: '/portofolio/proyek-website-hampherslebaran-biz-id.webp' },
+  { domain: 'hampherscorporate.web.id', url: 'https://hampherscorporate.web.id', focus: 'Katalog hampers corporate', alumni: 'Evan', image: '/portofolio/proyek-website-hamperscorporate-web-id.webp' },
+  { domain: 'souvenirlebaran.web.id', url: 'https://souvenirlebaran.web.id', focus: 'Katalog souvenir Lebaran', alumni: 'Dimas' },
+  { domain: 'souvenirwisuda.web.id', url: 'https://souvenirwisuda.web.id', focus: 'Katalog souvenir wisuda', alumni: 'Nafis' },
+  { domain: 'souvenirpernikahan.web.id', url: 'https://souvenirpernikahan.web.id', focus: 'Katalog souvenir pernikahan', alumni: 'Dibra', image: '/portofolio/proyek-website-souvenirpernikahan-web-id.webp' },
+  { domain: 'parcellebaran.web.id', url: 'https://parcellebaran.web.id', focus: 'Katalog parcel Lebaran', alumni: 'Fida', image: '/portofolio/proyek-website-parcellebaran-web-id.webp' },
+  { domain: 'goodiebag.web.id', url: 'https://goodiebag.web.id', focus: 'Katalog goodie bag corporate', alumni: 'Eca' },
+  { domain: 'totebag.my.id', url: 'https://totebag.my.id', focus: 'Katalog tote bag custom', alumni: 'Akbar' },
 ];
 
 /**

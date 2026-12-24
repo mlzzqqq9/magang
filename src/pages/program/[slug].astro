@@ -159,15 +159,21 @@ const customGraph = [
           <span class="eyebrow">STUDI KASUS PROYEK NYATA</span>
           <h2>Website live yang pernah digarap peserta {program.short}</h2>
           <p>
-            Sebagian website katalog souvenir & merchandise di bawah ini dikerjakan langsung oleh peserta PKL/magang jurusan RPL dan Informatika di {brand.company} — bukan proyek simulasi. Klik untuk melihat hasilnya langsung di website aslinya; dokumentasi proses dan kredit nama peserta akan terus kami lengkapi.
+            Website katalog souvenir & merchandise di bawah ini dikerjakan langsung oleh peserta PKL/magang jurusan RPL dan Informatika di {brand.company} — bukan proyek simulasi. Klik untuk melihat hasilnya langsung di website aslinya.
           </p>
           <ul class="case-study-grid">
             {webProjectCaseStudies.map((item) => (
               <li class="case-study-card">
                 <a href={item.url} target="_blank" rel="noopener nofollow">
-                  <strong>{item.domain}</strong>
-                  <span>{item.focus}</span>
-                  <span class="case-study-link"><ExternalLink size={14} aria-hidden="true" /> Lihat website</span>
+                  {item.image && (
+                    <img src={item.image} alt={'Tangkapan layar website ' + item.domain + ' hasil proyek peserta magang'} width="300" height="188" loading="lazy" />
+                  )}
+                  <div class="case-study-card-body">
+                    <strong>{item.domain}</strong>
+                    <span>{item.focus}</span>
+                    {item.alumni && <span class="case-study-alumni">Dikerjakan oleh: {item.alumni}</span>}
+                    <span class="case-study-link"><ExternalLink size={14} aria-hidden="true" /> Lihat website</span>
+                  </div>
                 </a>
               </li>
             ))}
