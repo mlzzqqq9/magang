@@ -230,18 +230,18 @@ const current = (path: string) =>
     <div class="wrap header-inner">
       <a class="wordmark" href="/" aria-label="magang.web.id, beranda"><img src="/logo.svg" width="40" height="40" alt="" /> <span>magang<span class="wordmark-accent">.web.id</span></span></a>
       <nav class="desktop-nav" aria-label="Navigasi utama">
-        {nav.map(({ label, path, external }) => (
-          <a href={path} aria-current={current(path)} target={external ? '_blank' : undefined} rel={external ? 'noopener' : undefined}>{label}</a>
+        {nav.map(({ label, path }) => (
+          <a href={path} aria-current={current(path)} target="_blank" rel="noopener">{label}</a>
         ))}
       </nav>
       <a class="button button-purple header-cta" href="/daftar/">Daftar Magang <ArrowUpRight size={19} /></a>
       <details class="mobile-nav">
         <summary aria-label="Buka menu"><Menu size={24} /></summary>
         <nav aria-label="Navigasi seluler">
-          {nav.map(({ label, path, external }) => (
-            <a href={path} aria-current={current(path)} target={external ? '_blank' : undefined} rel={external ? 'noopener' : undefined}>{label}</a>
+          {nav.map(({ label, path }) => (
+            <a href={path} aria-current={current(path)} target="_blank" rel="noopener">{label}</a>
           ))}
-          <a href="/daftar/">Daftar Magang</a>
+          <a href="/daftar/" target="_blank" rel="noopener">Daftar Magang</a>
         </nav>
       </details>
     </div>
