@@ -1360,6 +1360,20 @@
 .article-layout-single {
   grid-template-columns: minmax(0, 1fr);
 }
+.location-map-embed {
+  margin-top: 16px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+.location-map-embed iframe {
+  display: block;
+}
+.location-map-hint {
+  margin-top: 8px;
+  font-size: 13.5px;
+  color: var(--muted);
+}
 .summary-box {
   padding: 20px 22px;
   border-radius: 16px;

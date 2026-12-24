@@ -1,0 +1,314 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import {
+  ArrowUpRight,
+  ListOrdered,
+  MessageCircle,
+  Plus,
+  MapPin,
+  Calendar,
+  Phone,
+  Bike,
+  Home,
+  ShieldCheck,
+} from 'lucide';
+import { brand, address, mapUrl, whatsapp, programs, dailyRoutine, teachingPortfolio } from '../../content';
+
+const pageUrl = 'https://magang.web.id/panduan-peserta-luar-kota/';
+const pageTitle = 'Panduan PKL di Malang untuk Peserta Luar Kota | magang.web.id';
+const pageH1 = 'Panduan PKL di Malang untuk Peserta Luar Kota';
+const pageDesc =
+  'Panduan untuk siswa SMK, mahasiswa, dan orang tua dari luar Malang: lokasi, info kos sekitar kantor, simulasi ojek, pendampingan, serta cara mengajukan PKL di Cemorokandang.';
+
+const mentoring = teachingPortfolio.find((t) => t.id === 'pengajaran-pkl');
+
+const tocItems = [
+  ['program-aktivitas', 'Program dan aktivitas apa saja yang tersedia?'],
+  ['lokasi-dan-kos', 'Di mana lokasinya, dan bagaimana soal tempat tinggal?'],
+  ['simulasi-biaya', 'Berapa kira-kira simulasi biaya kos dan transportasi?'],
+  ['pendampingan', 'Bagaimana bentuk pendampingan selama PKL/magang?'],
+  ['persyaratan-dan-faq', 'Apa saja persyaratan dan pertanyaan yang sering muncul?'],
+];
+
+const faqs: [string, string][] = [
+  [
+    'Apakah di CV. Saudagar Kaya Abadi menyediakan mes atau asrama untuk peserta luar kota?',
+    'Belum ada. Saat ini perusahaan belum menyediakan mes/asrama. Peserta luar kota disarankan mencari kos di sekitar kantor (sekitar 5–10 menit naik motor), dengan kisaran biaya Rp600.000–Rp1.000.000 per kamar per bulan. Fasilitas dan aturan tiap kos berbeda-beda, jadi perlu dicek langsung.',
+  ],
+  [
+    'Berapa kira-kira biaya bulanan yang perlu disiapkan peserta luar kota?',
+    'Dua komponen utamanya adalah sewa kos (sekitar Rp600.000–Rp1.000.000 per kamar per bulan) dan ongkos ojek harian (sekitar Rp7.000 sekali jalan untuk kos yang dekat, bisa sampai Rp20.000-an untuk area yang lebih jauh). Tarif ojek riil mengikuti aplikasi/driver yang dipakai dan bisa berubah sewaktu-waktu.',
+  ],
+  [
+    'Boleh kos berdua atau bertiga dengan teman sekolah/kampus?',
+    'Boleh, selama sesuai izin dan aturan kos masing-masing. Ada kos yang membolehkan satu kamar diisi dua orang, ada juga yang mensyaratkan satu orang per kamar. Konfirmasikan langsung ke pemilik kos saat survei.',
+  ],
+  [
+    'Bagaimana cara survei lokasi dan kos sebelum memutuskan?',
+    'Hubungi tim via WhatsApp untuk menjadwalkan survei. Saat survei, kamu bisa melihat langsung kondisi kantor dan opsi kos di sekitarnya, sekaligus membawa surat sekolah secara langsung jika belum sempat dikirim sebagai PDF.',
+  ],
+  [
+    'Apakah rekomendasi kos dari tim dijamin tersedia dan harganya tetap?',
+    'Tidak. Rekomendasi kos yang kami bagikan berdasarkan pengalaman alumni yang pernah tinggal di sana, bukan jaminan ketersediaan kamar atau harga tetap. Ketersediaan dan harga bisa berubah sewaktu-waktu, jadi tetap konfirmasi langsung ke pemilik kos saat survei.',
+  ],
+];
+
+const customGraph = [
+  {
+    '@type': 'WebPage',
+    '@id': `${pageUrl}#webpage`,
+    url: pageUrl,
+    name: pageH1,
+    description: pageDesc,
+    inLanguage: 'id-ID',
+    isPartOf: { '@id': 'https://magang.web.id/#website' },
+    publisher: { '@id': 'https://magang.web.id/#organization' },
+    breadcrumb: { '@id': `${pageUrl}#breadcrumb` },
+    relatedLink: [
+      'https://magang.web.id/daftar/',
+      'https://magang.web.id/kontak/',
+      'https://magang.web.id/tempat-pkl-malang/',
+      'https://magang.web.id/tempat-magang-malang/',
+      'https://magang.web.id/program/',
+      'https://magang.web.id/portofolio/',
+    ],
+    hasPart: tocItems.map(([id]) => ({ '@id': `${pageUrl}#${id}` })),
+  },
+  {
+    '@type': 'BreadcrumbList',
+    '@id': `${pageUrl}#breadcrumb`,
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Beranda', item: 'https://magang.web.id/' },
+      { '@type': 'ListItem', position: 2, name: pageH1, item: pageUrl },
+    ],
+  },
+  {
+    '@type': 'FAQPage',
+    '@id': `${pageUrl}#persyaratan-dan-faq`,
+    url: `${pageUrl}#persyaratan-dan-faq`,
+    name: 'Pertanyaan peserta luar kota',
+    isPartOf: { '@id': `${pageUrl}#webpage` },
+    inLanguage: 'id-ID',
+    mainEntity: faqs.map(([q, a]) => ({
+      '@type': 'Question',
+      name: q,
+      acceptedAnswer: { '@type': 'Answer', text: a },
+    })),
+  },
+];
+---
+<Layout
+  title={pageTitle}
+  headline={pageH1}
+  description={pageDesc}
+  ogImage="/ruang-magang.webp"
+  ogImageAlt="Ruang kerja CV. Saudagar Kaya Abadi di Cemorokandang, Kota Malang"
+  customGraph={customGraph}
+  crumbs={[[pageH1, '/panduan-peserta-luar-kota/']]}
+>
+  <div class="wrap article-shell">
+    <header class="article-header">
+      <span class="article-cat-pill">PANDUAN PESERTA LUAR KOTA</span>
+      <h1>{pageH1}</h1>
+      <p class="article-meta-desc">
+        Untuk siswa SMK dan mahasiswa dari luar Malang — juga orang tua yang ingin tahu gambaran hidup di Malang selama PKL/magang — berikut info lokasi, tempat tinggal, simulasi biaya, dan pendampingan secara transparan.
+      </p>
+      <div class="article-meta-row">
+        <span><MapPin size={15} aria-hidden="true" /> Cemorokandang, Kota Malang</span>
+        <span><Calendar size={15} aria-hidden="true" /> Diperbarui 24 Desember 2026</span>
+        <span class="meta-org">{brand.company} · {brand.parentName}</span>
+      </div>
+      <div class="actions pillar-header-actions">
+        <a class="button button-lime" href={whatsapp('Halo, saya/anak saya dari luar kota dan ingin konsultasi PKL/magang serta info kos di sekitar CV. Saudagar Kaya Abadi.')} target="_blank" rel="noopener">
+          <MessageCircle size={19} /> Konsultasi via WhatsApp
+        </a>
+        <a class="button button-outline" href="#lokasi-dan-kos">Lihat lokasi &amp; info kos</a>
+      </div>
+    </header>
+
+    <figure class="article-cover">
+      <img src="/ruang-magang.webp" alt="Ruang kerja CV. Saudagar Kaya Abadi di Cemorokandang, Kota Malang" width="1250" height="938" fetchpriority="high" />
+      <figcaption>Ruang kerja CV. Saudagar Kaya Abadi, Cemorokandang — {brand.name}</figcaption>
+    </figure>
+
+    <div class="article-layout article-layout-single">
+      <article class="article-main editorial">
+        <section class="summary-box" aria-label="Ringkasan">
+          <div class="summary-label">RINGKASAN</div>
+          <ul class="summary-list">
+            <li>Belum ada mes/asrama dari perusahaan — peserta luar kota mencari kos sendiri di sekitar kantor.</li>
+            <li>Kos sekitar 5–10 menit naik motor dari kantor, kisaran Rp600.000–Rp1.000.000 per kamar per bulan. Fasilitas dan aturan tiap kos berbeda.</li>
+            <li>Ojek sekali jalan sekitar Rp7.000 untuk jarak dekat, bisa Rp20.000-an untuk area lebih jauh. Tarif bisa berubah.</li>
+            <li>Rekomendasi kos dibantu dari pengalaman alumni, bukan jaminan ketersediaan atau harga tetap.</li>
+            <li>Alur daftar: konsultasi WhatsApp, siapkan surat sekolah dan data peserta, lalu jadwalkan survei jika perlu.</li>
+          </ul>
+        </section>
+
+        <details class="toc-box toc-inline" open>
+          <summary><ListOrdered size={18} aria-hidden="true" /> Daftar Isi</summary>
+          <ol>
+            {tocItems.map(([id, label]) => (
+              <li><a href={'#' + id}>{label}</a></li>
+            ))}
+          </ol>
+        </details>
+
+        <section id="program-aktivitas" class="article-section">
+          <h2>Program dan aktivitas apa saja yang tersedia?</h2>
+          <p>
+            Tersedia 5 pilihan jurusan yang dibagi ke 3 divisi (Digital Marketing, DKV/Multimedia, dan Produksi). Setiap jurusan punya contoh tugas harian, tools, dan target hasil yang berbeda — cek halaman masing-masing untuk gambaran lengkapnya.
+          </p>
+          <div class="mini-grid">
+            {programs.map((item) => (
+              <a class={item.color} href={'/program/' + item.slug + '/'}>{item.short}</a>
+            ))}
+          </div>
+          <p style="margin-top: 14px;">
+            Untuk gambaran lebih lengkap sesuai status kamu, lihat juga <a href="/tempat-pkl-malang/">Tempat PKL di Malang untuk Siswa SMK</a> atau <a href="/tempat-magang-malang/">Tempat Magang Mahasiswa di Malang</a>, serta <a href="/portofolio/">dokumentasi proyek dan kegiatan</a> yang sudah pernah dikerjakan peserta.
+          </p>
+          <p>
+            Jam operasional kantor mengikuti jadwal {brand.hours}. Ada pertanyaan sebelum mendaftar? Hubungi tim lewat <a href="/kontak/">halaman Kontak</a> atau langsung via WhatsApp.
+          </p>
+        </section>
+
+        <section id="lokasi-dan-kos" class="article-section">
+          <h2>Di mana lokasinya, dan bagaimana soal tempat tinggal?</h2>
+          <p>
+            Lokasi PKL/magang berada di {address}. <a href={mapUrl} target="_blank" rel="noopener"><MapPin size={16} aria-hidden="true" /> Buka lokasi di Google Maps</a> untuk mengecek rute dan waktu tempuh dari kotamu.
+          </p>
+          <div class="location-map-embed">
+            <iframe
+              src={'https://www.google.com/maps?q=' + encodeURIComponent(address) + '&output=embed'}
+              width="100%"
+              height="340"
+              style="border:0;"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title={'Peta lokasi ' + brand.company + ', ' + address}
+            ></iframe>
+          </div>
+          <p class="location-map-hint">
+            Peta di atas bisa digeser dan di-zoom langsung — ketik &ldquo;kos&rdquo; pada peta untuk melihat opsi kos di sekitar lokasi secara real-time di Google Maps.
+          </p>
+          <aside class="prep-callout" style="margin-top: 14px;">
+            <div class="prep-head"><Home size={20} aria-hidden="true" /> <h3 style="margin:0;">Belum ada mes/asrama</h3></div>
+            <p>
+              Perlu ditegaskan sejak awal: perusahaan <strong>belum menyediakan mes atau asrama</strong>. Peserta dari luar kota perlu mencari kos sendiri di sekitar kantor.
+            </p>
+          </aside>
+          <p style="margin-top: 14px;">
+            Berdasarkan pengalaman peserta sebelumnya, kos di sekitar kantor umumnya berjarak <strong>5–10 menit naik motor</strong>, dengan kisaran biaya <strong>Rp600.000–Rp1.000.000 per kamar per bulan</strong>. Fasilitas (kamar mandi dalam/luar, listrik, air, akses 24 jam) dan aturan (jam malam, tamu, jumlah penghuni per kamar) berbeda-beda di tiap kos, jadi perlu dicek satu per satu.
+          </p>
+          <p>
+            Soal kos sendiri atau berdua: keduanya memungkinkan, tapi mengikuti izin dan aturan kos masing-masing. Sebagian kos membolehkan satu kamar untuk dua orang (biasanya dengan tambahan biaya atau kesepakatan sendiri antar penghuni), sebagian lain mensyaratkan satu orang per kamar. Pastikan ini dikonfirmasi langsung ke pemilik kos sebelum memutuskan.
+          </p>
+          <aside class="prep-callout" style="margin-top: 14px;">
+            <div class="prep-head"><ShieldCheck size={20} aria-hidden="true" /> <h3 style="margin:0;">Transparansi soal rekomendasi kos</h3></div>
+            <p>
+              Tim dapat membantu memberi rekomendasi kos berdasarkan pengalaman alumni yang pernah tinggal di sana. Namun ini <strong>bukan jaminan ketersediaan kamar atau harga yang tetap</strong> — ketersediaan dan harga kos bisa berubah sewaktu-waktu, sehingga tetap perlu dikonfirmasi langsung ke pemilik kos, idealnya saat survei lokasi.
+            </p>
+          </aside>
+        </section>
+
+        <section id="simulasi-biaya" class="article-section">
+          <h2>Berapa kira-kira simulasi biaya kos dan transportasi?</h2>
+          <p>Angka di bawah ini adalah simulasi berdasarkan kisaran yang biasa dijumpai peserta, bukan tarif pasti — gunakan sebagai bahan perencanaan, bukan patokan akhir.</p>
+          <div class="article-table-wrap">
+            <table class="article-table">
+              <thead>
+                <tr>
+                  <th>Komponen</th>
+                  <th>Kisaran biaya</th>
+                  <th>Catatan</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Sewa kos per kamar / bulan</td>
+                  <td>Rp600.000 – Rp1.000.000</td>
+                  <td>Fasilitas &amp; aturan tiap kos berbeda</td>
+                </tr>
+                <tr>
+                  <td>Ojek, kos dekat kantor (sekali jalan)</td>
+                  <td>± Rp7.000</td>
+                  <td>Tarif aplikasi bisa berubah</td>
+                </tr>
+                <tr>
+                  <td>Ojek, kos lebih jauh (sekali jalan)</td>
+                  <td>± Rp20.000-an</td>
+                  <td>Tergantung jarak &amp; kondisi lalu lintas</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="display:flex; align-items:center; gap:8px; margin-top:10px;">
+            <Bike size={18} aria-hidden="true" /> Jika naik ojek pulang-pergi tiap hari kerja, perkiraan ongkosnya sekitar Rp14.000/hari (kos dekat) sampai Rp40.000-an/hari (kos jauh) — di luar biaya kos. <strong>Tarif riil mengikuti aplikasi/driver dan bisa berubah sewaktu-waktu.</strong>
+          </p>
+        </section>
+
+        <section id="pendampingan" class="article-section">
+          {mentoring && (
+            <>
+              <h2>Bagaimana bentuk pendampingan selama PKL/magang?</h2>
+              <p>{mentoring.summary}</p>
+              <ul class="check-list">
+                {mentoring.highlights.map((h) => <li><ShieldCheck size={18} aria-hidden="true" /> <span>{h}</span></li>)}
+              </ul>
+            </>
+          )}
+          <h3 class="article-subhead">Gambaran jadwal harian</h3>
+          <ol class="article-ordered-list">
+            {dailyRoutine
+              .filter((r) => ['01', '04', '05', '07', '10'].includes(r.step))
+              .map((r) => (
+                <li><strong>{r.title}</strong> ({r.time}) — {r.detail}</li>
+              ))}
+          </ol>
+          <p>
+            Jam kerja mengikuti jadwal {brand.hours}. Jika ada kendala selama periode PKL/magang (termasuk soal kos atau transportasi), peserta bisa menghubungi mentor divisi atau tim lewat <a href="/kontak/">halaman Kontak</a>.
+          </p>
+        </section>
+
+        <section id="persyaratan-dan-faq" class="article-section">
+          <h2>Apa saja persyaratan dan pertanyaan yang sering muncul?</h2>
+          <p>Alur pengajuan untuk peserta luar kota sama seperti peserta lokal, ditambah rencana tempat tinggal:</p>
+          <ol class="article-ordered-list">
+            <li>Konsultasi lewat WhatsApp ke <a href={whatsapp()} target="_blank" rel="noopener">{brand.displayPhone}</a> untuk cek kuota dan jadwal.</li>
+            <li>Siapkan surat pengantar sekolah/kampus, data siswa, jurusan, dan jumlah peserta.</li>
+            <li>Surat bisa dikirim dalam bentuk PDF, atau dibawa langsung saat survei lokasi.</li>
+            <li>Jika perlu, jadwalkan survei untuk melihat kantor dan opsi kos di sekitarnya.</li>
+            <li>Setelah kuota dan jadwal disepakati, koordinasikan rencana keberangkatan dengan guru/dosen pembimbing.</li>
+          </ol>
+        </section>
+
+        <section id="pertanyaan" class="article-faq">
+          <h2>Pertanyaan peserta luar kota</h2>
+          <div class="faq-list">
+            {faqs.map(([q, a]) => (
+              <details>
+                <summary>{q} <Plus size={20} aria-hidden="true" /></summary>
+                <p>{a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+
+        <aside class="article-cta-box">
+          <div>
+            <span class="eyebrow cta-eyebrow">PESERTA LUAR KOTA · MALANG</span>
+            <h3>Siap konsultasi rencana PKL/magangmu?</h3>
+            <p>Sampaikan kota asal, jurusan, dan rencana tempat tinggal — tim akan bantu arahkan sesuai kondisi terkini.</p>
+          </div>
+          <div class="actions" style="margin-top: 16px;">
+            <a class="button button-lime" href={whatsapp('Halo, saya/anak saya dari luar kota dan ingin konsultasi PKL/magang serta info kos di sekitar CV. Saudagar Kaya Abadi.')} target="_blank" rel="noopener">
+              <MessageCircle size={18} /> Konsultasi WA
+            </a>
+            <a class="button cta-outline-light" href={whatsapp()} target="_blank" rel="noopener">
+              <Phone size={18} /> {brand.displayPhone}
+            </a>
+          </div>
+        </aside>
+      </article>
+    </div>
+  </div>
+</Layout>
