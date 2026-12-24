@@ -801,6 +801,83 @@
   font-weight: 700;
   color: var(--ink);
 }
+.curriculum-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  display: grid;
+  gap: 14px;
+}
+.curriculum-item {
+  padding: 16px 18px;
+  border-radius: 14px;
+  background: var(--canvas);
+  border: 1px solid var(--line);
+}
+.curriculum-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+.curriculum-head svg {
+  color: var(--purple);
+  flex: none;
+}
+.curriculum-weeks {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--muted);
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid var(--line);
+}
+.curriculum-item p {
+  color: var(--muted);
+  line-height: 1.6;
+  margin: 0;
+}
+.case-study-grid {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+.case-study-card a {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--canvas);
+  border: 1px solid var(--line);
+  height: 100%;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.case-study-card a:hover {
+  border-color: var(--purple);
+  transform: translateY(-2px);
+}
+.case-study-card strong {
+  color: var(--ink);
+  font-size: 14.5px;
+}
+.case-study-card span {
+  color: var(--muted);
+  font-size: 13px;
+}
+.case-study-link {
+  margin-top: 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 700;
+  color: var(--purple) !important;
+}
 .program-others {
   padding-block: 16px 64px;
 }

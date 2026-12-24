@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import { ArrowUpRight, CheckCircle2, Wrench, Award, ClipboardCheck, Layers3, MessageCircle } from 'lucide';
-import { brand, programs, whatsapp } from '../../content';
+import { ArrowUpRight, CheckCircle2, Wrench, Award, ClipboardCheck, Layers3, MessageCircle, Calendar, Plus, ExternalLink } from 'lucide';
+import { brand, programs, whatsapp, webProjectCaseStudies } from '../../content';
 import { projects, portal, crumb } from '../../portal';
 
 export function getStaticPaths() {
@@ -11,12 +11,56 @@ export function getStaticPaths() {
 const { program } = Astro.props;
 const project = projects.find((item) => item.bidang === program.slug);
 const path = '/program/' + program.slug + '/';
+const shareUrl = 'https://magang.web.id' + path;
 const title = 'Magang dan PKL ' + program.short + ' di Malang';
+const showWebCaseStudies = program.slug === 'rpl' || program.slug === 'informatika';
+const programFaqs = program.programFaqs || [];
+
+const customGraph = [
+  {
+    '@type': 'WebPage',
+    '@id': `${shareUrl}#webpage`,
+    url: shareUrl,
+    name: title,
+    description: program.summary,
+    inLanguage: 'id-ID',
+    isPartOf: { '@id': 'https://magang.web.id/#website' },
+    publisher: { '@id': 'https://magang.web.id/#organization' },
+    breadcrumb: { '@id': `${shareUrl}#breadcrumb` },
+  },
+  {
+    '@type': 'BreadcrumbList',
+    '@id': `${shareUrl}#breadcrumb`,
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Beranda', item: 'https://magang.web.id/' },
+      { '@type': 'ListItem', position: 2, name: 'Program Magang', item: 'https://magang.web.id/program/' },
+      { '@type': 'ListItem', position: 3, name: program.short, item: shareUrl },
+    ],
+  },
+  ...(programFaqs.length > 0
+    ? [
+        {
+          '@type': 'FAQPage',
+          '@id': `${shareUrl}#faq-program`,
+          url: `${shareUrl}#faq-program`,
+          name: `Pertanyaan Seputar PKL/Magang ${program.short}`,
+          isPartOf: { '@id': `${shareUrl}#webpage` },
+          inLanguage: 'id-ID',
+          mainEntity: programFaqs.map(([q, a]) => ({
+            '@type': 'Question',
+            name: q,
+            acceptedAnswer: { '@type': 'Answer', text: a },
+          })),
+        },
+      ]
+    : []),
+];
 ---
 <Layout
   title={title + ' — ' + brand.company + ' | magang.web.id'}
   description={program.summary}
   crumbs={[crumb(portal.program), [program.short, path]]}
+  customGraph={customGraph}
 >
   <section class="wrap program-hero-wrap">
     <div class:list={['program-hero-card', 'program-hero-with-photo', program.color]}>
@@ -89,6 +133,62 @@ const title = 'Magang dan PKL ' + program.short + ' di Malang';
         <div class="prep-head"><ClipboardCheck size={22} aria-hidden="true" /> <h2>Apa yang perlu dipersiapkan sebelum masuk?</h2></div>
         <p>{program.prep}</p>
       </section>
+
+      {program.curriculum && program.curriculum.length > 0 && (
+        <section class="detail-block" id="kurikulum">
+          <span class="eyebrow">KURIKULUM MINGGUAN</span>
+          <h2>Gambaran kurikulum PKL/magang {program.short}</h2>
+          <p>Durasi menyesuaikan periode dari sekolah/kampus masing-masing; urutan fase berikut dipakai sebagai acuan umum, bukan jadwal kaku.</p>
+          <ol class="curriculum-list">
+            {program.curriculum.map((item) => (
+              <li class="curriculum-item">
+                <div class="curriculum-head">
+                  <Calendar size={18} aria-hidden="true" />
+                  <strong>{item.phase}</strong>
+                  <span class="curriculum-weeks">{item.weeks}</span>
+                </div>
+                <p>{item.detail}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+
+      {showWebCaseStudies && (
+        <section class="detail-block" id="proyek-nyata">
+          <span class="eyebrow">STUDI KASUS PROYEK NYATA</span>
+          <h2>Website live yang pernah digarap peserta {program.short}</h2>
+          <p>
+            Sebagian website katalog souvenir & merchandise di bawah ini dikerjakan langsung oleh peserta PKL/magang jurusan RPL dan Informatika di {brand.company} — bukan proyek simulasi. Klik untuk melihat hasilnya langsung di website aslinya; dokumentasi proses dan kredit nama peserta akan terus kami lengkapi.
+          </p>
+          <ul class="case-study-grid">
+            {webProjectCaseStudies.map((item) => (
+              <li class="case-study-card">
+                <a href={item.url} target="_blank" rel="noopener nofollow">
+                  <strong>{item.domain}</strong>
+                  <span>{item.focus}</span>
+                  <span class="case-study-link"><ExternalLink size={14} aria-hidden="true" /> Lihat website</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {programFaqs.length > 0 && (
+        <section class="detail-block article-faq" id="faq-program">
+          <span class="eyebrow">PERTANYAAN SEPUTAR JURUSAN {program.short.toUpperCase()}</span>
+          <h2>Pertanyaan yang sering ditanyakan calon peserta {program.short}</h2>
+          <div class="faq-list">
+            {programFaqs.map(([q, a]) => (
+              <details>
+                <summary>{q} <Plus size={20} aria-hidden="true" /></summary>
+                <p>{a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+      )}
     </div>
 
     <aside class="program-detail-side">

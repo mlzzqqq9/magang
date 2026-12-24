@@ -101,19 +101,36 @@ export const programs = [
       'Memperbarui halaman katalog produk (tumbler, tote bag, seminar kit, gift box) dengan struktur semantik yang ramah SEO.',
       'Menguji formulir pemesanan, tombol konsultasi WhatsApp, dan tampilan responsif di berbagai ukuran layar ponsel.',
       'Melakukan audit kecepatan halaman (Core Web Vitals), kompresi aset gambar, serta dokumentasi perbaikan bug.',
+      'Praktik "vibe coding" menulis dan merapikan kode bersama AI assistant, lalu memeriksa ulang hasilnya sebelum dipakai live.',
+      'Mengecek status indexing halaman/artikel di Google Search Console dan merekap mana saja yang sudah tembus halaman 1 pencarian.',
     ],
-    tools: ['HTML5 & CSS3', 'Astro / WordPress / JS', 'Git & GitHub', 'Chrome DevTools', 'PageSpeed Insights'],
+    tools: ['HTML5 & CSS3', 'Astro / WordPress / JS', 'AI Coding Assistant (vibe coding)', 'Git & GitHub', 'Chrome DevTools', 'Google Search Console'],
     outcomes: [
-      'Minimal 1–2 halaman landing page atau fitur katalog produk siap pakai.',
+      'Minimal 1–2 halaman landing page atau fitur katalog produk siap pakai yang benar-benar tayang live.',
       'Laporan pengujian responsivitas dan optimasi performa web.',
+      'Rekap status indexing & posisi pencarian halaman yang dikerjakan.',
       'Portofolio kode yang rapi untuk kebutuhan sidang PKL dan melamar kerja.',
     ],
     examples: [
       'Membuat landing page katalog paket seminar kit corporate yang responsif di ponsel.',
       'Mengoptimasi struktur heading, meta tag, dan kecepatan muat halaman produk.',
       'Menguji alur formulir permintaan penawaran harga dan mendokumentasikan perbaikannya.',
+      'Memantau dashboard Search Console sebuah halaman dari belum terindeks sampai mendapat klik pertama.',
     ],
-    prep: 'Siapkan laptop pribadi (jika ada), dasar HTML/CSS, serta tautan repositori atau tangkapan layar proyek web sekolah untuk diskusi penempatan awal.',
+    prep: 'Siapkan laptop pribadi (jika ada), dasar HTML/CSS, serta tautan repositori atau tangkapan layar proyek web sekolah untuk diskusi penempatan awal. Belum bisa coding sama sekali juga tetap bisa mendaftar.',
+    curriculum: [
+      { phase: 'Fase 1 · Onboarding & Vibe Coding', weeks: 'Minggu 1–2', detail: 'Kenalan tools kerja (editor, Git, AI coding assistant), review dasar HTML/CSS/JS, dan latihan vibe coding: menulis kode dengan bantuan AI lalu memahami & merapikan hasilnya sendiri.' },
+      { phase: 'Fase 2 · Membangun Halaman Nyata', weeks: 'Minggu 3–4', detail: 'Mengerjakan landing page atau halaman katalog produk sungguhan milik perusahaan (bukan simulasi), styling responsif, dan uji formulir.' },
+      { phase: 'Fase 3 · SEO Teknis & Deploy', weeks: 'Minggu 5–6', detail: 'Memasang structured data, merapikan sitemap, deploy ke domain live, lalu submit ke Google Search Console.' },
+      { phase: 'Fase 4 · Monitoring & Portofolio', weeks: 'Minggu 7 dst. (menyesuaikan durasi sekolah/kampus)', detail: 'Memantau klik, tayangan, dan posisi pencarian; merevisi halaman berdasarkan data; menyusun dokumentasi untuk laporan PKL/skripsi.' },
+    ],
+    programFaqs: [
+      ['Saya belum bisa coding sama sekali, apa masih bisa ikut PKL/magang jurusan RPL di sini?', 'Bisa. Semua tugas koding memakai pendekatan vibe coding dengan bantuan AI assistant, jadi peserta yang belum pernah menulis kode pun dibimbing dari nol. Kamu tetap wajib memakai AI sebagai alat bantu menulis dan merapikan kode, bukan dilarang — tujuannya memastikan kamu paham alurnya, bukan sekadar menyalin hasil AI mentah-mentah.'],
+      ['Bahasa atau tools apa yang dipelajari kalau belum lancar framework modern?', 'Jalur dasarnya HTML, CSS, dan JavaScript. Kalau sudah lebih siap, kamu bisa naik ke Astro JS untuk proyek website perusahaan. Kalau ingin jalur yang lebih sederhana, tersedia opsi mengelola website lewat Blogger atau WordPress — keduanya tetap dipakai live untuk kebutuhan bisnis, bukan latihan kosong.'],
+      ['Target PKL/magang RPL di sini cuma bisa bikin website atau lebih dari itu?', 'Lebih dari itu. Target utamanya memastikan website yang kamu kerjakan benar-benar muncul di hasil pencarian Google dan mendatangkan calon pelanggan (lead), bukan sekadar tampil rapi. Kamu akan belajar mengecek status indexing di Google Search Console dan merekap artikel/halaman mana saja yang berhasil masuk halaman 1 pencarian.'],
+      ['Proyek yang dikerjakan itu nyata atau cuma simulasi/latihan?', 'Nyata. Kamu ikut mengerjakan website/halaman yang benar-benar dipakai bisnis, seperti katalog souvenir corporate, landing page promo, atau artikel SEO yang tayang di domain milik perusahaan — bukan proyek fiktif.'],
+      ['Apakah ada portofolio dan sertifikat yang dibawa pulang?', 'Ada. Kamu membawa pulang bukti kode dan halaman yang sudah tayang live (linknya bisa dicek kapan saja), laporan progres mingguan, serta sertifikat resmi dari CV. Saudagar Kaya Abadi di akhir periode PKL/magang.'],
+    ],
   },
   {
     slug: 'dkv',
@@ -133,19 +150,36 @@ export const programs = [
       'Merekam dan mengedit video pendek produk (Reels, TikTok, Shorts) mulai dari storyboard hingga finishing.',
       'Membuat desain mockup custom logo instansi/perusahaan pada tumbler, notebook, pouch, dan box kemasan.',
       'Merancang feed media sosial, banner website, serta katalog penawaran PDF dengan identitas visual yang konsisten.',
+      'Mengisi konten akun media sosial resmi @sakasouvenir.id (akun utama), @sakapackaging (khusus packaging), dan @sakagroup_ (perekrutan & perkenalan tempat magang).',
+      'Jika ditempatkan di Divisi Produksi: membantu menaikkan bahan karton ke mesin potong, menyiapkan SR (surat permintaan) kebutuhan bahan, serta proses pengeleman, pengepresan, dan finishing souvenir.',
     ],
-    tools: ['Adobe Photoshop & Illustrator', 'CorelDRAW / Figma', 'CapCut / Premiere Pro', 'Kamera & Studio Lighting', 'Canva Pro'],
+    tools: ['Adobe Photoshop & Illustrator', 'CorelDRAW / Figma', 'CapCut / Premiere Pro', 'Kamera & Studio Lighting', 'Canva Pro', 'Mesin Press & Finishing (krising, press mug, glowing/gluing)'],
     outcomes: [
       'Kumpulan foto produk & video Reels/TikTok yang tayang di kanal resmi.',
       'Portofolio desain mockup souvenir corporate & katalog promosi.',
       'Pemahaman alur revisi desain bersama klien dan tim produksi cetak.',
+      'Pengalaman lintas divisi: Konten (foto/video/desain) maupun Produksi (teknik grafika & finishing) sesuai minat.',
     ],
     examples: [
       'Memotret paket corporate gift set dan mengolahnya menjadi katalog siap kirim.',
       'Membuat video pendek proses unboxing dan detail sablon/grafir souvenir.',
       'Menyusun desain mockup penempatan logo klien sesuai area cetak produksi.',
+      'Mengisi feed dan Reels akun @sakasouvenir.id dengan konten produk mingguan.',
     ],
-    prep: 'Pilih 3–5 karya desain, foto, atau video terbaikmu (dari tugas sekolah maupun proyek pribadi) untuk bahan perkenalan dengan mentor kreatif.',
+    prep: 'Pilih 3–5 karya desain, foto, atau video terbaikmu (dari tugas sekolah maupun proyek pribadi) untuk bahan perkenalan dengan mentor kreatif. Belum pernah desain profesional pun tetap bisa mendaftar.',
+    curriculum: [
+      { phase: 'Fase 1 · Onboarding Visual & Produksi', weeks: 'Minggu 1–2', detail: 'Pengenalan studio foto, software desain, dan tur singkat alur produksi (potong karton, pengeleman, mesin press).' },
+      { phase: 'Fase 2 · Praktik Konten', weeks: 'Minggu 3–5', detail: 'Sesi foto/video produk, membuat mockup logo klien, serta mengisi konten akun @sakasouvenir.id, @sakapackaging, dan @sakagroup_.' },
+      { phase: 'Fase 3 · Praktik Produksi (opsional sesuai minat)', weeks: 'Minggu 6–7', detail: 'Ikut proses potong, lem (mesin glowing), pres baju/goodiebag/totebag, finishing (mesin krising & press mug), serta menyusun SR kebutuhan bahan.' },
+      { phase: 'Fase 4 · Showcase & Evaluasi', weeks: 'Minggu 8 dst. (menyesuaikan durasi sekolah/kampus)', detail: 'Menyusun portofolio akhir (katalog foto/video/desain yang sudah tayang), evaluasi mentor, dan persiapan sertifikat.' },
+    ],
+    programFaqs: [
+      ['Harus sudah bisa desain dulu sebelum PKL/magang DKV di sini?', 'Tidak harus mahir. Kamu dibimbing dari dasar: komposisi foto produk, editing sederhana, sampai membuat mockup logo klien. Yang penting mau belajar dan terbuka menerima revisi dari mentor kreatif.'],
+      ['Software apa saja yang dipakai?', 'Adobe Photoshop & Illustrator, CorelDRAW/Figma untuk desain, CapCut/Premiere Pro untuk video, serta Canva Pro untuk kebutuhan konten cepat media sosial.'],
+      ['Proyek apa yang didapat selama PKL/magang DKV?', 'Proyek nyata seperti foto & video produk souvenir corporate, desain mockup logo klien, desain siap cetak untuk kemasan, sampai mengisi akun media sosial resmi @sakasouvenir.id, @sakapackaging, dan @sakagroup_.'],
+      ['Apakah bisa ikut di bagian produksi juga, bukan cuma desain?', 'Bisa. Peserta DKV bisa ditempatkan di Divisi Konten (foto, video, desain) atau Divisi Produksi yang mirip teknik grafika — mulai menaikkan bahan karton ke mesin potong, membuat SR kebutuhan bahan, sampai proses pengeleman mesin glowing, press baju/goodiebag/totebag, dan finishing mesin krising serta press mug.'],
+      ['Portofolio dan sertifikatnya seperti apa?', 'Portofolio berupa kumpulan foto, video, dan desain yang benar-benar tayang di kanal resmi perusahaan — bisa dicek linknya kapan saja. Peserta yang menyelesaikan periode juga mendapat sertifikat resmi dari CV. Saudagar Kaya Abadi.'],
+    ],
   },
   {
     slug: 'bdp',
@@ -165,19 +199,34 @@ export const programs = [
       'Menulis artikel blog ramah SEO dan deskripsi produk katalog yang jelas menjawab kebutuhan panitia/HRD.',
       'Menyusun kalender konten promosi mingguan bersama tim DKV/Multimedia.',
       'Menganalisis performa konten, interaksi audiens, serta merancang naskah follow-up calon pelanggan.',
+      'Menyusun kampanye penjualan dan strategi iklan di media sosial untuk produk souvenir/corporate gift.',
     ],
-    tools: ['Google Search Console', 'Google Trends & Keyword Planner', 'CMS Blog / WordPress', 'Google Sheets', 'WhatsApp Business'],
+    tools: ['Google Search Console', 'Google Trends & Keyword Planner', 'CMS Blog / WordPress', 'Meta/TikTok Ads Basics', 'Google Sheets', 'WhatsApp Business'],
     outcomes: [
       'Artikel SEO terpublikasi yang terindeks di mesin pencari Google.',
       'Kalender konten & naskah copywriting katalog souvenir corporate.',
-      'Laporan analisis kata kunci dan evaluasi kampanye pemasaran.',
+      'Laporan analisis kata kunci dan evaluasi kampanye pemasaran/iklan.',
     ],
     examples: [
       'Riset 20+ kata kunci potensial untuk kategori merchandise kantor di Jawa Timur.',
       'Menulis artikel panduan pemilihan souvenir acara yang terstruktur rapi.',
       'Menyusun skrip penawaran produk berdasarkan kategori anggaran klien.',
+      'Merancang kampanye iklan sosial media untuk satu kategori produk souvenir.',
     ],
-    prep: 'Siapkan contoh tulisan promosi, rencana konten, atau pemahaman dasar media sosial dan pemasaran online. Kemauan menulis dan riset sangat membantu.',
+    prep: 'Siapkan contoh tulisan promosi, rencana konten, atau pemahaman dasar media sosial dan pemasaran online. Kemauan menulis dan riset sangat membantu. Tidak perlu pengalaman jualan sambil live dulu.',
+    curriculum: [
+      { phase: 'Fase 1 · Riset Dasar', weeks: 'Minggu 1–2', detail: 'Belajar riset kata kunci, mengenal Google Search Console, Trends, dan cara membaca data kompetitor.' },
+      { phase: 'Fase 2 · Produksi Konten', weeks: 'Minggu 3–4', detail: 'Menulis artikel SEO dan copywriting katalog produk souvenir/corporate gift.' },
+      { phase: 'Fase 3 · Kampanye & Iklan', weeks: 'Minggu 5–6', detail: 'Menyusun kampanye penjualan dan strategi iklan media sosial untuk satu kategori produk.' },
+      { phase: 'Fase 4 · Evaluasi Performa', weeks: 'Minggu 7 dst. (menyesuaikan durasi sekolah/kampus)', detail: 'Menganalisis hasil kampanye & artikel, merekap halaman yang naik posisi pencarian.' },
+    ],
+    programFaqs: [
+      ['Harus punya pengalaman jualan atau live dulu buat ikut PKL/magang BDP di sini?', 'Tidak perlu. Kamu dibimbing dari riset kata kunci dasar sampai menulis artikel dan menyusun strategi kampanye — tanpa harus pernah jualan sambil live sebelumnya.'],
+      ['Proyek konkret apa yang dikerjakan?', 'Riset 20+ kata kunci untuk kategori merchandise tertentu, menulis artikel SEO yang benar-benar terbit, dan menyusun kampanye iklan sosial media untuk satu produk souvenir/corporate gift.'],
+      ['Apakah belajar pasang iklan juga, bukan cuma nulis artikel?', 'Ya. Selain konten artikel dan SEO, kamu juga ikut menyusun strategi kampanye penjualan dan iklan di media sosial untuk produk souvenir dan corporate gift.'],
+      ['Kerja BDP di sini kerja sendiri atau bareng divisi lain?', 'Bareng. Kamu berkolaborasi dengan tim DKV/Multimedia untuk kalender konten serta foto/video, dan dengan tim web (RPL/Informatika) untuk data performa SEO.'],
+      ['Portofolio dan sertifikatnya apa?', 'Artikel yang benar-benar tayang dan bisa dicek rankingnya di Google, laporan hasil kampanye, serta sertifikat resmi dari CV. Saudagar Kaya Abadi.'],
+    ],
   },
   {
     slug: 'informatika',
@@ -198,7 +247,7 @@ export const programs = [
       'Membuat skrip atau sistem otomasi pengelolaan data katalog produk, harga paket, dan rekap prospek.',
       'Melakukan riset teknologi web terbaru dan menyusun dokumentasi teknis untuk tim internal.',
     ],
-    tools: ['TypeScript / JavaScript', 'Astro / Next.js / PHP', 'Google Search Console & Analytics', 'Python / Spreadsheet Automation', 'Git'],
+    tools: ['TypeScript / JavaScript', 'Astro / Next.js / PHP', 'AI Coding Assistant', 'Google Search Console & Analytics', 'Python / Spreadsheet Automation', 'Git'],
     outcomes: [
       'Implementasi fitur atau optimasi teknis website dengan metrik sebelum-sesudah.',
       'Dashboard atau skrip otomasi data yang dipakai tim operasional.',
@@ -209,7 +258,20 @@ export const programs = [
       'Mengolah data kata kunci dan trafik menjadi laporan peluang konten bulanan.',
       'Membuat generator kalkulasi estimasi paket souvenir berbasis web/spreadsheet.',
     ],
-    prep: 'Siapkan CV ringkas, 1–2 proyek kuliah yang bisa dijelaskan alurnya, serta informasi target SKS dan tenggat laporan dari kampus.',
+    prep: 'Siapkan CV ringkas, 1–2 proyek kuliah yang bisa dijelaskan alurnya, serta informasi target SKS dan tenggat laporan dari kampus. Belum lancar SEO teknis juga tetap dibimbing dari nol.',
+    curriculum: [
+      { phase: 'Fase 1 · Onboarding Teknis', weeks: 'Minggu 1–2', detail: 'Pengenalan arsitektur website perusahaan, dasar structured data/SEO teknis, dan tools Search Console & Analytics.' },
+      { phase: 'Fase 2 · Optimasi Website Live', weeks: 'Minggu 3–5', detail: 'Mengerjakan audit dan perbaikan teknis pada website produksi yang sudah berjalan (bukan simulasi), dibantu AI coding assistant.' },
+      { phase: 'Fase 3 · Otomasi & Data', weeks: 'Minggu 6–7', detail: 'Membuat skrip/otomasi pengolahan data katalog, harga paket, atau rekap prospek untuk tim operasional.' },
+      { phase: 'Fase 4 · Laporan & Portofolio', weeks: 'Minggu 8 dst. (menyesuaikan durasi kampus)', detail: 'Menyusun laporan metrik sebelum-sesudah dan dokumentasi proyek untuk kebutuhan laporan magang/skripsi.' },
+    ],
+    programFaqs: [
+      ['Latar belakang saya belum kuat di SEO teknis, apa masih bisa ikut magang Informatika di sini?', 'Bisa. Kamu dibimbing dari dasar structured data, sitemap, dan cara membaca data Search Console, lalu naik ke audit dan perbaikan teknis website sungguhan.'],
+      ['Fokusnya cuma ngoding atau ada sisi analisis data juga?', 'Dua-duanya. Selain membangun/menyempurnakan fitur website, kamu juga mengolah data performa pencarian dan membuat otomasi sederhana untuk operasional katalog dan laporan.'],
+      ['Proyek yang dikerjakan nyata atau simulasi?', 'Nyata. Kamu ikut mengoptimasi website live milik perusahaan yang sudah dipakai untuk mendatangkan calon pelanggan, bukan proyek latihan kosong.'],
+      ['Alat yang dipakai apa saja?', 'TypeScript/JavaScript, Astro/Next.js/PHP, AI coding assistant, Google Search Console & Analytics, serta Python/spreadsheet untuk otomasi data.'],
+      ['Portofolio dan sertifikatnya seperti apa?', 'Laporan metrik sebelum-sesudah dari optimasi yang kamu kerjakan, dokumentasi teknis, serta sertifikat resmi dari CV. Saudagar Kaya Abadi di akhir periode.'],
+    ],
   },
   {
     slug: 'tkj',
@@ -229,19 +291,35 @@ export const programs = [
       'Mendokumentasikan topologi jaringan lokal kantor, pembagian akses Wi-Fi, dan manajemen bandwidth tim.',
       'Membantu konfigurasi dasar hosting, DNS domain, backup website, dan manajemen aset file digital bersama tim web.',
       'Menyusun inventaris perangkat IT, printer label pengiriman, dan log pemeliharaan berkala.',
+      'Membantu tim Digital Marketing: riset kata kunci dasar, menyusun kalender konten, mengunggah foto produk, serta mem-posting artikel blog.',
     ],
-    tools: ['MikroTik / Router Management', 'Windows & Linux Basics', 'cPanel / DNS & Hosting', 'Network Diagnostics', 'Google Sheets'],
+    tools: ['MikroTik / Router Management', 'Windows & Linux Basics', 'cPanel / DNS & Hosting', 'Network Diagnostics', 'Google Sheets', 'CMS Blog & Search Console'],
     outcomes: [
       'Dokumentasi topologi jaringan dan inventaris perangkat kantor.',
       'Log pemeliharaan perangkat serta prosedur backup aset digital.',
       'Pengalaman praktis mengelola hosting/domain untuk website produksi.',
+      'Pengalaman membantu publikasi artikel/konten yang benar-benar tayang di web perusahaan.',
     ],
     examples: [
       'Memetakan ulang jaringan kerja ruang digital marketing dan studio foto.',
       'Menyiapkan prosedur backup rutin aset foto produk dan database website.',
       'Melakukan troubleshooting koneksi printer label di area packaging produksi.',
+      'Membantu unggah dan rapikan artikel blog sebelum dipublikasikan tim BDP/konten.',
     ],
-    prep: 'Siapkan catatan praktikum jaringan dasar, pemahaman troubleshooting PC/jaringan, dan rasa ingin tahu tinggi terhadap infrastruktur web.',
+    prep: 'Siapkan catatan praktikum jaringan dasar, pemahaman troubleshooting PC/jaringan, dan rasa ingin tahu tinggi terhadap infrastruktur web. Tertarik dunia digital marketing jadi nilai plus.',
+    curriculum: [
+      { phase: 'Fase 1 · Dasar Operasional IT Kantor', weeks: 'Minggu 1–2', detail: 'Pengecekan perangkat, pemeliharaan software, dan pengenalan topologi jaringan kantor/studio.' },
+      { phase: 'Fase 2 · Dukungan Digital Marketing', weeks: 'Minggu 3–4', detail: 'Membantu riset kata kunci dasar, menyusun kalender konten, serta mengunggah foto dan artikel blog.' },
+      { phase: 'Fase 3 · Dokumentasi & Pemeliharaan', weeks: 'Minggu 5–6', detail: 'Backup aset digital, pengecekan domain/hosting, dan penyusunan inventaris perangkat.' },
+      { phase: 'Fase 4 · Evaluasi Gabungan', weeks: 'Minggu 7 dst. (menyesuaikan durasi sekolah/kampus)', detail: 'Evaluasi gabungan sisi infrastruktur IT dan kontribusi konten/digital marketing.' },
+    ],
+    programFaqs: [
+      ['PKL jurusan TKJ di sini kerjanya di lapangan/panas-panasan narik kabel?', 'Tidak melulu di lapangan. Peserta TKJ di sini lebih banyak bekerja di ruang kantor, membantu Divisi Digital Marketing (riset kata kunci, kalender konten, posting artikel) selain tugas IT dasar seperti pengecekan jaringan dan perangkat kerja.'],
+      ['Kalau bukan jaringan terus, kerjanya apa saja?', 'Kamu tetap belajar dasar jaringan dan perangkat, tapi juga dilibatkan membantu riset kata kunci, menyusun kalender konten, mengunggah foto/artikel, dan mengecek status indexing halaman.'],
+      ['Proyek nyata apa yang dikerjakan?', 'Dokumentasi topologi jaringan kantor dan studio, prosedur backup aset digital, serta membantu publikasi artikel blog perusahaan yang benar-benar tayang.'],
+      ['Alat yang dipakai apa saja?', 'MikroTik/router management, dasar Windows & Linux, cPanel/DNS hosting, ditambah Google Sheets dan Search Console untuk sisi digital marketing.'],
+      ['Portofolio dan sertifikatnya apa?', 'Dokumentasi jaringan dan inventaris perangkat, bukti kontribusi pada artikel/konten yang tayang, serta sertifikat resmi dari CV. Saudagar Kaya Abadi.'],
+    ],
   },
   {
     slug: 'perkantoran',
@@ -274,7 +352,36 @@ export const programs = [
       'Merapikan sistem penamaan arsip invoice dan surat jalan bulanan.',
     ],
     prep: 'Biasakan penggunaan dasar Excel/Google Sheets, ketelitian tinggi dalam pencatatan, dan kesiapan bekerja sama lintas tim di area produksi.',
+    curriculum: [
+      { phase: 'Fase 1 · Onboarding Administrasi', weeks: 'Minggu 1–2', detail: 'Pengenalan alur pesanan corporate, format pencatatan, dan sistem arsip digital perusahaan.' },
+      { phase: 'Fase 2 · Praktik Pencatatan Order', weeks: 'Minggu 3–4', detail: 'Merekap data pesanan souvenir (spesifikasi, jumlah, tenggat) dan menyusun penawaran harga.' },
+      { phase: 'Fase 3 · QC & Koordinasi Produksi', weeks: 'Minggu 5–6', detail: 'Membantu quality control, pelabelan packaging, dan koordinasi status order dengan Divisi Produksi.' },
+      { phase: 'Fase 4 · Rekap & Evaluasi', weeks: 'Minggu 7 dst. (menyesuaikan durasi sekolah/kampus)', detail: 'Menyusun rekap stok bahan dan laporan operasional mingguan sebagai bahan evaluasi dan laporan PKL.' },
+    ],
+    programFaqs: [
+      ['PKL jurusan Perkantoran di sini cuma ngetik dan fotokopi?', 'Tidak. Fokusnya pada pencatatan order corporate, quality control (QC) produksi, pengarsipan dokumen, dan rekap operasional yang benar-benar dipakai bisnis — bukan tugas administratif kosong.'],
+      ['Proyek nyata apa yang dikerjakan?', 'Tabel pelacakan status produksi 10+ order corporate, checklist QC packaging, dan sistem penamaan arsip invoice/surat jalan bulanan.'],
+      ['Tools yang dipakai apa saja?', 'Microsoft Excel/Google Sheets, Microsoft Word/Docs, Google Drive untuk arsip, serta checklist QC produksi.'],
+      ['Kerja sendiri atau koordinasi dengan divisi lain?', 'Koordinasi. Kamu bekerja sama dengan Divisi Produksi untuk update status order dan dengan tim Digital Marketing untuk data penawaran/katalog.'],
+      ['Portofolio dan sertifikatnya seperti apa?', 'Template rekap order dan laporan operasional yang kamu susun sendiri sebagai bukti kompetensi, serta sertifikat resmi dari CV. Saudagar Kaya Abadi.'],
+    ],
   },
+];
+
+/**
+ * Studi kasus proyek website nyata yang dikerjakan peserta magang jurusan RPL & Informatika.
+ * Domain ini adalah situs produksi/live milik grup usaha, bukan simulasi. Atribusi nama alumni
+ * per proyek menyusul setelah dikonfirmasi pemilik usaha.
+ */
+export const webProjectCaseStudies = [
+  { domain: 'hampherslebaran.biz.id', url: 'https://hampherslebaran.biz.id', focus: 'Katalog hampers Lebaran corporate' },
+  { domain: 'hampherscorporate.web.id', url: 'https://hampherscorporate.web.id', focus: 'Katalog hampers corporate' },
+  { domain: 'souvenirlebaran.web.id', url: 'https://souvenirlebaran.web.id', focus: 'Katalog souvenir Lebaran' },
+  { domain: 'souvenirwisuda.web.id', url: 'https://souvenirwisuda.web.id', focus: 'Katalog souvenir wisuda' },
+  { domain: 'souvenirpernikahan.web.id', url: 'https://souvenirpernikahan.web.id', focus: 'Katalog souvenir pernikahan' },
+  { domain: 'parcellebaran.web.id', url: 'https://parcellebaran.web.id', focus: 'Katalog parcel Lebaran' },
+  { domain: 'goodiebag.web.id', url: 'https://goodiebag.web.id', focus: 'Katalog goodie bag corporate' },
+  { domain: 'totebag.my.id', url: 'https://totebag.my.id', focus: 'Katalog tote bag custom' },
 ];
 
 /**
