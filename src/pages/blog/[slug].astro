@@ -16,6 +16,7 @@ import {
 } from 'lucide';
 import { brand, whatsapp } from '../../content';
 import { articles, portal, crumb } from '../../portal';
+import { escapeText, mobileChunks } from '../../readable';
 
 export function getStaticPaths() {
   return articles.map((article) => ({ params: { slug: article.slug }, props: { article } }));
@@ -192,7 +193,7 @@ const customGraph = [
         <!-- RINGKASAN INTI -->
         <section class="summary-box" aria-label="Ringkasan Inti">
           <div class="summary-label">RINGKASAN</div>
-          <p>{article.lead}</p>
+          <p set:html={mobileChunks(escapeText(article.lead))} />
           {article.summaryBullets && article.summaryBullets.length > 0 && (
             <ul class="summary-list">
               {article.summaryBullets.map((item) => <li>{item}</li>)}
@@ -216,7 +217,7 @@ const customGraph = [
         {article.sections.map((section) => (
           <section id={section.id} class="article-section">
             <h2>{section.heading}</h2>
-            {section.paragraphs.map((paragraph) => <p set:html={paragraph} />)}
+            {section.paragraphs.map((paragraph) => <p set:html={mobileChunks(paragraph)} />)}
             {section.image && (
               <figure class="article-cover">
                 <img src={section.image.src} alt={section.image.alt} width={section.image.width} height={section.image.height} loading="lazy" decoding="async" />
@@ -254,11 +255,11 @@ const customGraph = [
             {section.quote && (
               <blockquote class="article-quote">{section.quote}</blockquote>
             )}
-            {section.afterParagraphs && section.afterParagraphs.map((paragraph) => <p set:html={paragraph} />)}
+            {section.afterParagraphs && section.afterParagraphs.map((paragraph) => <p set:html={mobileChunks(paragraph)} />)}
             {section.subSections && section.subSections.map((sub) => (
               <div>
                 <h3 class="article-subhead">{sub.heading}</h3>
-                {sub.paragraphs.map((p) => <p set:html={p} />)}
+                {sub.paragraphs.map((p) => <p set:html={mobileChunks(p)} />)}
               </div>
             ))}
             {section.tip && (
@@ -296,7 +297,7 @@ const customGraph = [
               {article.faqs.map(([q, a]) => (
                 <details>
                   <summary>{q} <Plus size={20} aria-hidden="true" /></summary>
-                  <p>{a}</p>
+                  <p set:html={mobileChunks(escapeText(a))} />
                 </details>
               ))}
             </div>
@@ -307,7 +308,7 @@ const customGraph = [
         {article.closingSection && (
           <section id={article.closingSection.id} class="article-section">
             <h2>{article.closingSection.heading}</h2>
-            {article.closingSection.paragraphs.map((paragraph) => <p set:html={paragraph} />)}
+            {article.closingSection.paragraphs.map((paragraph) => <p set:html={mobileChunks(paragraph)} />)}
           </section>
         )}
 
