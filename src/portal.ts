@@ -234,6 +234,308 @@ export interface Article {
 
 export const articles: Article[] = [
 {
+  "slug": "tugas-pkl-jurusan-mplb",
+  "category": "PKL SMK",
+  "title": "Tugas PKL Jurusan MPLB dan Persiapan Penempatan Operasional",
+  "metaTitle": "Tugas PKL Jurusan MPLB dan Persiapan Penempatan Operasional",
+  "description": "Tugas PKL jurusan MPLB meliputi rekap pesanan, arsip dokumen, cek QC, dan pengemasan. Lihat contoh kerja serta laporannya, lalu daftar sekarang.",
+  "thumbnail": "/blog/tugas-pkl-jurusan-mplb.webp",
+  "thumbnailAlt": "Siswi mengerjakan tugas PKL jurusan MPLB dengan memeriksa kotak kemasan bersama pembimbing yang memegang tabel rekap",
+  "publishedAt": "25 Desember 2026",
+  "datePublished": "2026-12-25T09:15:00+07:00",
+  "dateModified": "2026-12-25T09:15:00+07:00",
+  "readTime": "7 menit baca",
+  "lead": "Tugas PKL jurusan MPLB di perusahaan meliputi rekap pesanan, arsip dokumen, pengecekan QC, dan pengemasan. Hasilnya menjadi bukti kerja untuk laporan PKL.",
+  "summaryBullets": [
+    "Tugas utama: rekap pesanan, arsip dokumen, cek QC, dan bantu pengemasan.",
+    "Tools: Excel atau Google Sheets, Word atau Docs, Google Drive, dan checklist QC.",
+    "Hasil: template rekap order, struktur arsip, dan laporan operasional.",
+    "Modal awal: teliti, rapi mencatat, dan paham dasar spreadsheet.",
+    "Cocok untuk siswa MPLB, OTKP, dan Perkantoran."
+  ],
+  "sections": [
+    {
+      "id": "tugas-harian-mplb",
+      "heading": "Apa saja tugas PKL jurusan MPLB sehari-hari?",
+      "paragraphs": [
+        "Tugas PKL jurusan MPLB sehari-hari meliputi mencatat pesanan, mengarsipkan surat jalan dan penawaran, memeriksa kelengkapan barang, membantu pengemasan, serta merekap stok bahan bersama tim produksi.",
+        "Di <a href=\"https://magang.web.id/program/perkantoran/\">program PKL Perkantoran magang.web.id</a>, siswa masuk Divisi Produksi dan Administrasi Operasional. Barang yang diurus adalah souvenir pesanan kantor.",
+        "MPLB adalah singkatan Manajemen Perkantoran dan Layanan Bisnis. Sekolahmu mungkin masih memakai nama OTKP atau Perkantoran."
+      ],
+      "table": {
+        "headers": [
+          "Tugas",
+          "Yang kamu kerjakan",
+          "Bukti untuk laporan"
+        ],
+        "rows": [
+          [
+            "Rekap pesanan",
+            "Catat jenis barang, jumlah, dan tenggat kirim",
+            "Tabel rekap order"
+          ],
+          [
+            "Arsip dokumen",
+            "Simpan penawaran, surat jalan, dan bukti terima",
+            "Struktur folder arsip"
+          ],
+          [
+            "Cek QC",
+            "Cocokkan jumlah dan kondisi barang",
+            "Checklist yang terisi"
+          ],
+          [
+            "Pengemasan",
+            "Bantu pelabelan dan susunan isi paket",
+            "Foto proses yang diizinkan"
+          ],
+          [
+            "Rekap mingguan",
+            "Ringkas stok bahan dan status order",
+            "Laporan operasional"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Rekap pesanan, arsip dokumen, cek QC, dan pengemasan",
+          "paragraphs": [
+            "Rekap pesanan dimulai dari data yang masuk. Kamu menulis spesifikasi, jumlah, dan tanggal kirim ke spreadsheet.",
+            "Arsip dokumen berarti menyimpan berkas dengan nama yang seragam. Dengan begitu, orang lain bisa menemukannya tanpa bertanya.",
+            "QC adalah singkatan <em>quality control</em> atau pengecekan mutu. Kamu mencocokkan barang dengan daftar sebelum dikemas.",
+            "Pengemasan menutup alur kerja. Label yang salah bisa membuat paket terkirim ke alamat keliru."
+          ]
+        },
+        {
+          "heading": "Alur kegiatan dalam satu hari",
+          "paragraphs": [
+            "Hari dimulai dengan briefing pagi. Setelah itu, kamu mengerjakan tugas sesuai status pesanan yang sedang berjalan.",
+            "Sore harinya, kamu mengirim laporan harian. Gambaran lengkapnya ada di halaman <a href=\"https://magang.web.id/aktivitas-magang/\">aktivitas magang</a>."
+          ]
+        }
+      ],
+      "schemaDescription": "Tugas harian PKL MPLB meliputi rekap pesanan, arsip dokumen, cek QC, pengemasan, dan rekap mingguan."
+    },
+    {
+      "id": "contoh-pekerjaan-mplb",
+      "heading": "Contoh pekerjaan PKL MPLB di perusahaan",
+      "paragraphs": [
+        "Contoh pekerjaan PKL MPLB adalah menyusun tabel pelacakan status pesanan souvenir, mulai dari persiapan bahan, produksi, pengecekan mutu, pengemasan, hingga barang dikirim ke pemesan.",
+        "Contohnya bisa dilihat pada <a href=\"https://magang.web.id/portofolio/rekap-arsip-digital/\">proyek rekap order dan QC packaging</a>. Potongan datanya berupa simulasi, bukan data klien."
+      ],
+      "items": [
+        "<strong>Register order:</strong> memberi kode, jenis barang, jumlah, dan status pada setiap pesanan.",
+        "<strong>Penamaan arsip:</strong> menyeragamkan nama berkas invoice dan surat jalan bulanan.",
+        "<strong>Checklist QC:</strong> memeriksa paket seminar kit sebelum kotaknya ditutup.",
+        "<strong>Rekap stok:</strong> mencatat bahan masuk, terpakai, dan tersisa."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagian yang dikerjakan siswa dan data yang harus dijaga",
+          "paragraphs": [
+            "Pembagian kerja perlu jelas sejak hari pertama. Kamu membantu mencatat, sedangkan keputusan penting tetap di tangan pembimbing.",
+            "<strong>Siswa:</strong> mengisi rekap, merapikan arsip, mengecek jumlah barang, dan menempel label.",
+            "<strong>Pembimbing:</strong> menyetujui harga, isi penawaran, perubahan pesanan, dan jadwal kirim.",
+            "<strong>Data yang dijaga:</strong> nama klien, nomor kontak, alamat, harga, dan nilai invoice.",
+            "Jangan memotret layar yang berisi data tersebut. Untuk laporan, gantilah dengan nama dan angka contoh."
+          ]
+        },
+        {
+          "heading": "Contoh isi satu baris rekap",
+          "paragraphs": [
+            "Satu baris rekap bisa berisi “ORD-201, Seminar Kit, 150 pcs, QC dan Packaging”. Contoh ini hanya simulasi.",
+            "Dari baris itu, tim langsung tahu barang apa yang dikerjakan dan sudah sampai tahap mana."
+          ]
+        }
+      ],
+      "schemaDescription": "Contoh pekerjaan PKL MPLB mencakup register order, penamaan arsip, checklist QC, dan rekap stok."
+    },
+    {
+      "id": "tools-pkl-mplb",
+      "heading": "Tools apa saja yang dipakai saat PKL MPLB?",
+      "paragraphs": [
+        "Tools PKL MPLB di magang.web.id meliputi Microsoft Excel atau Google Sheets, Word atau Google Docs, Google Drive, checklist QC produksi, serta sistem resi pengiriman.",
+        "Kamu tidak harus mahir semuanya sejak awal. Mulailah dari spreadsheet, karena alat ini paling sering dipakai."
+      ],
+      "image": {
+        "src": "/galeri/pkl-jurusan-perkantoran-administrasi-order.webp",
+        "alt": "Siswi PKL jurusan Perkantoran mengelola administrasi order dan invoice di Malang",
+        "width": 1086,
+        "height": 1448
+      },
+      "table": {
+        "headers": [
+          "Tools",
+          "Dipakai untuk"
+        ],
+        "rows": [
+          [
+            "Excel atau Google Sheets",
+            "Rekap order, stok, dan status produksi"
+          ],
+          [
+            "Word atau Google Docs",
+            "Menyusun surat dan dokumen penawaran"
+          ],
+          [
+            "Google Drive",
+            "Menyimpan arsip digital per bulan"
+          ],
+          [
+            "Checklist QC",
+            "Mencatat hasil pengecekan barang"
+          ],
+          [
+            "Sistem resi",
+            "Mencatat pengiriman paket"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Fungsi spreadsheet yang perlu dilatih",
+          "paragraphs": [
+            "Latih empat hal dulu, yaitu mengurutkan data, memakai filter, menjumlahkan kolom, dan membuat pilihan <em>dropdown</em>.",
+            "Google menyediakan <a href=\"https://support.google.com/a/users/answer/9282959\" target=\"_blank\" rel=\"noopener\">panduan belajar Google Sheets</a>. Buka bagian panduan cepat, lalu coba dengan data buatanmu sendiri."
+          ]
+        }
+      ],
+      "schemaDescription": "Tools PKL MPLB meliputi Excel atau Google Sheets, Word atau Docs, Google Drive, checklist QC, dan sistem resi."
+    },
+    {
+      "id": "laporan-pkl-mplb",
+      "heading": "Bagaimana mengubah tugas harian menjadi laporan PKL MPLB?",
+      "paragraphs": [
+        "Tugas harian menjadi laporan PKL MPLB dengan memilih satu alur kerja, menjelaskan kondisi awal, menulis langkah, menyertakan bukti, lalu membahas hasil serta kendalanya.",
+        "Tulis jurnal pada hari yang sama. Catatan kecil lebih mudah dirangkai daripada mengingat kegiatan sebulan lalu."
+      ],
+      "orderedItems": [
+        "Pilih satu alur, misalnya rekap pesanan atau arsip surat jalan.",
+        "Tulis kondisi awal dan masalah yang ditemukan.",
+        "Jelaskan langkah kerjamu secara berurutan.",
+        "Lampirkan template kosong atau data simulasi.",
+        "Bandingkan kondisi sebelum dan sesudah dirapikan.",
+        "Tutup dengan kendala, pelajaran, dan saran."
+      ],
+      "subSections": [
+        {
+          "heading": "Contoh judul laporan PKL MPLB",
+          "paragraphs": [
+            "Judul yang baik menyebut pekerjaan dan objeknya. Contohnya, “Pengelolaan Rekap Pesanan Souvenir Menggunakan Google Sheets”.",
+            "Pilihan lain adalah “Penataan Arsip Digital Surat Jalan pada Divisi Produksi”.",
+            "Untuk tema mutu, coba “Prosedur Pengecekan Barang Sebelum Pengemasan Seminar Kit”."
+          ]
+        },
+        {
+          "heading": "Contoh satu catatan jurnal",
+          "paragraphs": [
+            "“Saya mencocokkan jumlah barang dengan daftar pesanan. Ada dua label tertukar, lalu saya melapor kepada pembimbing.”",
+            "“Label diganti sebelum paket ditutup. Besok saya menambahkan kolom pengecekan label.”",
+            "Catatan itu hanya contoh. Tulis kegiatan yang benar-benar kamu lakukan."
+          ]
+        }
+      ],
+      "schemaDescription": "Laporan PKL MPLB disusun dari satu alur kerja, kondisi awal, langkah, bukti, hasil, dan saran."
+    },
+    {
+      "id": "persiapan-pkl-mplb",
+      "heading": "Apa yang perlu disiapkan sebelum PKL MPLB dimulai?",
+      "paragraphs": [
+        "Sebelum PKL MPLB dimulai, siapkan kemampuan dasar spreadsheet, kebiasaan mencatat dengan teliti, target kompetensi sekolah, format jurnal, dan kesiapan bekerja bersama tim produksi.",
+        "Daftar ini membantu kesiapanmu. Ini bukan syarat resmi penerimaan peserta PKL."
+      ],
+      "items": [
+        "Buat tabel berisi sepuluh pesanan contoh, lalu urutkan berdasarkan tanggal.",
+        "Latih menulis pesan singkat yang jelas dan sopan.",
+        "Rapikan satu folder di laptop dengan nama berkas yang seragam.",
+        "Bawa daftar kompetensi dan periode PKL dari sekolah."
+      ],
+      "subSections": [
+        {
+          "heading": "Cek kesiapanmu dalam tiga pertanyaan",
+          "paragraphs": [
+            "Apakah kamu betah memeriksa angka dua kali? Ketelitian lebih penting daripada mengetik cepat.",
+            "Apakah kamu berani bertanya saat data kurang jelas? Menebak jumlah pesanan bisa merugikan tim.",
+            "Apakah kamu siap berpindah dari meja ke area produksi? Pekerjaan operasional tidak selalu di depan komputer."
+          ]
+        }
+      ],
+      "tip": "Buat satu tabel rekap contoh sebelum mulai. Tunjukkan kepada pembimbing agar tugas pertamamu sesuai dengan kemampuan.",
+      "schemaDescription": "Persiapan PKL MPLB mencakup latihan spreadsheet, ketelitian mencatat, komunikasi, dan format jurnal."
+    }
+  ],
+  "faqId": "faq-tugas-pkl-jurusan-mplb",
+  "faqHeading": "FAQ tugas PKL jurusan MPLB",
+  "faqIntro": "Pertanyaan yang sering muncul sebelum siswa MPLB, OTKP, atau Perkantoran memilih tempat PKL.",
+  "faqs": [
+    [
+      "Apakah PKL jurusan MPLB cuma mengetik dan fotokopi?",
+      "Tidak. Di magang.web.id, fokusnya adalah mencatat pesanan dan mengarsipkan dokumen. Kamu juga membantu pengecekan mutu serta merekap kegiatan operasional. Data tersebut dipakai dalam pekerjaan perusahaan sehari-hari. Karena itu, ketelitian sangat penting. Pembimbing akan memeriksa hasilmu sebelum dipakai oleh divisi lain."
+    ],
+    [
+      "Apakah siswa OTKP bisa mengikuti program yang sama?",
+      "Bisa. OTKP adalah nama jurusan yang dipakai sebelum MPLB di banyak sekolah. Materi kerjanya masih berdekatan, seperti surat, arsip, dan administrasi. Tulis nama jurusan sesuai surat dari sekolah. Sertakan juga daftar kompetensi yang harus dicapai. Admin akan membantu mencocokkannya dengan divisi yang tersedia."
+    ],
+    [
+      "Apakah harus jago Excel sebelum PKL MPLB?",
+      "Tidak harus jago. Kamu cukup mengenal cara mengisi tabel, mengurutkan data, dan memakai filter. Fase awal program berisi pengenalan alur pesanan serta format pencatatan. Setelah itu, kamu mulai merekap data dengan bimbingan. Latihan kecil sebelum masuk akan membuat hari pertamamu lebih ringan."
+    ],
+    [
+      "Apakah data pesanan boleh dimasukkan ke laporan PKL?",
+      "Data asli tidak boleh dimasukkan tanpa izin. Nama klien, alamat, harga, dan nomor kontak termasuk informasi perusahaan. Gunakan template kosong atau data simulasi sebagai gantinya. Tanyakan kepada pembimbing sebelum mengambil foto atau tangkapan layar. Cara ini tetap menunjukkan proses kerjamu dengan jelas kepada guru."
+    ],
+    [
+      "Apakah PKL MPLB di magang.web.id dipungut biaya?",
+      "Program ini tidak memungut biaya pendaftaran. Siapkan sendiri biaya pribadi, seperti transportasi, makan, dan tempat tinggal. Kegiatan umumnya berlangsung Senin sampai Jumat, pukul 08.00–16.00 WIB. Tanyakan periode yang masih tersedia sebelum sekolah menerbitkan surat pengantar. Bicarakan juga rencananya dengan orang tua."
+    ]
+  ],
+  "closingSection": {
+    "id": "daftar-pkl-mplb",
+    "heading": "Cara daftar PKL jurusan MPLB di Malang",
+    "paragraphs": [
+      "Daftar PKL jurusan MPLB di Malang dengan mempelajari halaman program, mencocokkan kompetensi sekolah, mengisi formulir pendaftaran, lalu menunggu konfirmasi penempatan dari admin magang.web.id.",
+      "Mulailah dari <a href=\"https://magang.web.id/program/perkantoran/\">program PKL MPLB di Malang</a>. Bandingkan juga dengan <a href=\"https://magang.web.id/program/\">program jurusan lain</a>.",
+      "Kalau sudah cocok, <a href=\"https://magang.web.id/daftar/\">isi formulir pendaftaran PKL</a>. Tulis asal sekolah, jumlah siswa, dan periode PKL.",
+      "Masih ragu soal penempatan? <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">Tanya admin tentang PKL MPLB lewat WhatsApp</a>."
+    ],
+    "schemaDescription": "Pelajari program Perkantoran, cocokkan kompetensi sekolah, isi formulir, lalu tunggu konfirmasi penempatan."
+  },
+  "related": [
+    [
+      "Program PKL Perkantoran di Malang",
+      "/program/perkantoran/"
+    ],
+    [
+      "Contoh proyek rekap order",
+      "/portofolio/rekap-arsip-digital/"
+    ],
+    [
+      "Formulir pendaftaran PKL",
+      "/daftar/"
+    ]
+  ],
+  "aboutName": "Tugas PKL jurusan MPLB",
+  "itemList": {
+    "name": "Tugas PKL jurusan MPLB di perusahaan",
+    "items": [
+      "Merekap data pesanan",
+      "Mengarsipkan dokumen",
+      "Memeriksa mutu barang",
+      "Membantu pengemasan dan pelabelan",
+      "Menyusun rekap mingguan"
+    ]
+  },
+  "citations": [
+    "https://magang.web.id/program/perkantoran/",
+    "https://support.google.com/a/users/answer/9282959"
+  ],
+  "relatedLinks": [
+    "https://magang.web.id/program/perkantoran/",
+    "https://magang.web.id/program/",
+    "https://magang.web.id/daftar/"
+  ]
+},
+{
   "slug": "tugas-pkl-jurusan-bdp",
   "category": "PKL SMK",
   "title": "Tugas PKL Jurusan BDP dan Persiapan Penempatan Pemasaran",
