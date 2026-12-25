@@ -234,6 +234,315 @@ export interface Article {
 
 export const articles: Article[] = [
 {
+  "slug": "tugas-pkl-jurusan-bdp",
+  "category": "PKL SMK",
+  "title": "Tugas PKL Jurusan BDP dan Persiapan Penempatan Pemasaran",
+  "metaTitle": "Tugas PKL Jurusan BDP dan Persiapan Penempatan Pemasaran",
+  "description": "Tugas PKL jurusan BDP meliputi riset kata kunci, menulis artikel, dan menyusun kalender konten. Lihat contoh proyek dan laporannya, lalu daftar.",
+  "thumbnail": "/blog/tugas-pkl-jurusan-bdp.webp",
+  "thumbnailAlt": "Siswi mengerjakan tugas PKL jurusan BDP dengan memilih foto produk dan kalender konten bersama pembimbing",
+  "publishedAt": "25 Desember 2026",
+  "datePublished": "2026-12-25T08:15:00+07:00",
+  "dateModified": "2026-12-25T08:15:00+07:00",
+  "readTime": "7 menit baca",
+  "lead": "Tugas PKL jurusan BDP di perusahaan meliputi riset kata kunci, penulisan artikel, deskripsi katalog, dan kalender konten. Hasilnya menjadi bahan laporan PKL.",
+  "summaryBullets": [
+    "Tugas utama: riset kata kunci, tulis artikel, isi katalog, dan susun kalender konten.",
+    "Tools: Google Trends, Keyword Planner, Search Console, WordPress, dan Google Sheets.",
+    "Hasil: artikel, kalender konten, naskah promosi, dan laporan evaluasi.",
+    "Modal awal: satu contoh tulisan promosi dan kemauan melakukan riset.",
+    "Tidak perlu pengalaman jualan atau live sebelum mendaftar."
+  ],
+  "sections": [
+    {
+      "id": "tugas-harian-bdp",
+      "heading": "Apa saja tugas PKL jurusan BDP sehari-hari?",
+      "paragraphs": [
+        "Tugas PKL jurusan BDP sehari-hari meliputi mencari kata kunci, menulis artikel dan deskripsi produk, menyusun kalender konten, serta membaca hasil promosi bersama pembimbing.",
+        "Di <a href=\"https://magang.web.id/program/bdp/\">program PKL BDP magang.web.id</a>, siswa masuk Divisi Digital Marketing. Produk yang dipromosikan adalah souvenir dan seminar kit.",
+        "BDP adalah singkatan Bisnis Daring dan Pemasaran. Sekolahmu mungkin memakai nama Pemasaran atau Bisnis Digital."
+      ],
+      "table": {
+        "headers": [
+          "Tugas",
+          "Yang kamu kerjakan",
+          "Bukti untuk laporan"
+        ],
+        "rows": [
+          [
+            "Riset pasar",
+            "Kumpulkan kata kunci dan pertanyaan pembeli",
+            "Tabel kata kunci"
+          ],
+          [
+            "Artikel dan katalog",
+            "Tulis draf, lalu perbaiki sesuai masukan",
+            "Draf dan versi akhir"
+          ],
+          [
+            "Kalender konten",
+            "Atur topik, format, dan tanggal unggah",
+            "Kalender mingguan"
+          ],
+          [
+            "Evaluasi promosi",
+            "Catat klik, interaksi, dan pertanyaan masuk",
+            "Rekap hasil"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Riset kata kunci, artikel, katalog, dan kalender konten",
+          "paragraphs": [
+            "Kata kunci adalah kata yang diketik orang di mesin pencari. Contohnya, “souvenir seminar” atau “seminar kit kantor”.",
+            "Dari daftar itu, kamu memilih satu topik artikel. Isinya harus menjawab pertanyaan calon pembeli.",
+            "Deskripsi katalog lebih singkat. Kamu menulis bahan, ukuran, kegunaan, dan pilihan logo sesuai data produk.",
+            "Kalender konten mengatur kapan materi terbit. Kamu menyusunnya bersama tim DKV yang menyiapkan foto dan video.",
+            "Urutan ini hanya gambaran. Tugas harianmu mengikuti kebutuhan divisi dan arahan pembimbing."
+          ]
+        },
+        {
+          "heading": "Alur kegiatan dalam satu hari",
+          "paragraphs": [
+            "Hari dimulai dengan briefing pagi. Setelah itu, kamu mengerjakan proyek dan menerima masukan revisi.",
+            "Sebelum pulang, kamu mengirim laporan harian. Alur lengkapnya ada di halaman <a href=\"https://magang.web.id/aktivitas-magang/\">aktivitas magang</a>."
+          ]
+        }
+      ],
+      "schemaDescription": "Tugas harian PKL BDP meliputi riset kata kunci, artikel, katalog, kalender konten, dan evaluasi promosi."
+    },
+    {
+      "id": "contoh-proyek-bdp",
+      "heading": "Contoh proyek PKL BDP di perusahaan",
+      "paragraphs": [
+        "Contoh proyek PKL BDP adalah menyusun rencana konten satu bulan untuk katalog souvenir, mulai dari riset pembeli, pemilihan topik, hingga naskah ajakan konsultasi.",
+        "Contohnya bisa dilihat pada <a href=\"https://magang.web.id/portofolio/kalender-konten-katalog/\">proyek strategi konten dan katalog souvenir</a>. Di sana ada brief, proses, dan potongan kalender konten."
+      ],
+      "items": [
+        "<strong>Riset kata kunci:</strong> mencari 20 atau lebih kata kunci untuk kategori merchandise kantor.",
+        "<strong>Artikel panduan:</strong> menulis cara memilih souvenir untuk acara.",
+        "<strong>Skrip penawaran:</strong> menyusun kalimat promosi sesuai anggaran calon klien.",
+        "<strong>Rencana iklan:</strong> merancang kampanye media sosial untuk satu kategori produk."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagian yang dikerjakan siswa dan bagian yang disetujui pembimbing",
+          "paragraphs": [
+            "Pembagian kerja perlu jelas sejak awal. Kamu bebas mencoba ide, tetapi materi publik tetap diperiksa.",
+            "<strong>Siswa:</strong> mengumpulkan data, menulis draf, menyusun kalender, dan mencatat hasil.",
+            "<strong>Pembimbing:</strong> menyetujui harga, klaim produk, anggaran iklan, dan jadwal terbit.",
+            "<strong>Bersama:</strong> membahas revisi serta memilih ide yang layak dilanjutkan."
+          ]
+        },
+        {
+          "heading": "Pembagian tugas sesuai kesiapan",
+          "paragraphs": [
+            "<strong>Baru belajar:</strong> mulai dari mengumpulkan kata kunci dan merapikan data produk.",
+            "<strong>Sudah bisa menulis:</strong> lanjut ke deskripsi katalog dan artikel pendek.",
+            "<strong>Sudah paham konten:</strong> coba menyusun kalender dan rencana kampanye.",
+            "Sampaikan posisimu dengan jujur. Pembimbing akan lebih mudah memilih tugas pertama."
+          ]
+        }
+      ],
+      "schemaDescription": "Proyek PKL BDP mencakup riset kata kunci, artikel panduan, skrip penawaran, dan rencana kampanye."
+    },
+    {
+      "id": "tools-pkl-bdp",
+      "heading": "Tools apa saja yang dipakai saat PKL BDP?",
+      "paragraphs": [
+        "Tools PKL BDP di magang.web.id meliputi Google Trends, Keyword Planner, Search Console, WordPress, Google Sheets, WhatsApp Business, serta pengenalan dasar iklan Meta dan TikTok.",
+        "Kamu tidak harus menguasai semuanya sebelum masuk. Kenali dulu fungsi setiap alat."
+      ],
+      "image": {
+        "src": "/galeri/kursus-seo-riset-kata-kunci-pkl-bdp.webp",
+        "alt": "Kelas riset kata kunci untuk peserta PKL BDP dengan pemateri di depan layar presentasi",
+        "width": 1600,
+        "height": 914
+      },
+      "table": {
+        "headers": [
+          "Tools",
+          "Dipakai untuk"
+        ],
+        "rows": [
+          [
+            "Google Trends",
+            "Membandingkan minat pencarian antartopik"
+          ],
+          [
+            "Keyword Planner",
+            "Mencari ide kata kunci"
+          ],
+          [
+            "Search Console",
+            "Melihat klik dan tayangan dari pencarian Google"
+          ],
+          [
+            "WordPress",
+            "Menulis dan merapikan artikel"
+          ],
+          [
+            "Google Sheets",
+            "Menyimpan riset dan kalender konten"
+          ],
+          [
+            "WhatsApp Business",
+            "Mengenal katalog dan pesan calon pelanggan"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Mengenal SEO untuk siswa BDP",
+          "paragraphs": [
+            "SEO adalah cara membuat halaman lebih mudah ditemukan dan dipahami di mesin pencari. Fokusnya tetap membantu pembaca.",
+            "Kamu bisa membaca <a href=\"https://developers.google.com/search/docs/fundamentals/seo-starter-guide\" target=\"_blank\" rel=\"noopener\">panduan awal SEO dari Google</a>. Catat tiga istilah baru, lalu bahas bersama pembimbing."
+          ]
+        }
+      ],
+      "schemaDescription": "Tools PKL BDP meliputi Google Trends, Keyword Planner, Search Console, WordPress, Sheets, dan WhatsApp Business."
+    },
+    {
+      "id": "laporan-pkl-bdp",
+      "heading": "Bagaimana mengubah tugas harian menjadi laporan PKL BDP?",
+      "paragraphs": [
+        "Tugas harian menjadi laporan PKL BDP dengan memilih satu proyek, menjelaskan tujuan, menulis langkah kerja, menyertakan bukti, lalu membahas hasil dan kendalanya.",
+        "Tulis jurnal pada hari yang sama. Simpan juga versi awal supaya proses revisimu terlihat."
+      ],
+      "orderedItems": [
+        "Tulis tujuan promosi dan calon pembelinya.",
+        "Catat sumber data serta tanggal riset.",
+        "Simpan draf awal, masukan, dan versi akhir.",
+        "Rekap hasil yang boleh dibagikan.",
+        "Jelaskan kendala dan cara mengatasinya.",
+        "Tutup dengan pelajaran serta saran perbaikan."
+      ],
+      "subSections": [
+        {
+          "heading": "Contoh judul laporan PKL BDP",
+          "paragraphs": [
+            "Judul yang baik menyebut pekerjaan dan objeknya. Contohnya, “Riset Kata Kunci untuk Artikel Produk Souvenir Kantor”.",
+            "Pilihan lain adalah “Penyusunan Kalender Konten Katalog Seminar Kit Selama Satu Bulan”.",
+            "Untuk penulisan produk, coba “Penulisan Deskripsi Katalog Merchandise pada Website Perusahaan”."
+          ]
+        },
+        {
+          "heading": "Contoh satu catatan jurnal",
+          "paragraphs": [
+            "“Saya mengelompokkan kata kunci seminar kit berdasarkan pertanyaan pembeli. Pembimbing meminta saya menghapus topik yang sama.”",
+            "“Saya memilih topik cara memesan. Besok saya menulis kerangka artikelnya.”",
+            "Catatan itu hanya contoh. Tulis kegiatan yang benar-benar kamu lakukan."
+          ]
+        },
+        {
+          "heading": "Data yang perlu izin",
+          "paragraphs": [
+            "Jangan memasukkan nomor pelanggan, isi chat, atau anggaran iklan tanpa izin. Samarkan data tersebut sebelum laporan dikumpulkan."
+          ]
+        }
+      ],
+      "schemaDescription": "Laporan PKL BDP disusun dari tujuan promosi, sumber data, draf, revisi, hasil, dan pelajaran."
+    },
+    {
+      "id": "persiapan-pkl-bdp",
+      "heading": "Apa yang perlu disiapkan sebelum PKL BDP dimulai?",
+      "paragraphs": [
+        "Sebelum PKL BDP dimulai, siapkan contoh tulisan promosi, pemahaman dasar media sosial, target kompetensi sekolah, format jurnal, dan daftar kemampuan yang ingin dipelajari.",
+        "Daftar ini membantu kesiapanmu. Ini bukan syarat resmi penerimaan peserta PKL."
+      ],
+      "items": [
+        "Tulis satu deskripsi produk dengan bahasamu sendiri.",
+        "Buat rencana tiga konten untuk satu produk.",
+        "Latih membuat tabel sederhana di Google Sheets.",
+        "Bawa daftar kompetensi dan periode PKL dari sekolah.",
+        "Pilih satu kemampuan utama, misalnya menulis atau riset."
+      ],
+      "subSections": [
+        {
+          "heading": "Latihan singkat sebelum hari pertama",
+          "paragraphs": [
+            "Pilih satu barang di rumah. Tulis siapa pembelinya, masalahnya, dan alasan barang itu berguna.",
+            "Setelah itu, buat deskripsi tiga kalimat. Minta teman menandai bagian yang membingungkan."
+          ]
+        }
+      ],
+      "tip": "Bawa satu tulisan yang belum sempurna. Dari sana, pembimbing bisa melihat bagian yang perlu kamu latih lebih dulu.",
+      "schemaDescription": "Persiapan PKL BDP mencakup contoh tulisan promosi, latihan konten, tabel sederhana, dan format jurnal."
+    }
+  ],
+  "faqId": "faq-tugas-pkl-jurusan-bdp",
+  "faqHeading": "FAQ tugas PKL jurusan BDP",
+  "faqIntro": "Pertanyaan yang sering muncul sebelum siswa BDP atau Pemasaran memilih tempat PKL.",
+  "faqs": [
+    [
+      "Apakah siswa BDP harus punya pengalaman jualan sebelum PKL?",
+      "Tidak perlu. Kamu juga tidak harus pernah berjualan sambil live. Di magang.web.id, peserta dibimbing mulai dari riset kata kunci dasar. Setelah itu, kamu belajar menulis artikel dan menyusun rencana promosi. Bawa satu contoh tulisan supaya pembimbing bisa menentukan tugas awal yang cocok."
+    ],
+    [
+      "Apakah tugas PKL BDP hanya membuat konten media sosial?",
+      "Tidak. Media sosial hanya salah satu bagian dari pekerjaan. Kamu juga bisa meneliti kata kunci, menulis artikel, dan mengisi deskripsi katalog. Ada pula latihan menyusun skrip penawaran serta membaca hasil promosi. Pembagiannya mengikuti kebutuhan divisi, kemampuanmu, dan arahan pembimbing selama PKL."
+    ],
+    [
+      "Apa beda tugas PKL BDP dan DKV di bagian konten?",
+      "Siswa BDP lebih banyak mengurus riset, pesan promosi, naskah, dan jadwal konten. Siswa DKV menyiapkan foto, video, serta desainnya. Keduanya bekerja sama dalam satu kalender konten. Contohnya, siswa BDP menulis naskah produk. Siswa DKV lalu mengubah naskah itu menjadi video pendek."
+    ],
+    [
+      "Apakah siswa PKL BDP belajar memasang iklan?",
+      "Ya, pengenalan iklan termasuk dalam program BDP. Kamu belajar menyusun strategi kampanye untuk produk souvenir atau corporate gift. Anggaran dan penayangan iklan tetap memerlukan persetujuan pembimbing. Mulailah dari menentukan calon pembeli, pesan utama, dan tujuan kampanye. Catat alasan setiap pilihan untuk laporanmu."
+    ],
+    [
+      "Apakah PKL BDP di magang.web.id dipungut biaya?",
+      "Program ini tidak memungut biaya pendaftaran. Siapkan sendiri biaya pribadi seperti transportasi, makan, dan tempat tinggal. Jam kegiatan umumnya Senin sampai Jumat, pukul 08.00–16.00 WIB. Tanyakan periode yang tersedia sebelum sekolah membuat surat pengantar. Bicarakan juga rencananya dengan orang tua."
+    ]
+  ],
+  "closingSection": {
+    "id": "daftar-pkl-bdp",
+    "heading": "Cara daftar PKL jurusan BDP di Malang",
+    "paragraphs": [
+      "Daftar PKL jurusan BDP di Malang dengan mempelajari halaman program, mencocokkan target sekolah, mengisi formulir pendaftaran, lalu menunggu konfirmasi penempatan dari admin magang.web.id.",
+      "Mulailah dari <a href=\"https://magang.web.id/program/bdp/\">program PKL BDP di Malang</a>. Cocokkan contoh tugasnya dengan kompetensi dari sekolah.",
+      "Kalau sudah cocok, <a href=\"https://magang.web.id/daftar/\">isi formulir pendaftaran PKL</a>. Tulis asal sekolah, jumlah siswa, dan periode PKL.",
+      "Mau membahas target belajar? <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">Tanya admin tentang PKL BDP lewat WhatsApp</a>."
+    ],
+    "schemaDescription": "Pelajari program BDP, cocokkan target sekolah, isi formulir, lalu tunggu konfirmasi penempatan."
+  },
+  "related": [
+    [
+      "Program PKL BDP di Malang",
+      "/program/bdp/"
+    ],
+    [
+      "Contoh proyek kalender konten",
+      "/portofolio/kalender-konten-katalog/"
+    ],
+    [
+      "Formulir pendaftaran PKL",
+      "/daftar/"
+    ]
+  ],
+  "aboutName": "Tugas PKL jurusan BDP",
+  "itemList": {
+    "name": "Tugas PKL jurusan BDP di perusahaan",
+    "items": [
+      "Meneliti kata kunci dan calon pembeli",
+      "Menulis artikel",
+      "Menulis deskripsi katalog",
+      "Menyusun kalender konten",
+      "Mengevaluasi hasil promosi"
+    ]
+  },
+  "citations": [
+    "https://magang.web.id/program/bdp/",
+    "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+  ],
+  "relatedLinks": [
+    "https://magang.web.id/program/bdp/",
+    "https://magang.web.id/aktivitas-magang/",
+    "https://magang.web.id/daftar/"
+  ]
+},
+{
   "slug": "tugas-pkl-jurusan-tkj",
   "category": "PKL SMK",
   "title": "Tugas PKL Jurusan TKJ dan Persiapan bagi Siswa TJKT Pemula",
