@@ -234,6 +234,294 @@ export interface Article {
 
 export const articles: Article[] = [
 {
+  "slug": "tempat-kerja-praktik-informatika",
+  "category": "Kerja Praktik Mahasiswa",
+  "title": "Tempat Kerja Praktik Informatika lewat Proyek Sistem Web",
+  "metaTitle": "Tempat Kerja Praktik Informatika lewat Proyek Sistem Web",
+  "description": "Tempat kerja praktik Informatika di Malang dengan proyek website, SEO teknis, dan otomasi data. Cek contoh proyek serta laporannya, lalu daftar.",
+  "thumbnail": "/blog/tempat-kerja-praktik-informatika.webp",
+  "thumbnailAlt": "Dua mahasiswa di tempat kerja praktik Informatika melihat rancangan formulir web bersama pembimbing di depan dua monitor",
+  "publishedAt": "26 Desember 2026",
+  "datePublished": "2026-12-26T08:06:00+07:00",
+  "dateModified": "2026-12-26T08:06:00+07:00",
+  "readTime": "7 menit baca",
+  "lead": "Tempat kerja praktik Informatika di magang.web.id berada di Malang. Mahasiswa mengerjakan fitur website, SEO teknis, data pencarian, dan otomasi katalog perusahaan.",
+  "summaryBullets": [
+    "Tugas utama: fitur website, SEO teknis, analisis data, dan otomasi sederhana.",
+    "Contoh proyek: landing page katalog, form order, dan dashboard data pencarian.",
+    "Tools: TypeScript atau JavaScript, Astro, Next.js, PHP, Python, dan Git.",
+    "Hasil: dokumentasi teknis dan metrik sebelum serta sesudah perbaikan.",
+    "Cocok untuk mahasiswa Teknik Informatika dan Sistem Informasi."
+  ],
+  "sections": [
+    {
+      "id": "tugas-kerja-praktik-informatika",
+      "heading": "Apa saja tugas mahasiswa di tempat kerja praktik Informatika?",
+      "paragraphs": [
+        "Tugas kerja praktik Informatika di magang.web.id meliputi menyempurnakan fitur website, memperbaiki SEO teknis, membaca data pencarian, membuat otomasi katalog, dan menulis dokumentasi untuk tim internal.",
+        "Mahasiswa masuk Divisi Digital Marketing pada sisi web dan data. Rinciannya ada di <a href=\"https://magang.web.id/program/informatika/\">program magang Informatika</a>.",
+        "Kerja praktik sering disingkat KP. Sebagian kampus menyebutnya magang atau praktik kerja lapangan."
+      ],
+      "table": {
+        "headers": [
+          "Tugas",
+          "Yang kamu kerjakan",
+          "Bukti untuk laporan"
+        ],
+        "rows": [
+          [
+            "Fitur website",
+            "Menambah atau merapikan bagian halaman",
+            "Catatan perubahan kode"
+          ],
+          [
+            "SEO teknis",
+            "Memeriksa sitemap, canonical, dan schema",
+            "Daftar temuan dan perbaikan"
+          ],
+          [
+            "Analisis data",
+            "Membaca Search Console dan Analytics",
+            "Tabel prioritas halaman"
+          ],
+          [
+            "Otomasi",
+            "Membuat skrip untuk data katalog",
+            "Skrip dan cara pakainya"
+          ],
+          [
+            "Dokumentasi",
+            "Menulis panduan teknis untuk tim",
+            "Dokumen serah terima"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Fitur website, SEO teknis, data, dan otomasi",
+          "paragraphs": [
+            "Fitur website bisa berupa formulir, daftar produk, atau tombol permintaan harga. Kamu mulai dari kebutuhan pengguna, bukan dari kode.",
+            "SEO teknis membantu mesin pencari membaca halaman. Contohnya adalah data terstruktur JSON-LD, yaitu label isi halaman untuk mesin.",
+            "Pekerjaan data dimulai dari ekspor kueri pencarian. Setelah itu, kamu membersihkan baris ganda dan mencari halaman yang perlu diperbaiki.",
+            "Otomasi memangkas pekerjaan berulang. Misalnya, skrip Python merapikan daftar produk yang tadinya disusun satu per satu."
+          ]
+        }
+      ],
+      "schemaDescription": "Tugas kerja praktik Informatika meliputi fitur website, SEO teknis, analisis data, otomasi katalog, dan dokumentasi."
+    },
+    {
+      "id": "contoh-proyek-informatika",
+      "heading": "Contoh proyek kerja praktik Informatika di perusahaan",
+      "paragraphs": [
+        "Contoh proyek kerja praktik Informatika adalah landing page katalog dengan form order, dashboard data pencarian, audit SEO teknis, serta kalkulator estimasi paket souvenir berbasis web.",
+        "Pilih satu proyek utama yang selesai dalam periode kampus. Ruang lingkup kecil lebih mudah diuji dan dijelaskan saat sidang."
+      ],
+      "items": [
+        "<strong>Landing page dan form order:</strong> membuat katalog seminar kit yang nyaman dibuka di ponsel. Lihat <a href=\"https://magang.web.id/portofolio/prototipe-form-pendaftaran/\">contoh briefnya</a>.",
+        "<strong>Dashboard data pencarian:</strong> merangkum halaman yang sering tampil tetapi jarang diklik. Lihat <a href=\"https://magang.web.id/portofolio/dashboard-data-peminjaman/\">contoh dashboard analitik</a>.",
+        "<strong>Audit SEO teknis:</strong> memeriksa canonical, data terstruktur, dan kecepatan halaman.",
+        "<strong>Kalkulator paket:</strong> menghitung estimasi souvenir berdasarkan jumlah dan pilihan barang."
+      ],
+      "image": {
+        "src": "/galeri/pkl-jurusan-dkv-desain-grafis-malang.webp",
+        "alt": "Mahasiswa magang Informatika dan DKV mengerjakan proyek web serta desain visual di Malang",
+        "width": 1254,
+        "height": 1254
+      },
+      "subSections": [
+        {
+          "heading": "Ruang lingkup mahasiswa dan review pembimbing",
+          "paragraphs": [
+            "Batas kerja perlu ditulis sebelum kamu menyentuh kode. Cara ini mencegah proyek melebar di tengah periode.",
+            "<strong>Mahasiswa:</strong> menganalisis kebutuhan, membuat rancangan, menulis kode, menguji, dan mendokumentasikan hasil.",
+            "<strong>Pembimbing perusahaan:</strong> menetapkan prioritas, memberi akses, memeriksa hasil, dan menyetujui perubahan yang tayang.",
+            "<strong>Dosen pembimbing:</strong> memastikan topik, metode, dan laporan sesuai pedoman program studi."
+          ]
+        },
+        {
+          "heading": "Contoh skenario uji form order",
+          "paragraphs": [
+            "Kosongkan kolom jumlah order, lalu kirim formulir. Hasil yang diharapkan adalah pesan bahwa kolom itu wajib diisi.",
+            "Buka halaman pada lebar layar 375 piksel. Daftar produk harus tetap rapi tanpa geser ke samping."
+          ]
+        }
+      ],
+      "schemaDescription": "Contoh proyek meliputi landing page katalog, dashboard data pencarian, audit SEO teknis, dan kalkulator paket."
+    },
+    {
+      "id": "tools-kerja-praktik",
+      "heading": "Tools apa saja yang dipakai saat kerja praktik Informatika?",
+      "paragraphs": [
+        "Tools kerja praktik Informatika di magang.web.id mencakup TypeScript atau JavaScript, Astro, Next.js, PHP, Python, Git, Google Search Console, Google Analytics, dan asisten kode AI.",
+        "Kamu tidak perlu menguasai semuanya. Tools akan mengikuti proyek yang disepakati bersama pembimbing."
+      ],
+      "table": {
+        "headers": [
+          "Tools",
+          "Dipakai untuk"
+        ],
+        "rows": [
+          [
+            "TypeScript atau JavaScript",
+            "Interaksi halaman dan logika form"
+          ],
+          [
+            "Astro, Next.js, atau PHP",
+            "Membangun halaman website"
+          ],
+          [
+            "Python atau spreadsheet",
+            "Merapikan dan mengolah data"
+          ],
+          [
+            "Search Console dan Analytics",
+            "Membaca performa halaman"
+          ],
+          [
+            "Git",
+            "Menyimpan riwayat perubahan kode"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Bahan belajar sebelum mulai",
+          "paragraphs": [
+            "Ulangi dasar HTML, CSS, dan JavaScript lebih dulu. <a href=\"https://developer.mozilla.org/en-US/docs/Learn_web_development\" target=\"_blank\" rel=\"noopener\">MDN Learn web development</a> menyediakan modul berurutan, termasuk formulir web dan pengujian.",
+            "Asisten AI boleh membantu menulis kode. Namun, kamu tetap harus bisa menjelaskan setiap baris yang dipakai."
+          ]
+        }
+      ],
+      "schemaDescription": "Tools meliputi TypeScript atau JavaScript, Astro, Next.js, PHP, Python, Git, Search Console, dan Analytics."
+    },
+    {
+      "id": "laporan-kerja-praktik",
+      "heading": "Bagaimana mengubah proyek menjadi laporan kerja praktik?",
+      "paragraphs": [
+        "Proyek menjadi laporan kerja praktik dengan menulis masalah awal, kebutuhan pengguna, rancangan, proses pembuatan, hasil pengujian, perbandingan sebelum dan sesudah, serta batasan yang tersisa.",
+        "Simpan bukti sejak minggu pertama. Kondisi awal sulit direkam lagi setelah halaman diperbaiki."
+      ],
+      "orderedItems": [
+        "Rekam kondisi awal melalui tangkapan layar atau angka yang diizinkan.",
+        "Tulis kebutuhan pengguna dan batas proyek.",
+        "Buat rancangan alur, tampilan, atau struktur data.",
+        "Jelaskan bagian kode yang kamu kerjakan sendiri.",
+        "Susun tabel uji berisi langkah, harapan, dan hasil.",
+        "Tutup dengan kendala, batasan, dan saran lanjutan."
+      ],
+      "subSections": [
+        {
+          "heading": "Contoh judul laporan kerja praktik Informatika",
+          "paragraphs": ["Judul perlu menyebut sistem, teknologi, dan objeknya. Contohnya, “Pengembangan Landing Page Katalog Souvenir Berbasis Astro”.", "Untuk topik data, coba “Perancangan Dashboard Data Pencarian untuk Prioritas Perbaikan Halaman”.", "Pilihan lain adalah “Otomasi Pengolahan Data Produk Menggunakan Python”. Sesuaikan judul dengan pekerjaan yang benar-benar kamu lakukan."]
+        },
+        {
+          "heading": "Data yang tidak boleh masuk laporan",
+          "paragraphs": [
+            "Jangan mencantumkan kata sandi, kunci API, data pelanggan, atau harga internal. Gunakan data simulasi dan samarkan bagian sensitif.",
+            "Mintalah izin sebelum melampirkan kode atau grafik performa. Simpan persetujuannya bersama berkas laporan."
+          ]
+        }
+      ],
+      "schemaDescription": "Laporan disusun dari masalah awal, kebutuhan, rancangan, proses, pengujian, hasil, dan batasan."
+    },
+    {
+      "id": "persiapan-kerja-praktik",
+      "heading": "Apa yang perlu disiapkan sebelum mengajukan kerja praktik?",
+      "paragraphs": [
+        "Sebelum mengajukan kerja praktik, siapkan CV ringkas, satu atau dua proyek kuliah, target SKS, tenggat laporan kampus, periode kegiatan, dan gambaran topik yang diminati.",
+        "Proyek kuliah tidak harus besar. Pembimbing perlu melihat cara kamu memecahkan masalah dan menjelaskan alurnya."
+      ],
+      "items": [
+        "Rapikan repositori dan tulis cara menjalankan proyek.",
+        "Siapkan penjelasan dua menit tentang peranmu dalam tim.",
+        "Tanyakan format proposal dan surat pengantar kepada prodi.",
+        "Catat jadwal kuliah atau ujian yang masih berjalan."
+      ],
+      "subSections": [
+        {
+          "heading": "Pilih divisi dari hasil yang ingin dibawa pulang",
+          "paragraphs": [
+            "Pilih jalur web bila targetmu berupa fitur atau halaman. Pilih jalur data bila laporanmu membahas analisis dan dashboard.",
+            "Masih membandingkan bidang? Baca halaman <a href=\"https://magang.web.id/tempat-magang-malang/\">tempat magang di Malang</a> sebelum menulis proposal."
+          ]
+        }
+      ],
+      "tip": "Tulis satu kalimat masalah sebelum memilih teknologi. Contohnya, calon pembeli kesulitan membandingkan paket melalui ponsel.",
+      "schemaDescription": "Persiapan mencakup CV, proyek kuliah, target SKS, tenggat laporan, periode, dan topik."
+    }
+  ],
+  "faqId": "faq-kerja-praktik-informatika",
+  "faqHeading": "FAQ kerja praktik Informatika",
+  "faqIntro": "Pertanyaan yang sering muncul dari mahasiswa Informatika dan Sistem Informasi sebelum mengajukan KP.",
+  "faqs": [
+    [
+      "Apakah mahasiswa Sistem Informasi bisa ikut kerja praktik di sini?",
+      "Bisa. Program Informatika terbuka untuk mahasiswa Teknik Informatika, Sistem Informasi, dan bidang komputasi terkait. Mahasiswa Sistem Informasi dapat memilih topik analisis kebutuhan, dashboard, atau otomasi data. Bawa pedoman prodi saat berdiskusi. Pembimbing akan membantu mencocokkan topik dengan pekerjaan yang tersedia di perusahaan."
+    ],
+    [
+      "Apakah proyek kerja praktiknya nyata atau hanya simulasi?",
+      "Proyeknya nyata. Mahasiswa ikut mengoptimasi website milik perusahaan yang sudah berjalan. Beberapa angka di halaman portofolio memang berupa contoh simulasi. Angka itu dipakai untuk menjelaskan bentuk hasil kerja. Gunakan data dari proyekmu sendiri saat menulis laporan. Pastikan pembimbing mengizinkan data tersebut ditampilkan."
+    ],
+    [
+      "Apakah harus sudah menguasai Astro atau Next.js?",
+      "Tidak harus. Dasar HTML, CSS, dan JavaScript sudah cukup untuk memulai. Fase awal berisi pengenalan arsitektur website dan SEO teknis. Kamu lalu belajar tools yang sesuai dengan proyek. Sampaikan kemampuanmu dengan jujur saat mendaftar. Informasi itu membantu pembimbing menentukan tugas pertama yang masuk akal."
+    ],
+    [
+      "Berapa lama kerja praktik Informatika berlangsung?",
+      "Durasinya mengikuti ketentuan kampus dan kesepakatan dengan perusahaan. Alur program dibagi menjadi empat fase. Fase laporan dimulai sekitar minggu kedelapan dan dapat disesuaikan. Tuliskan tanggal mulai, tanggal selesai, dan target jam dalam formulir. Tunggu konfirmasi tertulis sebelum mengurus tempat tinggal atau perjalanan ke Malang."
+    ],
+    [
+      "Apakah kerja praktik di magang.web.id dipungut biaya?",
+      "Tidak ada biaya pendaftaran untuk program ini. Kamu tetap menyiapkan biaya pribadi seperti transportasi, makan, dan tempat tinggal. Kegiatan umumnya berjalan Senin sampai Jumat, pukul 08.00–16.00 WIB. Kegiatan dilakukan langsung di Malang. Peserta yang menyelesaikan periode dengan baik menerima penilaian dan sertifikat."
+    ]
+  ],
+  "closingSection": {
+    "id": "cara-mengajukan-kp",
+    "heading": "Cara mengajukan kerja praktik Informatika di Malang",
+    "paragraphs": [
+      "Ajukan kerja praktik Informatika di Malang dengan mempelajari program, menyiapkan topik, mengisi formulir, lalu menunggu konfirmasi periode serta pembimbing dari admin magang.web.id.",
+      "Baca dulu <a href=\"https://magang.web.id/program/informatika/\">detail program Informatika</a>. Cocokkan fase kegiatannya dengan proposal dan tenggat laporan kampus.",
+      "Sesudah itu, <a href=\"https://magang.web.id/daftar/\">isi formulir pendaftaran</a>. Cantumkan kampus, prodi, periode, dan topik yang kamu minati.",
+      "Ingin membahas topik lebih dulu? <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">Diskusikan rencana kerja praktik lewat WhatsApp</a>."
+    ],
+    "schemaDescription": "Pelajari program, siapkan topik, isi formulir, lalu tunggu konfirmasi periode dan pembimbing."
+  },
+  "related": [
+    [
+      "Program magang Informatika di Malang",
+      "/program/informatika/"
+    ],
+    [
+      "Contoh proyek landing page dan form order",
+      "/portofolio/prototipe-form-pendaftaran/"
+    ],
+    [
+      "Tempat magang di Malang",
+      "/tempat-magang-malang/"
+    ]
+  ],
+  "aboutName": "Tempat kerja praktik Informatika",
+  "itemList": {
+    "name": "Tugas kerja praktik Informatika di perusahaan",
+    "items": [
+      "Menyempurnakan fitur website",
+      "Memperbaiki SEO teknis",
+      "Menganalisis data pencarian",
+      "Membuat otomasi data katalog",
+      "Menulis dokumentasi teknis"
+    ]
+  },
+  "citations": [
+    "https://magang.web.id/program/informatika/",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+  ],
+  "relatedLinks": [
+    "https://magang.web.id/program/informatika/",
+    "https://magang.web.id/portofolio/prototipe-form-pendaftaran/",
+    "https://magang.web.id/tempat-magang-malang/"
+  ]
+},
+{
   "slug": "tugas-pkl-jurusan-mplb",
   "category": "PKL SMK",
   "title": "Tugas PKL Jurusan MPLB dan Persiapan Penempatan Operasional",
