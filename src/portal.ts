@@ -234,6 +234,286 @@ export interface Article {
 
 export const articles: Article[] = [
 {
+  "slug": "tempat-pkl-fotografi-produk",
+  "category": "PKL SMK",
+  "title": "Tempat PKL Fotografi Produk di Studio Merchandise untuk DKV",
+  "metaTitle": "Tempat PKL Fotografi Produk di Studio Merchandise untuk DKV",
+  "description": "Tempat PKL fotografi produk di Malang untuk siswa DKV. Pelajari brief, lighting, warna, seleksi, dan portofolio fotonya, lalu daftar programnya.",
+  "thumbnail": "/blog/tempat-pkl-fotografi-produk.webp",
+  "thumbnailAlt": "Dua siswa di tempat PKL fotografi produk memotret tumbler dan kotak hadiah dengan reflektor bersama pembimbing studio",
+  "publishedAt": "26 Desember 2026",
+  "datePublished": "2026-12-26T09:04:00+07:00",
+  "dateModified": "2026-12-26T09:04:00+07:00",
+  "readTime": "7 menit baca",
+  "lead": "Tempat PKL fotografi produk yang baik punya brief jelas, alat studio, dan pembimbing. Di magang.web.id, siswa DKV memotret souvenir perusahaan di Malang.",
+  "summaryBullets": [
+    "Minta contoh brief sebelum memilih tempat PKL.",
+    "Periksa siapa yang membimbing lighting, komposisi, dan warna.",
+    "Pastikan ada tahap seleksi dan editing, bukan hanya memotret.",
+    "Tanyakan foto mana yang boleh masuk portofolio.",
+    "Pemula boleh mendaftar karena dasar pemotretan dibimbing mentor."
+  ],
+  "sections": [
+    {
+      "id": "brief-foto-produk",
+      "heading": "Apa isi brief foto di tempat PKL fotografi produk?",
+      "paragraphs": [
+        "Brief foto produk adalah catatan tugas yang menjelaskan barang, tujuan foto, jumlah hasil, rasio gambar, gaya visual, dan tenggat sebelum siswa mulai memotret.",
+        "Brief membuat penilaian lebih adil. Kamu dan pembimbing memakai ukuran hasil yang sama.",
+        "Tempat PKL yang siap biasanya bisa menunjukkan contoh brief. Jika belum ada, tanyakan bagaimana tugas foto diberikan setiap hari."
+      ],
+      "table": {
+        "headers": [
+          "Bagian brief",
+          "Contoh isi"
+        ],
+        "rows": [
+          [
+            "Produk",
+            "Satu paket gift set perusahaan"
+          ],
+          [
+            "Tujuan",
+            "Katalog website dan media sosial"
+          ],
+          [
+            "Jumlah hasil",
+            "6 foto produk"
+          ],
+          [
+            "Rasio",
+            "16:9 atau 4:3 untuk web, 4:5 untuk feed"
+          ],
+          [
+            "Catatan",
+            "Logo terbaca, latar bersih"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Contoh brief gift set dan batas penerapannya",
+          "paragraphs": [
+            "Contoh pada tabel mengikuti <a href=\"https://magang.web.id/portofolio/identitas-visual-acara/\">simulasi proyek foto produk</a> di halaman portofolio. Brief itu juga meminta mockup logo dan video pendek.",
+            "Angka tersebut adalah simulasi, bukan target untuk semua peserta. Jumlah foto sebenarnya mengikuti produk dan kesepakatan dengan pembimbing.",
+            "Produk baru yang belum diluncurkan perlu dijaga. Jangan mengunggahnya ke akun pribadi sebelum mendapat izin."
+          ]
+        }
+      ],
+      "schemaDescription": "Brief foto produk memuat barang, tujuan, jumlah hasil, rasio, gaya visual, dan tenggat."
+    },
+    {
+      "id": "lighting-dan-komposisi",
+      "heading": "Bagaimana memeriksa lighting dan komposisi foto produk?",
+      "paragraphs": [
+        "Lighting dan komposisi diperiksa dari bayangan, pantulan, posisi produk, serta ruang kosong di sekitarnya, lalu dibandingkan dengan tujuan foto yang tertulis dalam brief.",
+        "Lighting berarti pengaturan cahaya. Komposisi berarti cara menata benda di dalam bingkai foto.",
+        "<a href=\"https://www.adobe.com/creativecloud/photography/discover/product-photography\" target=\"_blank\" rel=\"noopener\">Panduan foto produk Adobe</a> menyarankan softbox atau light tent. Keduanya menyebarkan cahaya sehingga bayangan keras berkurang."
+      ],
+      "orderedItems": [
+        "Bersihkan debu, sidik jari, dan label yang menempel.",
+        "Pasang kamera di tripod, lalu kunci sudut terbaik.",
+        "Atur lampu utama, kemudian tambahkan reflektor di sisi gelap.",
+        "Ambil satu foto uji dan periksa di layar besar.",
+        "Potret beberapa sudut agar bentuk produk terlihat."
+      ],
+      "image": {
+        "src": "/galeri/pkl-jurusan-dkv-foto-produk-studio.webp",
+        "alt": "Siswi PKL jurusan DKV memotret produk souvenir hardbox di mini studio Malang",
+        "width": 1600,
+        "height": 914
+      },
+      "subSections": [
+        {
+          "heading": "Checklist bukti lighting dan komposisi",
+          "paragraphs": [
+            "Simpan foto uji pertama dan foto akhir. Perbandingan keduanya menunjukkan apa yang kamu pelajari.",
+            "<strong>Bayangan:</strong> lembut dan tidak menutupi logo.",
+            "<strong>Pantulan:</strong> lampu tidak membentuk bercak putih pada tumbler atau kemasan mengilap.",
+            "<strong>Bingkai:</strong> produk tegak, tidak terpotong, dan punya ruang untuk teks katalog.",
+            "<strong>Catatan:</strong> posisi lampu ditulis agar foto berikutnya konsisten."
+          ]
+        }
+      ],
+      "schemaDescription": "Lighting dan komposisi diperiksa dari bayangan, pantulan, posisi produk, dan ruang kosong."
+    },
+    {
+      "id": "warna-produk",
+      "heading": "Mengapa warna produk penting saat PKL fotografi studio?",
+      "paragraphs": [
+        "Warna produk penting karena calon pembeli menilai barang dari foto, sehingga warna yang meleset dapat menimbulkan salah paham antara pelanggan dan tim produksi.",
+        "Merchandise perusahaan sering memakai warna merek. Biru tua yang berubah menjadi hitam bisa membuat klien ragu.",
+        "Mulailah dari white balance, yaitu pengaturan agar warna putih tampak netral. Gunakan jenis lampu yang sama selama satu sesi."
+      ],
+      "items": [
+        "Letakkan produk asli di dekat layar saat mengedit.",
+        "Hindari mencampur cahaya jendela dan lampu studio.",
+        "Potret kertas putih atau abu-abu sebagai acuan awal.",
+        "Gunakan pengaturan yang sama untuk satu seri produk."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagaimana membedakan data aktual dan contoh warna produk?",
+          "paragraphs": [
+            "Data aktual berasal dari barang fisik, kode warna, atau berkas desain yang disetujui. Contoh warna hanya membantu membayangkan hasil.",
+            "Tandai mockup dengan jelas. Mockup adalah gambar tiruan yang menunjukkan letak logo sebelum produk dibuat.",
+            "Warna di layar ponsel dan laptop bisa berbeda. Karena itu, mintalah pembimbing menyetujui warna memakai produk aslinya."
+          ]
+        }
+      ],
+      "schemaDescription": "Warna produk perlu dicocokkan dengan barang fisik agar pelanggan dan tim produksi tidak salah paham."
+    },
+    {
+      "id": "seleksi-dan-editing",
+      "heading": "Bagaimana menilai seleksi dan editing foto PKL?",
+      "paragraphs": [
+        "Seleksi dan editing dinilai dari alasan memilih foto, kerapian hasil, kesesuaian warna, serta kemampuan siswa menjelaskan setiap perubahan kepada pembimbing studio atau guru.",
+        "Seleksi berarti memilih foto terbaik dari banyak jepretan. Satu sudut cukup diwakili satu foto yang tajam.",
+        "Editing merapikan foto, bukan mengubah bentuk barang. Jangan menghapus cacat yang memang ada pada produk."
+      ],
+      "table": {
+        "headers": [
+          "Tahap",
+          "Yang diperiksa"
+        ],
+        "rows": [
+          [
+            "Seleksi",
+            "Fokus tajam dan logo terbaca"
+          ],
+          [
+            "Koreksi dasar",
+            "Terang, white balance, dan kemiringan"
+          ],
+          [
+            "Pembersihan",
+            "Debu kecil dan noda latar"
+          ],
+          [
+            "Ekspor",
+            "Rasio, ukuran, dan nama berkas"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Siapa yang bertanggung jawab atas seleksi dan editing?",
+          "paragraphs": [
+            "<strong>Siswa:</strong> memilih foto awal, mengedit, dan mencatat alasannya.",
+            "<strong>Pembimbing studio:</strong> memberi revisi dan menentukan foto yang boleh tayang.",
+            "<strong>Guru pembimbing:</strong> mencocokkan kegiatan dengan tujuan belajar dan format laporan sekolah.",
+            "Program DKV memakai Photoshop, Illustrator, dan Canva Pro. Aplikasi yang kamu pakai mengikuti tugas dari mentor."
+          ]
+        }
+      ],
+      "schemaDescription": "Seleksi dan editing dinilai dari alasan memilih, kerapian, kesesuaian warna, dan penjelasan perubahan."
+    },
+    {
+      "id": "portofolio-foto-pkl",
+      "heading": "Apa yang perlu dikonfirmasi tentang portofolio foto?",
+      "paragraphs": [
+        "Konfirmasikan foto yang boleh dibagikan, cara mencantumkan peranmu, batas penyebutan nama klien, serta format berkas yang dapat dibawa pulang setelah masa PKL selesai.",
+        "Portofolio kecil sudah cukup bila ceritanya jelas. Pilih karya yang menunjukkan proses, bukan sekadar jumlah."
+      ],
+      "items": [
+        "Satu foto utama dengan latar bersih.",
+        "Satu foto detail logo atau bahan.",
+        "Satu perbandingan sebelum dan sesudah editing.",
+        "Satu paragraf tentang brief, peran, dan kendala."
+      ],
+      "subSections": [
+        {
+          "heading": "Menindaklanjuti portofolio melalui kanal resmi",
+          "paragraphs": [
+            "Lihat <a href=\"https://magang.web.id/portofolio/\">contoh proyek di halaman portofolio</a> untuk memahami susunan brief dan hasil. Beberapa angkanya berupa simulasi.",
+            "Suasana kerja harian bisa kamu lihat di <a href=\"https://magang.web.id/aktivitas-magang/\">galeri aktivitas magang</a>. Bandingkan dengan tugas yang ingin kamu pelajari.",
+            "Izin tayang sebaiknya tertulis. Pesan singkat dari pembimbing dapat disimpan bersama laporan."
+          ]
+        },
+        {
+          "heading": "Bukti yang bisa diperiksa sebelum mendaftar",
+          "paragraphs": [
+            "Halaman <a href=\"https://magang.web.id/program/dkv/\">program PKL DKV</a> mencantumkan tugas foto, video, mockup, dan katalog. Alat studionya juga disebutkan di sana.",
+            "Kuota dan periode bisa berubah. Tunggu konfirmasi admin sebelum mengurus surat atau tempat tinggal."
+          ]
+        }
+      ],
+      "tip": "Tulis peranmu dengan jujur. Contohnya, “Saya mengatur reflektor dan mengedit warna”, bukan “Saya mengerjakan seluruh katalog”.",
+      "schemaDescription": "Konfirmasikan izin berbagi foto, peran, nama klien, dan format berkas portofolio."
+    }
+  ],
+  "faqId": "faq-pkl-fotografi-produk",
+  "faqHeading": "FAQ PKL fotografi produk",
+  "faqIntro": "Pertanyaan yang sering muncul dari siswa DKV dan Multimedia sebelum memilih PKL di studio foto.",
+  "faqs": [
+    [
+      "Apakah harus punya kamera sendiri untuk PKL fotografi produk?",
+      "Program DKV mencantumkan kamera dan studio lighting sebagai alat kerja. Jadi, jangan membeli kamera dulu sebelum bertanya kepada admin. Jika sudah punya, tanyakan apakah perangkat pribadi boleh dipakai. Laptop juga sebaiknya dikonfirmasi lebih dulu. Admin dapat menjelaskan alat yang tersedia pada periode PKL kamu."
+    ],
+    [
+      "Apakah pemula boleh ikut PKL fotografi studio?",
+      "Boleh. Peserta DKV tidak harus sudah mahir. Mentor membimbing dari dasar, termasuk komposisi foto produk dan editing sederhana. Kamu tetap perlu mau belajar dan menerima revisi. Siapkan tiga sampai lima karya sebagai bahan perkenalan. Foto tugas sekolah atau proyek pribadi sudah cukup untuk memulai."
+    ],
+    [
+      "Apa beda foto katalog dan foto media sosial?",
+      "Foto katalog menampilkan produk dengan latar bersih dan bentuk yang jelas. Rasio yang umum dipakai adalah 16:9 atau 4:3. Foto media sosial lebih bebas memakai properti dan suasana. Untuk feed, contoh brief kami memakai rasio 4:5. Tentukan kebutuhan itu sebelum memotret agar produk tidak terpotong."
+    ],
+    [
+      "Berapa lama PKL fotografi produk berlangsung?",
+      "Durasinya mengikuti ketentuan sekolah dan kesepakatan dengan perusahaan. Dua minggu pertama berisi pengenalan studio, software, dan alur produksi. Minggu ketiga sampai kelima berisi praktik konten. Tahap akhir dipakai untuk menyusun portofolio dan evaluasi. Tulis tanggal mulai dan selesai saat mendaftar agar jadwalnya bisa dicocokkan."
+    ],
+    [
+      "Apakah PKL fotografi produk di magang.web.id berbayar?",
+      "Pendaftaran program ini gratis. Kamu tetap menyiapkan biaya pribadi, misalnya transportasi, makan, dan tempat tinggal. Kegiatan umumnya berlangsung Senin sampai Jumat, pukul 08.00–16.00 WIB. Peserta yang menyelesaikan periode dengan baik menerima penilaian dan sertifikat. Format penilaiannya mengikuti kebutuhan dari sekolah kamu."
+    ]
+  ],
+  "closingSection": {
+    "id": "langkah-berikutnya",
+    "heading": "Langkah berikutnya sebelum memilih PKL foto produk",
+    "paragraphs": [
+      "Pilih PKL foto produk setelah membaca program, menyiapkan karya, mencatat pertanyaan tentang brief dan portofolio, lalu meminta konfirmasi periode kepada admin magang.web.id.",
+      "Mulailah dari <a href=\"https://magang.web.id/program/dkv/\">halaman program DKV</a>. Cocokkan tugasnya dengan tujuan belajar dari sekolah.",
+      "Jika sudah cocok, <a href=\"https://magang.web.id/daftar/\">isi formulir pendaftaran</a>. Tulis sekolah, jurusan, periode, dan minatmu pada foto produk.",
+      "Masih ragu soal alat atau portofolio? <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">Tanyakan PKL foto produk lewat WhatsApp</a>."
+    ],
+    "schemaDescription": "Baca program, siapkan karya, catat pertanyaan, lalu minta konfirmasi periode."
+  },
+  "related": [
+    [
+      "Program PKL DKV di Malang",
+      "/program/dkv/"
+    ],
+    [
+      "Simulasi proyek foto produk dan mockup",
+      "/portofolio/identitas-visual-acara/"
+    ],
+    [
+      "Galeri aktivitas magang",
+      "/aktivitas-magang/"
+    ]
+  ],
+  "aboutName": "Tempat PKL fotografi produk",
+  "itemList": {
+    "name": "Hal yang diperiksa sebelum memilih PKL fotografi produk",
+    "items": [
+      "Brief foto produk",
+      "Lighting dan komposisi",
+      "Kesesuaian warna produk",
+      "Seleksi dan editing",
+      "Izin portofolio foto"
+    ]
+  },
+  "citations": [
+    "https://magang.web.id/program/dkv/",
+    "https://www.adobe.com/creativecloud/photography/discover/product-photography"
+  ],
+  "relatedLinks": [
+    "https://magang.web.id/program/dkv/",
+    "https://magang.web.id/portofolio/",
+    "https://magang.web.id/aktivitas-magang/"
+  ]
+},
+{
   "slug": "tempat-kerja-praktik-informatika",
   "category": "Kerja Praktik Mahasiswa",
   "title": "Tempat Kerja Praktik Informatika lewat Proyek Sistem Web",
