@@ -234,6 +234,320 @@ export interface Article {
 
 export const articles: Article[] = [
 {
+  "slug": "pkl-seo-untuk-siswa-smk",
+  "category": "PKL SMK",
+  "title": "PKL SEO untuk Siswa SMK lewat Riset Keyword Souvenir Kantor",
+  "metaTitle": "PKL SEO untuk Siswa SMK lewat Riset Keyword Souvenir Kantor",
+  "description": "PKL SEO untuk siswa SMK di Malang mengajarkan intent pencarian, riset kata kunci, brief, dan review artikel. Cek tugas dan buktinya, lalu daftar.",
+  "thumbnail": "/blog/pkl-seo-untuk-siswa-smk.webp",
+  "thumbnailAlt": "Siswa PKL SEO untuk siswa SMK mengelompokkan kata kunci dengan kertas tempel warna bersama pembimbing di depan laptop",
+  "publishedAt": "28 Desember 2026",
+  "datePublished": "2026-12-28T09:00:00+07:00",
+  "dateModified": "2026-12-28T09:00:00+07:00",
+  "readTime": "7 menit baca",
+  "lead": "PKL SEO untuk siswa SMK cocok bila tugasnya jelas, dari membaca maksud pencarian sampai review artikel. Di magang.web.id, bahan latihannya adalah produk souvenir kantor.",
+  "summaryBullets": [
+    "SEO adalah cara membuat halaman mudah ditemukan lewat mesin pencari.",
+    "Mulailah dari maksud pencarian, bukan dari daftar kata yang panjang.",
+    "Minta contoh brief sebelum memilih tempat PKL.",
+    "Catat sumber setiap angka dan fakta produk.",
+    "Pemula boleh ikut karena riset dasar dibimbing dari awal."
+  ],
+  "sections": [
+    {
+      "id": "intent-pencarian",
+      "heading": "Apa yang perlu diketahui tentang intent pencarian?",
+      "paragraphs": [
+        "Intent pencarian adalah maksud seseorang saat mengetik kata kunci, misalnya belajar, membandingkan, atau memesan barang, sehingga jenis halaman harus menyesuaikan maksud itu.",
+        "Dalam PKL SEO untuk siswa SMK, intent dipelajari lebih dulu. Artikel yang salah sasaran sulit membantu pembaca.",
+        "Bayangkan kamu menjaga toko. Orang yang bertanya soal bahan butuh penjelasan, bukan langsung nota pembelian."
+      ],
+      "table": {
+        "headers": [
+          "Contoh pencarian",
+          "Maksudnya",
+          "Halaman yang cocok"
+        ],
+        "rows": [
+          [
+            "apa itu seminar kit",
+            "Ingin belajar",
+            "Artikel penjelasan"
+          ],
+          [
+            "ide souvenir kantor",
+            "Mencari pilihan",
+            "Artikel daftar ide"
+          ],
+          [
+            "beda tumbler dan mug untuk hadiah",
+            "Membandingkan",
+            "Artikel perbandingan"
+          ],
+          [
+            "pesan tote bag logo perusahaan",
+            "Ingin memesan",
+            "Halaman produk"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Contoh konkret intent pencarian dan batas penerapannya",
+          "paragraphs": [
+            "Tabel di atas adalah contoh latihan untuk katalog merchandise. Isinya bukan data jumlah pencarian.",
+            "Satu kata kunci kadang punya dua maksud. Buka halaman hasil Google, lalu lihat jenis halaman yang paling sering muncul.",
+            "Hasil Google dapat berubah menurut waktu dan lokasi. Tulis tanggal pengecekan supaya pembimbing bisa menilai catatanmu."
+          ]
+        }
+      ],
+      "schemaDescription": "Intent pencarian adalah maksud di balik kata kunci dan menentukan jenis halaman yang dibuat."
+    },
+    {
+      "id": "riset-kata-kunci",
+      "heading": "Bagaimana memeriksa riset kata kunci?",
+      "paragraphs": [
+        "Riset kata kunci diperiksa dari asal datanya, kesesuaian dengan produk, kelompok maksud pencarian, tanggal pengambilan, dan alasan siswa memilih satu topik untuk ditulis lebih dulu.",
+        "Halaman <a href=\"https://magang.web.id/program/bdp/\">program PKL BDP</a> mencantumkan riset 20+ kata kunci merchandise kantor sebagai contoh tugas. Tools-nya meliputi Google Trends dan Keyword Planner.",
+        "<a href=\"https://developers.google.com/search/docs/fundamentals/seo-starter-guide\" target=\"_blank\" rel=\"noopener\">Panduan SEO dari Google</a> menyarankan memikirkan kata yang mungkin dicari pembaca. Pembaca ahli dan pemula bisa memakai istilah berbeda."
+      ],
+      "orderedItems": [
+        "Tulis satu produk, misalnya tote bag kantor.",
+        "Kumpulkan pertanyaan yang mungkin diajukan panitia atau HRD.",
+        "Cek istilahnya di Google Trends dan Keyword Planner.",
+        "Kelompokkan kata yang maksudnya sama.",
+        "Pilih satu kata utama untuk satu halaman."
+      ],
+      "image": {
+        "src": "/galeri/kursus-seo-riset-kata-kunci-pkl-bdp.webp",
+        "alt": "Kelas PKL riset keyword untuk peserta BDP dengan pemateri di depan layar presentasi",
+        "width": 1600,
+        "height": 914
+      },
+      "subSections": [
+        {
+          "heading": "Checklist bukti riset kata kunci",
+          "paragraphs": [
+            "Bukti yang rapi memudahkan guru membaca hasil kerjamu. Simpan semuanya dalam satu Google Sheets.",
+            "<strong>Sumber:</strong> nama tools dan tanggal data diambil.",
+            "<strong>Kelompok:</strong> kata yang maksudnya sama berada dalam satu baris topik.",
+            "<strong>Keputusan:</strong> alasan satu topik dipilih atau ditunda.",
+            "<strong>Pemilik tugas:</strong> siapa yang meriset dan siapa yang memeriksa."
+          ]
+        },
+        {
+          "heading": "Contoh mengelompokkan kata kunci katalog",
+          "paragraphs": [
+            "Misalnya kamu menemukan “souvenir seminar”, “isi seminar kit”, dan “ide seminar kit”. Tiga kata itu belum tentu membutuhkan tiga artikel.",
+            "“Isi seminar kit” dan “ide seminar kit” bisa dijawab dalam satu panduan. “Souvenir seminar” mungkin lebih cocok menuju halaman katalog.",
+            "Tulis alasan pengelompokan itu di kolom terpisah. Pembimbing dapat melihat cara berpikirmu, bukan hanya hasil akhirnya.",
+            "Contoh ini memakai jenis produk pada website. Volume pencariannya sengaja tidak ditulis karena harus diambil langsung dari tools."
+          ]
+        }
+      ],
+      "schemaDescription": "Riset kata kunci diperiksa dari sumber data, kesesuaian produk, kelompok maksud, tanggal, dan alasan pemilihan."
+    },
+    {
+      "id": "brief-seo",
+      "heading": "Mengapa brief SEO penting dalam program PKL SEO?",
+      "paragraphs": [
+        "Brief SEO penting karena menjadi kesepakatan tertulis tentang pembaca, kata kunci, isi, sumber, dan tenggat, sehingga siswa serta pembimbing menilai artikel dengan ukuran yang sama.",
+        "Tanpa brief, revisi mudah berputar-putar. Kamu mengira artikel sudah selesai, sedangkan pembimbing mengharapkan isi yang berbeda."
+      ],
+      "table": {
+        "headers": [
+          "Bagian brief",
+          "Contoh isi"
+        ],
+        "rows": [
+          [
+            "Pembaca",
+            "Panitia seminar di kampus"
+          ],
+          [
+            "Kata utama",
+            "ide seminar kit"
+          ],
+          [
+            "Pertanyaan inti",
+            "Barang apa yang paling berguna bagi peserta?"
+          ],
+          [
+            "Sumber",
+            "Halaman katalog dan catatan tim produksi"
+          ],
+          [
+            "Ajakan",
+            "Baca program atau hubungi admin"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Bagaimana membedakan data aktual dan contoh brief SEO?",
+          "paragraphs": [
+            "Data aktual punya sumber yang bisa dibuka kembali. Contoh brief hanya memperlihatkan susunan tugas.",
+            "Lihat <a href=\"https://magang.web.id/portofolio/kalender-konten-katalog/\">simulasi kalender konten katalog</a> di halaman portofolio. Contohnya memuat topik, hari terbit, dan target aksi.",
+            "Beri label “contoh” pada angka latihan. Jangan memindahkannya ke laporan sebagai hasil nyata."
+          ]
+        }
+      ],
+      "schemaDescription": "Brief SEO menyepakati pembaca, kata kunci, isi, sumber, dan tenggat sebelum artikel ditulis."
+    },
+    {
+      "id": "validasi-sumber",
+      "heading": "Bagaimana menilai validasi sumber?",
+      "paragraphs": [
+        "Validasi sumber dinilai dengan membuka asal informasi, mencocokkan isinya dengan kalimat artikel, memeriksa tanggalnya, lalu meminta orang yang memahami produk menyetujui fakta penting tersebut.",
+        "Ukuran, bahan, dan minimal pesanan harus berasal dari katalog atau tim terkait. Jangan menebaknya dari website lain."
+      ],
+      "items": [
+        "Buka sumber aslinya, bukan hanya cuplikan.",
+        "Cocokkan angka, satuan, dan tanggal.",
+        "Tandai kalimat yang belum punya sumber.",
+        "Hapus klaim yang tidak bisa dibuktikan."
+      ],
+      "subSections": [
+        {
+          "heading": "Siapa yang bertanggung jawab atas validasi sumber?",
+          "paragraphs": [
+            "<strong>Siswa:</strong> mencatat tautan dan menandai fakta yang meragukan.",
+            "<strong>Pembimbing divisi:</strong> memeriksa isi serta menyetujui artikel.",
+            "<strong>Tim produk:</strong> memastikan bahan, ukuran, dan proses ditulis benar.",
+            "<strong>Guru pembimbing:</strong> mencocokkan kegiatan dengan tujuan belajar sekolah.",
+            "Kamu juga boleh memakai AI untuk mencari ide bila pembimbing mengizinkan. Faktanya tetap harus diperiksa manusia."
+          ]
+        }
+      ],
+      "schemaDescription": "Validasi sumber dilakukan dengan membuka asal informasi, mencocokkan isi dan tanggal, lalu meminta persetujuan."
+    },
+    {
+      "id": "review-artikel",
+      "heading": "Apa yang harus dikonfirmasi terkait review artikel?",
+      "paragraphs": [
+        "Konfirmasikan siapa yang mereview, apa saja yang dinilai, berapa kali revisi diberikan, kapan artikel boleh terbit, dan apakah hasilnya boleh dimasukkan ke portofolio siswa.",
+        "Review bukan hanya mengecek salah ketik. Pembimbing juga menilai apakah artikel menjawab pertanyaan pembaca."
+      ],
+      "table": {
+        "headers": [
+          "Yang direview",
+          "Pertanyaan pemeriksaan"
+        ],
+        "rows": [
+          [
+            "Maksud",
+            "Apakah jawaban muncul di awal?"
+          ],
+          [
+            "Kata kunci",
+            "Apakah kalimatnya tetap wajar?"
+          ],
+          [
+            "Fakta",
+            "Apakah sumbernya bisa dibuka?"
+          ],
+          [
+            "Tautan",
+            "Apakah halaman tujuannya benar?"
+          ],
+          [
+            "Gambar",
+            "Apakah teks alternatifnya sesuai foto?"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Bagaimana menindaklanjuti review artikel melalui kanal resmi?",
+          "paragraphs": [
+            "Catat masukan pada dokumen yang sama, lalu tulis perubahan yang sudah kamu lakukan. Cara ini membuat proses belajarmu terlihat.",
+            "Pertanyaan tentang program sebaiknya dikirim lewat <a href=\"https://magang.web.id/kontak/\">halaman kontak</a>. Hindari mengandalkan informasi dari akun yang tidak jelas."
+          ]
+        },
+        {
+          "heading": "Bukti yang bisa diperiksa sebelum mendaftar",
+          "paragraphs": [
+            "Halaman program BDP memuat tugas harian, tools, dan tahapan belajar. Riset dasar berada di minggu pertama dan kedua.",
+            "Artikel yang terbit tidak otomatis berada di peringkat atas. Google menyebut perubahan bisa terlihat dalam hitungan jam sampai beberapa bulan."
+          ]
+        }
+      ],
+      "tip": "Dalam laporan, tulis prosesmu dengan jujur. Contohnya, “Saya mengelompokkan kata kunci dan merevisi artikel dua kali”, bukan “Saya membuat website peringkat satu”.",
+      "schemaDescription": "Konfirmasikan reviewer, kriteria, jumlah revisi, izin terbit, dan izin portofolio."
+    }
+  ],
+  "faqId": "faq-pkl-seo-siswa-smk",
+  "faqHeading": "FAQ PKL SEO untuk siswa SMK",
+  "faqIntro": "Pertanyaan yang sering muncul dari siswa BDP atau Pemasaran sebelum memilih divisi digital marketing.",
+  "faqs": [
+    [
+      "Apakah siswa SMK harus bisa SEO sebelum PKL?",
+      "Tidak harus. Kamu dibimbing dari riset kata kunci dasar sampai menulis artikel. Pengalaman jualan sambil live juga tidak diwajibkan. Siapkan contoh tulisan promosi atau rencana konten sederhana sebagai perkenalan. Kemauan membaca, menulis, dan menerima revisi akan sangat membantu. Tanyakan juga kebutuhan laptop kepada admin."
+    ],
+    [
+      "Jurusan apa yang cocok untuk PKL SEO?",
+      "Jurusan BDP, Pemasaran, dan Bisnis Digital paling dekat dengan tugas ini. Pekerjaannya meliputi riset, menulis, dan membaca data konten. Siswa RPL biasanya lebih cocok ke pengembangan website. Siswa DKV lebih banyak menangani foto dan desain. Ceritakan minatmu kepada admin agar pilihan divisinya bisa didiskusikan."
+    ],
+    [
+      "Apa bedanya PKL SEO dan PKL media sosial?",
+      "SEO membantu orang menemukan halaman saat sedang mencari jawaban. Media sosial menampilkan konten di beranda atau akun pengikut. Tugas SEO banyak berisi riset dan artikel. Tugas media sosial banyak berisi naskah pendek dan jadwal unggahan. Dalam program BDP, kamu mengenal keduanya melalui kalender konten bersama tim DKV."
+    ],
+    [
+      "Apakah artikel buatan siswa PKL pasti masuk halaman pertama Google?",
+      "Tidak ada yang bisa menjaminnya. Peringkat dipengaruhi banyak hal, termasuk isi halaman dan persaingan topik. Tugasmu adalah membuat artikel yang jelas, benar, dan berguna. Hasilnya dapat dipantau melalui Google Search Console bersama pembimbing. Tulis tanggal pemantauan agar perkembangan artikel mudah dijelaskan dalam laporan sekolah."
+    ],
+    [
+      "Apakah PKL SEO di magang.web.id dipungut biaya?",
+      "Pendaftaran program ini gratis. Kamu tetap perlu menyiapkan biaya pribadi, seperti transportasi, makan, dan tempat tinggal. Kegiatan umumnya berlangsung Senin sampai Jumat, pukul 08.00–16.00 WIB. Durasi mengikuti ketentuan sekolah dan kesepakatan dengan perusahaan. Tunggu konfirmasi periode dari admin sebelum mengurus tempat tinggal di Malang."
+    ]
+  ],
+  "closingSection": {
+    "id": "langkah-berikutnya",
+    "heading": "Langkah berikutnya sebelum memilih PKL SEO",
+    "paragraphs": [
+      "Pilih PKL SEO setelah membaca tugas program, menyiapkan contoh tulisan, mencatat pertanyaan tentang brief dan review, lalu meminta konfirmasi periode kepada admin magang.web.id.",
+      "Mulailah dari <a href=\"https://magang.web.id/program/bdp/\">halaman program BDP</a>. Kamu juga bisa membandingkan <a href=\"https://magang.web.id/program/\">semua pilihan program</a>.",
+      "Jika sudah cocok, <a href=\"https://magang.web.id/daftar/\">isi formulir pendaftaran</a>. Tulis sekolah, jurusan, periode, dan minatmu pada SEO.",
+      "Masih ragu soal tugasnya? <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">Diskusikan PKL SEO lewat WhatsApp</a>."
+    ],
+    "schemaDescription": "Baca tugas program, siapkan contoh tulisan, catat pertanyaan, lalu minta konfirmasi periode."
+  },
+  "related": [
+    [
+      "Program PKL BDP di Malang",
+      "/program/bdp/"
+    ],
+    [
+      "Simulasi kalender konten katalog",
+      "/portofolio/kalender-konten-katalog/"
+    ],
+    [
+      "Tugas PKL jurusan BDP",
+      "/blog/tugas-pkl-jurusan-bdp/"
+    ]
+  ],
+  "aboutName": "PKL SEO untuk siswa SMK",
+  "itemList": {
+    "name": "Hal yang diperiksa sebelum memilih PKL SEO",
+    "items": [
+      "Intent pencarian",
+      "Riset kata kunci",
+      "Brief SEO",
+      "Validasi sumber",
+      "Review artikel"
+    ]
+  },
+  "citations": [
+    "https://magang.web.id/program/bdp/",
+    "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+  ],
+  "relatedLinks": [
+    "https://magang.web.id/program/bdp/",
+    "https://magang.web.id/program/",
+    "https://magang.web.id/portofolio/kalender-konten-katalog/"
+  ]
+},
+{
   "slug": "tempat-pkl-it-support-malang",
   "category": "PKL SMK",
   "title": "Tempat PKL IT Support Malang untuk Latihan Troubleshooting",
