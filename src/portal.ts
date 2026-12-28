@@ -234,6 +234,267 @@ export interface Article {
 
 export const articles: Article[] = [
 {
+  "slug": "tempat-pkl-it-support-malang",
+  "category": "PKL SMK",
+  "title": "Tempat PKL IT Support Malang untuk Latihan Troubleshooting",
+  "metaTitle": "Tempat PKL IT Support Malang untuk Latihan Troubleshooting",
+  "description": "Tempat PKL IT support Malang untuk siswa TKJ dan TJKT. Pelajari cara menilai troubleshooting, inventaris, dan catatan perbaikan, lalu daftar.",
+  "thumbnail": "/blog/tempat-pkl-it-support-malang.webp",
+  "thumbnailAlt": "Dua siswa di tempat PKL IT support Malang memeriksa isi komputer dan mencatat inventaris bersama pembimbing",
+  "publishedAt": "28 Desember 2026",
+  "datePublished": "2026-12-28T08:24:00+07:00",
+  "dateModified": "2026-12-28T08:24:00+07:00",
+  "readTime": "7 menit baca",
+  "lead": "Tempat PKL IT support Malang yang baik melatihmu mengenali masalah, mencatat perangkat, dan melapor. Cek ketiganya sebelum memilih program.",
+  "summaryBullets": [
+    "Tanyakan contoh masalah yang boleh ditangani siswa.",
+    "Lihat format inventaris dan catatan perbaikannya.",
+    "Pastikan ada pembimbing yang menerima eskalasi.",
+    "Sepakati target kerja sebelum hari pertama.",
+    "Jaga data perusahaan saat menyusun laporan."
+  ],
+  "sections": [
+    {
+      "id": "identifikasi-masalah",
+      "heading": "Apa itu identifikasi masalah di tempat PKL IT support Malang?",
+      "paragraphs": [
+        "Identifikasi masalah adalah kegiatan mencatat gejala, waktu kejadian, perangkat yang terdampak, dan perubahan terakhir sebelum siswa mencoba memperbaiki komputer atau jaringan milik perusahaan.",
+        "IT support berarti membantu rekan kerja saat perangkatnya bermasalah. Troubleshooting adalah proses mencari penyebabnya secara berurutan.",
+        "Laporan “komputer rusak” belum cukup. Kamu perlu tahu apa yang terlihat, sejak kapan, dan siapa yang mengalaminya."
+      ],
+      "items": [
+        "Apa yang terjadi saat masalah muncul?",
+        "Kapan terakhir kali perangkat bekerja normal?",
+        "Apakah komputer lain mengalami hal yang sama?",
+        "Apa yang baru dipasang, dipindah, atau diperbarui?"
+      ],
+      "subSections": [
+        {
+          "heading": "Contoh konkret identifikasi masalah dan batasnya",
+          "paragraphs": [
+            "Misalnya, printer label tidak mencetak. Periksa daya, kertas, kabel, lalu koneksinya dengan komputer.",
+            "Jika satu komputer gagal tetapi yang lain berhasil, masalahnya mungkin ada di komputer pertama. Dugaan itu tetap perlu diuji.",
+            "Batasnya jelas. Siswa tidak membongkar perangkat, menghapus data, atau mengubah router tanpa izin pembimbing."
+          ]
+        }
+      ],
+      "schemaDescription": "Identifikasi masalah mencatat gejala, waktu, perangkat terdampak, dan perubahan terakhir sebelum perbaikan."
+    },
+    {
+      "id": "inventaris-perangkat",
+      "heading": "Bagaimana memeriksa inventaris perangkat IT?",
+      "paragraphs": [
+        "Inventaris perangkat IT diperiksa dengan mencocokkan kode, jenis, lokasi, kondisi, dan pengguna pada daftar dengan perangkat yang benar-benar ada di ruang kerja.",
+        "Inventaris adalah daftar barang yang dimiliki dan dipakai. Daftar ini membantu tim tahu perangkat mana yang perlu dirawat.",
+        "<a href=\"https://magang.web.id/program/tkj/\">Program PKL TKJ magang.web.id</a> mencantumkan inventaris perangkat, printer label, dan log pemeliharaan sebagai tugas siswa."
+      ],
+      "table": {
+        "headers": [
+          "Kolom",
+          "Contoh isi (bukan data asli)"
+        ],
+        "rows": [
+          [
+            "Kode",
+            "PC-01"
+          ],
+          [
+            "Jenis",
+            "Komputer editing"
+          ],
+          [
+            "Lokasi",
+            "Studio foto"
+          ],
+          [
+            "Kondisi",
+            "Menyala, kipas berisik"
+          ],
+          [
+            "Tindakan",
+            "Dibersihkan"
+          ]
+        ]
+      },
+      "image": {
+        "src": "/galeri/pkl-jurusan-tkj-dokumentasi-sistem-laporan.webp",
+        "alt": "Siswa PKL TKJ menyusun dokumentasi sistem dan laporan perangkat di laptop",
+        "width": 1086,
+        "height": 1448
+      },
+      "subSections": [
+        {
+          "heading": "Checklist bukti inventaris",
+          "paragraphs": [
+            "<strong>Label:</strong> kode pada perangkat sama dengan kode di daftar.",
+            "<strong>Spesifikasi:</strong> prosesor, RAM, dan penyimpanan ditulis dari hasil pengecekan, bukan perkiraan.",
+            "<strong>Tanggal:</strong> setiap perubahan punya tanggal dan nama pencatat.",
+            "Di Windows, perintah <a href=\"https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/systeminfo\" target=\"_blank\" rel=\"noopener\">systeminfo dari Microsoft</a> menampilkan sistem operasi, RAM, dan kartu jaringan."
+          ]
+        }
+      ],
+      "schemaDescription": "Inventaris diperiksa dengan mencocokkan kode, jenis, lokasi, kondisi, dan pengguna perangkat."
+    },
+    {
+      "id": "diagnosis-perangkat",
+      "heading": "Mengapa diagnosis perangkat penting saat PKL troubleshooting komputer?",
+      "paragraphs": [
+        "Diagnosis perangkat penting karena siswa belajar menguji satu kemungkinan penyebab setiap kali, sehingga perbaikan tidak asal coba dan hasilnya dapat dijelaskan kepada pembimbing.",
+        "Diagnosis mirip pemeriksaan dokter. Gejala dikumpulkan dulu, baru penyebab dan tindakannya ditentukan."
+      ],
+      "orderedItems": [
+        "Tulis gejala dengan kalimat sederhana.",
+        "Cek hal termudah, seperti daya, kabel, dan koneksi.",
+        "Uji satu dugaan saja, lalu catat hasilnya.",
+        "Kembalikan pengaturan bila dugaan itu salah.",
+        "Minta pengguna mencoba lagi sebelum masalah ditutup."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagaimana membedakan data aktual dan contoh diagnosis perangkat?",
+          "paragraphs": [
+            "Data aktual berasal dari perangkat yang kamu periksa. Contohnya pesan error, hasil ping, atau sisa ruang penyimpanan.",
+            "Contoh dari internet hanya bahan belajar. Jangan menyalinnya ke laporan seolah terjadi di tempat PKL.",
+            "Kamu bisa melihat bentuknya pada <a href=\"https://magang.web.id/portofolio/topologi-jaringan-lab/\">contoh dokumentasi jaringan kantor</a>. Di sana ada lembar pemeriksaan router, PC, dan printer."
+          ]
+        }
+      ],
+      "schemaDescription": "Diagnosis melatih siswa menguji satu dugaan setiap kali dan menjelaskan hasilnya."
+    },
+    {
+      "id": "eskalasi",
+      "heading": "Bagaimana menilai eskalasi di tempat PKL IT?",
+      "paragraphs": [
+        "Eskalasi dinilai dari kejelasan batas tugas siswa, nama pembimbing yang dihubungi, cara melapor, dan jenis masalah yang harus segera diserahkan kepada pihak lain.",
+        "Eskalasi berarti meneruskan masalah kepada orang yang lebih berwenang. Ini bagian dari prosedur, bukan tanda kamu gagal."
+      ],
+      "items": [
+        "Kabel longgar: rapikan, uji, lalu catat.",
+        "Aplikasi sering tertutup: catat pesan error dan tanya pembimbing.",
+        "Bau terbakar atau percikan: jauhi perangkat dan segera lapor.",
+        "Data hilang: hentikan pemakaian dan segera lapor.",
+        "Perlu kata sandi admin: serahkan kepada pembimbing."
+      ],
+      "subSections": [
+        {
+          "heading": "Pihak yang bertanggung jawab atas eskalasi",
+          "paragraphs": [
+            "<strong>Siswa:</strong> melaporkan gejala dan langkah yang sudah dicoba.",
+            "<strong>Pembimbing perusahaan:</strong> memutuskan perbaikan, akses, atau penggantian perangkat.",
+            "<strong>Guru pembimbing:</strong> membantu bila tugas tidak sesuai dengan kesepakatan sekolah.",
+            "Saat wawancara, tanyakan siapa pembimbing harianmu. Tanyakan juga penggantinya ketika beliau tidak masuk."
+          ]
+        }
+      ],
+      "schemaDescription": "Eskalasi yang jelas memuat batas tugas siswa, pembimbing yang dihubungi, dan cara melapor."
+    },
+    {
+      "id": "catatan-perbaikan",
+      "heading": "Apa yang harus dikonfirmasi tentang catatan perbaikan?",
+      "paragraphs": [
+        "Konfirmasikan format catatan perbaikan, tempat menyimpannya, siapa yang memeriksa, serta bagian mana yang boleh kamu masukkan ke laporan PKL dan portofolio sekolah.",
+        "Catatan perbaikan adalah riwayat singkat dari gejala sampai hasil. Orang lain harus bisa memahaminya tanpa bertanya lagi."
+      ],
+      "items": [
+        "Tanggal dan kode perangkat.",
+        "Gejala yang dilaporkan pengguna.",
+        "Langkah yang dicoba beserta hasilnya.",
+        "Penyebab yang ditemukan, atau tulis “belum diketahui”.",
+        "Nama pemeriksa dan status akhir."
+      ],
+      "subSections": [
+        {
+          "heading": "Menindaklanjuti catatan perbaikan lewat kanal resmi",
+          "paragraphs": [
+            "Minta pembimbing memeriksa catatanmu secara berkala. Kesalahan kecil lebih mudah dibetulkan saat kejadiannya masih segar.",
+            "Samarkan nama pengguna, alamat IP, dan nomor seri. Jangan pernah menulis kata sandi di laporan."
+          ]
+        },
+        {
+          "heading": "Bukti yang bisa diperiksa sebelum mendaftar",
+          "paragraphs": [
+            "Baca tugas, alat, dan tahapan di halaman program TKJ. Lihat juga <a href=\"https://magang.web.id/aktivitas-magang/\">galeri aktivitas magang</a> untuk mengenal suasana kerjanya.",
+            "Program ini tidak hanya berisi urusan komputer. Siswa TKJ juga membantu riset kata kunci dan unggahan konten.",
+            "Kuota dan periode dapat berubah. Tunggu konfirmasi admin sebelum mengurus surat sekolah."
+          ]
+        }
+      ],
+      "tip": "Biasakan menulis catatan sebelum pindah ke pekerjaan lain. Tiga baris yang jelas lebih berguna daripada satu halaman yang ditulis dari ingatan.",
+      "schemaDescription": "Konfirmasikan format, penyimpanan, pemeriksa, dan izin pemakaian catatan perbaikan."
+    }
+  ],
+  "faqId": "faq-pkl-it-support",
+  "faqHeading": "FAQ tempat PKL IT support di Malang",
+  "faqIntro": "Pertanyaan yang sering muncul dari siswa TKJ dan TJKT sebelum memilih divisi IT support.",
+  "faqs": [
+    [
+      "Apakah siswa harus bisa merakit komputer sebelum PKL IT support?",
+      "Tidak harus mahir. Kenali dulu nama komponen, fungsi kabel, dan cara mematikan komputer dengan benar. Tugas awal bisa berupa pengecekan perangkat dan pencatatan inventaris. Sampaikan kemampuanmu dengan jujur saat perkenalan. Pembimbing kemudian dapat memilih tugas yang aman. Bawa juga catatan praktikum dari sekolah."
+    ],
+    [
+      "Apa beda PKL IT support dan PKL jaringan?",
+      "IT support membantu pengguna saat komputer, printer, atau aplikasinya bermasalah. PKL jaringan lebih fokus pada router, Wi-Fi, dan pembagian koneksi. Di program TKJ magang.web.id, keduanya saling berkaitan. Kamu bisa mengecek komputer sekaligus mendokumentasikan jaringan. Tanyakan porsi tugasnya kepada admin sebelum mendaftar."
+    ],
+    [
+      "Alat apa yang dipakai saat PKL troubleshooting komputer?",
+      "Program TKJ mencantumkan Windows, Linux dasar, MikroTik, alat diagnosis jaringan, dan Google Sheets. Google Sheets dapat dipakai untuk inventaris dan log perawatan. Kamu tidak perlu membeli perangkat lebih dulu. Tanyakan kepada admin apakah laptop pribadi dibutuhkan. Alat yang dipakai mengikuti tugas dari pembimbing."
+    ],
+    [
+      "Bagaimana jika masalah komputer tidak berhasil diperbaiki?",
+      "Catat langkah yang sudah kamu coba, lalu serahkan kepada pembimbing. Hasil yang belum berhasil tetap berguna untuk laporan. Jelaskan dugaan awal, pengujian, dan alasan masalah diteruskan. Jangan mengulang percobaan yang berisiko merusak data. Pembimbing akan menentukan perbaikan lanjutan atau penggantian perangkat."
+    ],
+    [
+      "Apakah PKL IT support di magang.web.id berbayar?",
+      "Pendaftaran program ini gratis. Kamu tetap menyiapkan biaya pribadi, misalnya transportasi, makan, dan tempat tinggal. Durasi PKL mengikuti ketentuan sekolah dan kesepakatan dengan perusahaan. Tulis tanggal mulai dan selesai pada formulir. Admin akan mencocokkannya dengan kuota yang tersedia pada periode tersebut."
+    ]
+  ],
+  "closingSection": {
+    "id": "langkah-berikutnya",
+    "heading": "Langkah berikutnya sebelum memilih PKL IT support",
+    "paragraphs": [
+      "Pilih PKL IT support setelah membaca program, mencocokkan tugas dengan target sekolah, menyiapkan pertanyaan tentang eskalasi, lalu meminta konfirmasi periode kepada admin.",
+      "Mulailah dari <a href=\"https://magang.web.id/program/tkj/\">halaman program TKJ</a>. Tandai tugas yang ingin kamu pelajari.",
+      "Jika sudah cocok, <a href=\"https://magang.web.id/daftar/\">isi formulir pendaftaran</a>. Tulis sekolah, jurusan, periode, dan minatmu pada troubleshooting.",
+      "Masih ragu soal batas tugas? <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">Tanyakan PKL IT support lewat WhatsApp</a>."
+    ],
+    "schemaDescription": "Baca program, cocokkan target sekolah, siapkan pertanyaan, lalu minta konfirmasi periode."
+  },
+  "related": [
+    [
+      "Program PKL TKJ di Malang",
+      "/program/tkj/"
+    ],
+    [
+      "Contoh dokumentasi jaringan kantor",
+      "/portofolio/topologi-jaringan-lab/"
+    ],
+    [
+      "Galeri aktivitas magang",
+      "/aktivitas-magang/"
+    ]
+  ],
+  "aboutName": "Tempat PKL IT support Malang",
+  "itemList": {
+    "name": "Hal yang diperiksa sebelum memilih PKL IT support",
+    "items": [
+      "Identifikasi masalah",
+      "Inventaris perangkat",
+      "Diagnosis perangkat",
+      "Jalur eskalasi",
+      "Catatan perbaikan"
+    ]
+  },
+  "citations": [
+    "https://magang.web.id/program/tkj/",
+    "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/systeminfo"
+  ],
+  "relatedLinks": [
+    "https://magang.web.id/program/tkj/",
+    "https://magang.web.id/portofolio/topologi-jaringan-lab/",
+    "https://magang.web.id/aktivitas-magang/"
+  ]
+},
+{
   "slug": "tempat-pkl-fotografi-produk",
   "category": "PKL SMK",
   "title": "Tempat PKL Fotografi Produk di Studio Merchandise untuk DKV",
