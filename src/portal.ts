@@ -234,6 +234,339 @@ export interface Article {
 
 export const articles: Article[] = [
 {
+  "slug": "pkl-administrasi-perusahaan",
+  "category": "PKL SMK",
+  "title": "PKL Administrasi Perusahaan dari Catatan Order ke Invoice",
+  "metaTitle": "PKL Administrasi Perusahaan dari Catatan Order ke Invoice",
+  "description": "PKL administrasi perusahaan di Malang melatih alur order, register pesanan, dan invoice. Lihat contoh dan cara menilainya, lalu daftar sekarang.",
+  "thumbnail": "/blog/pkl-administrasi-perusahaan.webp",
+  "thumbnailAlt": "Siswi PKL administrasi perusahaan mencocokkan dua lembar tabel pesanan bersama pembimbing di meja kantor",
+  "publishedAt": "29 Desember 2026",
+  "datePublished": "2026-12-29T08:11:00+07:00",
+  "dateModified": "2026-12-29T08:11:00+07:00",
+  "readTime": "7 menit baca",
+  "lead": "PKL administrasi perusahaan layak dipilih bila alur ordernya jelas, dari pesanan masuk sampai invoice tercatat. Periksa juga siapa pembimbing yang mengecek pekerjaanmu.",
+  "summaryBullets": [
+    "Order adalah pesanan, sedangkan invoice adalah dokumen tagihan.",
+    "Register pesanan mencatat semua order dalam satu tabel.",
+    "Rekonsiliasi berarti mencocokkan dua catatan atau lebih.",
+    "Siswa membantu mencatat, pembimbing yang menyetujui.",
+    "Data klien tidak boleh masuk laporan tanpa izin."
+  ],
+  "sections": [
+    {
+      "id": "alur-order",
+      "heading": "Apa yang perlu diketahui tentang alur order dalam PKL administrasi perusahaan?",
+      "paragraphs": [
+        "Alur order adalah urutan kerja sejak pesanan diterima, dicatat, diproduksi, diperiksa, dan dikirim, sampai tagihannya dicatat serta semua dokumennya disimpan dengan rapi.",
+        "Bayangkan kamu memesan makanan. Pesananmu dicatat, dimasak, diperiksa, diantar, lalu dibayar sesuai nota.",
+        "Pola serupa berlaku di <a href=\"https://magang.web.id/program/perkantoran/\">program PKL Perkantoran magang.web.id</a>. Bedanya, barang yang diurus adalah souvenir pesanan kantor."
+      ],
+      "table": {
+        "headers": [
+          "Tahap",
+          "Yang dicatat",
+          "Dokumen terkait"
+        ],
+        "rows": [
+          [
+            "Pesanan masuk",
+            "Barang, jumlah, tenggat",
+            "Penawaran harga"
+          ],
+          [
+            "Produksi",
+            "Status pengerjaan",
+            "Register pesanan"
+          ],
+          [
+            "Pengecekan",
+            "Jumlah dan kondisi",
+            "Checklist QC"
+          ],
+          [
+            "Pengiriman",
+            "Tanggal dan penerima",
+            "Surat jalan"
+          ],
+          [
+            "Penagihan",
+            "Nomor dan nilai tagihan",
+            "Invoice"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Contoh konkret alur order dan batas penerapannya",
+          "paragraphs": [
+            "Misalnya, sebuah kantor memesan 80 tumbler grafir. Kamu mencatat spesifikasi dan tenggatnya, lalu memperbarui status saat produksi berjalan.",
+            "Setelah barang dikirim, surat jalan disimpan. Invoice kemudian dicatat dengan kode order yang sama.",
+            "Contoh ini hanya simulasi. Urutan penagihan bisa berbeda, misalnya ada uang muka sebelum produksi.",
+            "Tanyakan urutan yang berlaku kepada pembimbing. Jangan memakai kebiasaan perusahaan lain sebagai patokan."
+          ]
+        },
+        {
+          "heading": "Apakah divisi administrasi cocok untukmu?",
+          "paragraphs": [
+            "Divisi ini cocok bila kamu sabar memeriksa angka dan suka menata berkas. Mengetik cepat bukan syarat utamanya.",
+            "Kamu juga perlu berani bertanya. Satu jumlah yang salah dapat membuat barang kurang saat dikirim.",
+            "Pilih divisi lain bila kamu lebih senang menggambar, menulis promosi, atau membuat kode. Bicarakan pilihan itu dengan guru.",
+            "Siswa dari luar kota perlu memikirkan satu hal lagi. Pastikan periode sudah dikonfirmasi sebelum mencari tempat tinggal."
+          ]
+        }
+      ],
+      "schemaDescription": "Alur order adalah urutan kerja dari pesanan masuk sampai tagihan tercatat dan dokumen tersimpan."
+    },
+    {
+      "id": "register-pesanan",
+      "heading": "Bagaimana memeriksa register pesanan?",
+      "paragraphs": [
+        "Register pesanan diperiksa dari kode unik, isi kolom yang lengkap, status terbaru, tenggat yang jelas, dan nama petugas yang bertanggung jawab pada setiap baris.",
+        "Register pesanan adalah tabel induk semua order. Satu baris mewakili satu pesanan.",
+        "Contohnya ada pada <a href=\"https://magang.web.id/portofolio/rekap-arsip-digital/\">proyek rekap order dan QC packaging</a>. Datanya simulasi, jadi aman dipelajari."
+      ],
+      "table": {
+        "headers": [
+          "Kode",
+          "Pesanan",
+          "Status",
+          "Petugas"
+        ],
+        "rows": [
+          [
+            "ORD-201",
+            "Seminar kit 150 pcs",
+            "QC dan packaging",
+            "Siswa A"
+          ],
+          [
+            "ORD-202",
+            "Tumbler grafir 80 pcs",
+            "Proses produksi",
+            "Siswa B"
+          ],
+          [
+            "ORD-203",
+            "Gift box",
+            "Terkirim dan diarsipkan",
+            "Siswa A"
+          ]
+        ]
+      },
+      "image": {
+        "src": "/galeri/pkl-jurusan-perkantoran-administrasi-order.webp",
+        "alt": "Siswi PKL jurusan Perkantoran mengelola administrasi order dan invoice di Malang",
+        "width": 1086,
+        "height": 1448
+      },
+      "subSections": [
+        {
+          "heading": "Checklist bukti register pesanan",
+          "paragraphs": [
+            "<strong>Kode:</strong> tidak ada dua pesanan dengan kode sama.",
+            "<strong>Jumlah:</strong> angka sesuai dengan penawaran yang disetujui.",
+            "<strong>Tenggat:</strong> tanggal ditulis dengan format yang seragam.",
+            "<strong>Status:</strong> pilihan katanya tetap, misalnya “produksi”, “QC”, atau “terkirim”.",
+            "<strong>Riwayat:</strong> perubahan pesanan diberi tanggal dan nama pencatat."
+          ]
+        },
+        {
+          "heading": "Cara membuat status yang seragam",
+          "paragraphs": [
+            "Salah ketik membuat filter tidak lengkap. “Kirim” dan “terkirim” akan terbaca sebagai dua status berbeda.",
+            "Pakai pilihan <em>dropdown</em> agar isinya sama. Caranya ada di <a href=\"https://support.google.com/docs/answer/186103\" target=\"_blank\" rel=\"noopener\">panduan dropdown Google Sheets</a>.",
+            "Coba dengan sepuluh pesanan buatanmu sendiri. Setelah itu, filter semua order yang belum terkirim."
+          ]
+        }
+      ],
+      "schemaDescription": "Register pesanan diperiksa dari kode unik, kelengkapan kolom, status, tenggat, dan penanggung jawab."
+    },
+    {
+      "id": "invoice",
+      "heading": "Invoice dalam konteks program PKL Perkantoran",
+      "paragraphs": [
+        "Invoice adalah dokumen tagihan yang memuat nomor, tanggal, pemesan, rincian barang, jumlah, dan nilai yang harus dibayar sesuai kesepakatan pesanan dengan perusahaan.",
+        "Dalam program Perkantoran, kamu mengenal pencatatan invoice dan penamaan arsipnya. Nilai tagihan tetap ditentukan serta disetujui petugas perusahaan.",
+        "Invoice berbeda dari kwitansi. Invoice meminta pembayaran, sedangkan kwitansi membuktikan uang sudah diterima."
+      ],
+      "orderedItems": [
+        "Buka data order berdasarkan kodenya.",
+        "Cocokkan nama barang dan jumlahnya.",
+        "Catat nomor serta tanggal invoice pada register.",
+        "Minta pembimbing memeriksa sebelum dokumen dikirim.",
+        "Simpan berkas dengan nama yang seragam."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagaimana membedakan data aktual dan contoh invoice?",
+          "paragraphs": [
+            "Data aktual berasal dari transaksi perusahaan. Contoh invoice dibuat untuk latihan dan harus diberi tanda jelas.",
+            "Tulis kata “CONTOH” di bagian atas dokumen latihan. Pakai nama seperti “PT Contoh Satu” dan harga rekaan.",
+            "Misalnya, 80 tumbler dikali harga latihan Rp10.000 menjadi Rp800.000. Angka itu bukan harga jual perusahaan."
+          ]
+        },
+        {
+          "heading": "Contoh nama berkas yang mudah dicari",
+          "paragraphs": [
+            "Gunakan pola tahun, bulan, jenis dokumen, dan kode order. Hasilnya, “2027-01_invoice_ORD-202”.",
+            "Surat jalannya cukup mengganti jenis dokumen. Dua berkas itu akan mudah ditemukan melalui kode yang sama."
+          ]
+        }
+      ],
+      "schemaDescription": "Invoice adalah dokumen tagihan berisi nomor, tanggal, pemesan, rincian barang, dan nilai yang dibayar."
+    },
+    {
+      "id": "rekonsiliasi-dokumen",
+      "heading": "Bagaimana menilai rekonsiliasi dokumen?",
+      "paragraphs": [
+        "Rekonsiliasi dokumen dinilai dari kecocokan kode, barang, jumlah, dan tanggal antara register pesanan, surat jalan, serta invoice, termasuk catatan jelas untuk setiap selisih.",
+        "Rekonsiliasi terdengar rumit, padahal intinya mencocokkan. Kamu seperti memeriksa struk belanja dengan isi kantong."
+      ],
+      "table": {
+        "headers": [
+          "Temuan",
+          "Langkah siswa"
+        ],
+        "rows": [
+          [
+            "Jumlah di surat jalan lebih sedikit",
+            "Tandai, lalu lapor pembimbing"
+          ],
+          [
+            "Kode order kosong",
+            "Cari dokumen asal, jangan menebak"
+          ],
+          [
+            "Invoice tercatat dua kali",
+            "Tanyakan nomor yang berlaku"
+          ],
+          [
+            "Semua data cocok",
+            "Beri tanggal dan nama pemeriksa"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Pihak yang bertanggung jawab atas rekonsiliasi dokumen",
+          "paragraphs": [
+            "<strong>Siswa:</strong> mencocokkan data dan menandai selisih.",
+            "<strong>Pembimbing divisi:</strong> memutuskan perbaikan pada dokumen.",
+            "<strong>Tim produksi:</strong> memastikan jumlah barang yang selesai dan dikirim.",
+            "<strong>Guru pembimbing:</strong> mencocokkan kegiatan dengan target belajar sekolah.",
+            "Jangan mengubah angka supaya terlihat cocok. Selisih yang dilaporkan lebih berguna daripada tabel yang tampak sempurna."
+          ]
+        }
+      ],
+      "tip": "Dalam jurnal, tulis prosesnya. Contohnya, “Saya mencocokkan sepuluh baris latihan dan menemukan satu jumlah berbeda”.",
+      "schemaDescription": "Rekonsiliasi dokumen menilai kecocokan kode, barang, jumlah, dan tanggal antar dokumen pesanan."
+    },
+    {
+      "id": "kerahasiaan-data-klien",
+      "heading": "Apa yang harus dikonfirmasi terkait kerahasiaan data klien?",
+      "paragraphs": [
+        "Konfirmasikan data apa yang boleh dibuka, siapa yang memberi akses, di mana berkas disimpan, dan contoh mana yang boleh dipakai dalam laporan sekolah.",
+        "Dokumen order memuat nama, alamat, nomor kontak, dan harga. Semua itu bukan bahan unggahan media sosial."
+      ],
+      "items": [
+        "Jangan memotret layar atau dokumen tanpa izin.",
+        "Jangan mengirim berkas kerja ke akun pribadi.",
+        "Tutup akun setelah memakai komputer bersama.",
+        "Ganti nama, alamat, dan harga dalam contoh laporan."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagaimana menindaklanjuti kerahasiaan data klien melalui kanal resmi?",
+          "paragraphs": [
+            "Tanyakan aturan data melalui <a href=\"https://magang.web.id/kontak/\">halaman kontak magang.web.id</a> sebelum mulai. Setelah masuk, ikuti arahan pembimbing divisimu.",
+            "Bila berkas terkirim ke orang yang salah, segera lapor. Melapor cepat memberi waktu kepada tim untuk bertindak."
+          ]
+        },
+        {
+          "heading": "Bukti yang bisa diperiksa sebelum mendaftar",
+          "paragraphs": [
+            "Halaman program mencantumkan tugas, tools, dan tahap belajar. Praktik pencatatan order berada pada minggu ketiga dan keempat.",
+            "Lihat juga <a href=\"https://magang.web.id/aktivitas-magang/\">aktivitas harian peserta</a> untuk membayangkan suasana kerjanya. Informasi lain perlu kamu konfirmasi kepada admin."
+          ]
+        }
+      ],
+      "schemaDescription": "Konfirmasikan akses data, pemberi izin, tempat penyimpanan, dan contoh yang boleh masuk laporan."
+    }
+  ],
+  "faqId": "faq-pkl-administrasi-perusahaan",
+  "faqHeading": "FAQ PKL administrasi perusahaan",
+  "faqIntro": "Pertanyaan yang sering muncul dari siswa MPLB, OTKP, dan Perkantoran sebelum memilih divisi administrasi.",
+  "faqs": [
+    [
+      "Apa saja tugas PKL administrasi perusahaan?",
+      "Tugasnya meliputi mencatat pesanan, memperbarui status, dan mengarsipkan dokumen. Kamu juga mengenal invoice, surat jalan, serta checklist pengecekan barang. Sebagian pekerjaan dilakukan bersama tim produksi. Jadi, kamu tidak selalu duduk di depan komputer. Pembimbing akan memeriksa hasil pencatatanmu sebelum dipakai."
+    ],
+    [
+      "Apakah siswa PKL boleh membuat invoice sendiri?",
+      "Kamu boleh berlatih membuat contoh invoice bila pembimbing mengizinkan. Untuk transaksi nyata, harga dan pengiriman tagihan harus disetujui petugas perusahaan. Tugas yang wajar bagi siswa adalah mencatat, mencocokkan, dan mengarsipkan. Tanyakan batas pekerjaan itu pada hari pertama agar kamu tidak ragu."
+    ],
+    [
+      "Apa bedanya PKL administrasi dan PKL akuntansi?",
+      "PKL administrasi berfokus pada kelancaran pesanan dan kerapian dokumen. PKL akuntansi lebih banyak membahas pencatatan transaksi serta laporan keuangan. Keduanya bertemu pada invoice. Di program Perkantoran, kamu belajar dari sisi alur order. Cocokkan pilihanmu dengan kompetensi yang diminta oleh sekolah."
+    ],
+    [
+      "Apakah harus mahir Excel sebelum mulai PKL?",
+      "Tidak harus mahir. Kamu cukup mengenal cara mengisi tabel, mengurutkan data, dan memakai filter. Dua minggu pertama berisi pengenalan alur pesanan serta format pencatatan. Latihan sederhana dari rumah tetap sangat membantu. Buat sepuluh pesanan rekaan, lalu coba hitung jumlah barangnya."
+    ],
+    [
+      "Bagaimana menulis laporan PKL tentang invoice tanpa membuka data klien?",
+      "Gunakan template kosong atau data rekaan yang diberi label contoh. Jelaskan alur kerja, langkah pemeriksaan, dan pelajaran yang kamu peroleh. Hindari nama klien, alamat, serta nilai transaksi asli. Mintalah pembimbing membaca lampiranmu sebelum dicetak. Guru tetap bisa menilai prosesmu dengan jelas."
+    ]
+  ],
+  "closingSection": {
+    "id": "langkah-berikutnya",
+    "heading": "Langkah berikutnya setelah menilai kerahasiaan data klien",
+    "paragraphs": [
+      "Baca tugas program, cocokkan dengan kompetensi sekolah, siapkan pertanyaan tentang akses data, lalu ajukan jurusan dan periode PKL kepada admin untuk mendapat konfirmasi penempatan.",
+      "Mulailah dari <a href=\"https://magang.web.id/program/perkantoran/\">halaman program Perkantoran</a>. Bila masih ragu, bandingkan <a href=\"https://magang.web.id/program/\">semua pilihan program PKL</a>.",
+      "Sudah cocok? <a href=\"https://magang.web.id/daftar/\">Isi formulir pendaftaran</a> dengan nama sekolah, jurusan, dan periode yang diminta.",
+      "Kamu juga bisa <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">menanyakan PKL administrasi lewat WhatsApp</a>. Sebutkan bahwa kamu tertarik pada alur order."
+    ],
+    "schemaDescription": "Baca tugas program, cocokkan kompetensi, siapkan pertanyaan tentang data, lalu ajukan periode PKL."
+  },
+  "related": [
+    [
+      "Program PKL Perkantoran di Malang",
+      "/program/perkantoran/"
+    ],
+    [
+      "Contoh rekap order dan QC packaging",
+      "/portofolio/rekap-arsip-digital/"
+    ],
+    [
+      "Tugas PKL jurusan MPLB",
+      "/blog/tugas-pkl-jurusan-mplb/"
+    ]
+  ],
+  "aboutName": "PKL administrasi perusahaan",
+  "itemList": {
+    "name": "Hal yang diperiksa sebelum memilih PKL administrasi perusahaan",
+    "items": [
+      "Alur order",
+      "Register pesanan",
+      "Invoice",
+      "Rekonsiliasi dokumen",
+      "Kerahasiaan data klien"
+    ]
+  },
+  "citations": [
+    "https://magang.web.id/program/perkantoran/",
+    "https://magang.web.id/aktivitas-magang/",
+    "https://support.google.com/docs/answer/186103"
+  ],
+  "relatedLinks": [
+    "https://magang.web.id/program/perkantoran/",
+    "https://magang.web.id/aktivitas-magang/",
+    "https://magang.web.id/program/"
+  ]
+},
+{
   "slug": "pkl-seo-untuk-siswa-smk",
   "category": "PKL SMK",
   "title": "PKL SEO untuk Siswa SMK lewat Riset Keyword Souvenir Kantor",
