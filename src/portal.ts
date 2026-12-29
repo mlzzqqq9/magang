@@ -234,6 +234,327 @@ export interface Article {
 
 export const articles: Article[] = [
 {
+  "slug": "magang-technical-seo",
+  "category": "Magang Mahasiswa",
+  "title": "Magang Technical SEO untuk Mahasiswa Informatika di Malang",
+  "metaTitle": "Magang Technical SEO untuk Mahasiswa Informatika di Malang",
+  "description": "Magang technical SEO di Malang melatih audit indeks, Search Console, dan performa halaman. Cek tugas serta bukti kerjanya, lalu daftar sekarang.",
+  "thumbnail": "/blog/magang-technical-seo.webp",
+  "thumbnailAlt": "Mahasiswa magang technical SEO menunjuk grafik performa halaman di monitor bersama pembimbing berbatik",
+  "publishedAt": "29 Desember 2026",
+  "datePublished": "2026-12-29T09:08:00+07:00",
+  "dateModified": "2026-12-29T09:08:00+07:00",
+  "readTime": "7 menit baca",
+  "lead": "Magang technical SEO layak dipilih bila kamu bisa memeriksa indeks, membaca Search Console, lalu memperbaiki halaman sungguhan. Pastikan target dan aksesnya disepakati bersama pembimbing.",
+  "summaryBullets": [
+    "Technical SEO mengurus sisi teknis agar halaman bisa ditemukan mesin pencari.",
+    "Audit indeks memeriksa halaman mana yang sudah tersimpan di Google.",
+    "Halaman yang belum terindeks tidak selalu bermasalah.",
+    "Mahasiswa mengusulkan perbaikan, pembimbing yang menyetujui.",
+    "Catat angka sebelum mengubah apa pun."
+  ],
+  "sections": [
+    {
+      "id": "audit-indeks",
+      "heading": "Apa yang perlu diketahui tentang audit indeks dalam magang technical SEO?",
+      "paragraphs": [
+        "Audit indeks adalah pemeriksaan untuk mengetahui halaman mana yang sudah tersimpan di Google, halaman mana yang belum, dan alasan teknis di balik setiap statusnya.",
+        "Bayangkan perpustakaan yang sangat besar. Buku yang belum masuk katalog sulit ditemukan, meskipun isinya bagus.",
+        "Indeks Google bekerja mirip katalog itu. Tugasmu mencari tahu mengapa sebuah halaman belum tercatat."
+      ],
+      "table": {
+        "headers": [
+          "Status",
+          "Artinya",
+          "Langkah awal"
+        ],
+        "rows": [
+          [
+            "Dirayapi, belum diindeks",
+            "Google sudah membuka halaman",
+            "Periksa bila halaman itu penting"
+          ],
+          [
+            "Ditemukan, belum diindeks",
+            "Google baru mengetahui alamatnya",
+            "Cek tautan internal dan sitemap"
+          ],
+          [
+            "Ditandai noindex",
+            "Halaman meminta tidak diindeks",
+            "Pastikan memang disengaja"
+          ],
+          [
+            "Alternatif dengan canonical",
+            "Ada versi utama yang dipilih",
+            "Umumnya tidak perlu tindakan"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Contoh konkret audit indeks dan batas penerapannya",
+          "paragraphs": [
+            "Misalnya, sebuah katalog punya halaman tumbler yang tidak muncul di Google. Kamu memeriksanya dan menemukan tanda noindex tertinggal.",
+            "Noindex adalah perintah agar mesin pencari tidak menyimpan halaman. Setelah disetujui pembimbing, tanda itu dihapus.",
+            "Contoh ini hanya simulasi. Penyebab di lapangan bisa berbeda dan kadang lebih dari satu.",
+            "Google juga menjelaskan bahwa tidak semua alamat harus terindeks. Baca <a href=\"https://support.google.com/webmasters/answer/7440203?hl=en\" target=\"_blank\" rel=\"noopener\">panduan laporan pengindeksan halaman</a>."
+          ]
+        },
+        {
+          "heading": "Apakah technical SEO cocok untukmu?",
+          "paragraphs": [
+            "Bidang ini cocok bila kamu senang mencari sebab dari gejala. Rasanya mirip melacak bug, tetapi objeknya halaman web.",
+            "Kamu akan sering membaca tabel dan kode HTML. Menulis artikel bukan pekerjaan utamanya.",
+            "Lebih suka merancang fitur dari awal? Bandingkan dengan <a href=\"https://magang.web.id/blog/tempat-kerja-praktik-informatika/\">proyek kerja praktik Informatika</a> yang fokus pada sistem web."
+          ]
+        }
+      ],
+      "schemaDescription": "Audit indeks memeriksa halaman yang sudah tersimpan di Google, yang belum, dan alasan statusnya."
+    },
+    {
+      "id": "google-search-console",
+      "heading": "Bagaimana memeriksa Google Search Console?",
+      "paragraphs": [
+        "Periksa Google Search Console melalui laporan performa, laporan pengindeksan, dan inspeksi URL, lalu catat halaman, tanggal, status, serta dugaan penyebabnya dalam satu tabel.",
+        "Google Search Console adalah layanan gratis dari Google. Pemilik website memakainya untuk melihat kinerja di hasil pencarian."
+      ],
+      "orderedItems": [
+        "Buka laporan pengindeksan dan pilih satu alasan.",
+        "Ambil beberapa contoh alamat dari daftar itu.",
+        "Periksa setiap alamat dengan inspeksi URL.",
+        "Jalankan uji langsung untuk melihat kondisi terbaru.",
+        "Catat temuan beserta tanggal pemeriksaannya."
+      ],
+      "subSections": [
+        {
+          "heading": "Checklist bukti Google Search Console",
+          "paragraphs": [
+            "<strong>Alamat:</strong> URL ditulis lengkap, bukan hanya judul halaman.",
+            "<strong>Tanggal:</strong> waktu pemeriksaan dan rentang data tercantum.",
+            "<strong>Status:</strong> alasan disalin sesuai laporan, tanpa ditafsirkan.",
+            "<strong>Canonical:</strong> versi utama halaman sudah dicek.",
+            "<strong>Izin:</strong> tangkapan layar disetujui sebelum masuk laporan kampus."
+          ]
+        },
+        {
+          "heading": "Mengapa hasil uji langsung bisa berbeda?",
+          "paragraphs": [
+            "Data indeks menampilkan kondisi saat Google terakhir memproses halaman. Uji langsung membaca halaman pada saat itu juga.",
+            "Lolos uji langsung belum menjamin halaman masuk indeks. Penjelasannya ada di <a href=\"https://support.google.com/webmasters/answer/9012289?hl=en\" target=\"_blank\" rel=\"noopener\">bantuan inspeksi URL</a>.",
+            "Jadi, jangan menulis “sudah beres” hanya karena uji berhasil. Tulis tanggalnya, lalu periksa ulang beberapa hari kemudian."
+          ]
+        }
+      ],
+      "schemaDescription": "Search Console diperiksa lewat laporan performa, pengindeksan, dan inspeksi URL yang dicatat dalam satu tabel."
+    },
+    {
+      "id": "performa-halaman",
+      "heading": "Performa halaman dalam konteks program Informatika",
+      "paragraphs": [
+        "Performa halaman mencakup kecepatan tampil, respons terhadap sentuhan, kestabilan tata letak, serta hasil pencarian seperti jumlah tayang, klik, dan persentase klik sebuah halaman.",
+        "Di <a href=\"https://magang.web.id/program/informatika/\">program Informatika magang.web.id</a>, audit teknis meliputi canonical, data terstruktur, dan kecepatan. Data pencarian dipakai untuk menentukan prioritas.",
+        "Google memakai tiga ukuran pengalaman halaman bernama Core Web Vitals. Nilai berikut termasuk kategori baik."
+      ],
+      "table": {
+        "headers": [
+          "Ukuran",
+          "Yang dinilai",
+          "Batas baik"
+        ],
+        "rows": [
+          [
+            "LCP",
+            "Konten terbesar tampil",
+            "2,5 detik atau kurang"
+          ],
+          [
+            "INP",
+            "Respons setelah disentuh",
+            "200 milidetik atau kurang"
+          ],
+          [
+            "CLS",
+            "Pergeseran tata letak",
+            "0,1 atau kurang"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Dari mana batas angka itu berasal?",
+          "paragraphs": [
+            "Batasnya diterbitkan dalam <a href=\"https://web.dev/articles/vitals?hl=en\" target=\"_blank\" rel=\"noopener\">panduan Web Vitals</a>. Penilaiannya memakai persentil ke-75 dari kunjungan halaman.",
+            "Artinya, sedikitnya tiga dari empat kunjungan memenuhi batas tersebut. Data ponsel dan komputer dinilai terpisah."
+          ]
+        },
+        {
+          "heading": "Bagaimana membedakan data aktual dan contoh performa halaman?",
+          "paragraphs": [
+            "Data aktual punya sumber, tanggal, dan alamat halaman. Contoh simulasi harus diberi label sejak awal.",
+            "Lihat <a href=\"https://magang.web.id/portofolio/dashboard-data-peminjaman/\">contoh dashboard analitik SEO</a> kami. Angka di dalamnya ditandai sebagai simulasi, bukan hasil peserta.",
+            "Untuk laporan kampus, pakai data proyekmu sendiri. Bila datanya rahasia, tampilkan perubahan dalam bentuk yang disetujui perusahaan."
+          ]
+        }
+      ],
+      "schemaDescription": "Performa halaman mencakup kecepatan tampil, respons, kestabilan tata letak, tayangan, klik, dan persentase klik."
+    },
+    {
+      "id": "prioritas-perbaikan",
+      "heading": "Bagaimana menilai prioritas perbaikan?",
+      "paragraphs": [
+        "Prioritas perbaikan dinilai dari pentingnya halaman, jumlah halaman yang terdampak, besarnya risiko, serta waktu pengerjaan, sehingga masalah pada halaman utama biasanya ditangani lebih dahulu.",
+        "Daftar temuan bisa panjang. Mengerjakan semuanya sekaligus justru membuat dampaknya sulit dibaca."
+      ],
+      "table": {
+        "headers": [
+          "Temuan simulasi",
+          "Dampak",
+          "Prioritas"
+        ],
+        "rows": [
+          [
+            "Halaman layanan utama bertanda noindex",
+            "Tidak bisa muncul di Google",
+            "Tinggi"
+          ],
+          [
+            "Canonical 12 produk mengarah ke alamat lama",
+            "Versi utama membingungkan",
+            "Tinggi"
+          ],
+          [
+            "Gambar katalog terlalu besar",
+            "Halaman lambat di ponsel",
+            "Sedang"
+          ],
+          [
+            "Halaman terima kasih tidak terindeks",
+            "Hampir tidak ada",
+            "Rendah"
+          ]
+        ]
+      },
+      "subSections": [
+        {
+          "heading": "Pihak yang bertanggung jawab atas prioritas perbaikan",
+          "paragraphs": [
+            "<strong>Mahasiswa:</strong> mengumpulkan bukti dan mengusulkan urutan perbaikan.",
+            "<strong>Pembimbing perusahaan:</strong> menyetujui perubahan pada website yang sedang berjalan.",
+            "<strong>Tim konten:</strong> memperbaiki isi halaman bila masalahnya bukan teknis.",
+            "<strong>Dosen pembimbing:</strong> memastikan topik sesuai pedoman program studi.",
+            "Pembagian ini membantu batas kerjamu tetap jelas. Sisi konten dan pemasaran bisa dilihat pada <a href=\"https://magang.web.id/program/bdp/\">program BDP</a>."
+          ]
+        }
+      ],
+      "tip": "Ubah satu jenis masalah dalam satu waktu. Kamu akan lebih mudah menjelaskan penyebab perubahan angkanya.",
+      "schemaDescription": "Prioritas dinilai dari pentingnya halaman, jumlah halaman terdampak, risiko, dan waktu pengerjaan."
+    },
+    {
+      "id": "dokumentasi-dampak",
+      "heading": "Apa yang harus dikonfirmasi terkait dokumentasi dampak?",
+      "paragraphs": [
+        "Konfirmasikan data yang boleh dikutip, periode perbandingan, hak akses Search Console, cara menyamarkan angka, serta bentuk laporan yang diminta kampus sebelum pekerjaan dimulai.",
+        "Dokumentasi dampak adalah catatan kondisi sebelum dan sesudah perbaikan. Tanpa kondisi awal, hasil kerjamu sulit dibuktikan."
+      ],
+      "items": [
+        "Simpan angka awal sebelum mengubah halaman.",
+        "Pakai rentang hari yang sama saat membandingkan.",
+        "Catat hal lain yang berubah, misalnya musim promosi.",
+        "Tulis juga perbaikan yang belum menunjukkan hasil."
+      ],
+      "subSections": [
+        {
+          "heading": "Bagaimana menindaklanjuti dokumentasi dampak melalui kanal resmi?",
+          "paragraphs": [
+            "Ajukan pertanyaan melalui <a href=\"https://magang.web.id/kontak/\">halaman kontak magang.web.id</a>. Sebutkan kampus, periode, dan format laporan yang diminta dosen.",
+            "Hasil SEO sering membutuhkan waktu. Jangan menjanjikan kenaikan peringkat dalam proposalmu."
+          ]
+        },
+        {
+          "heading": "Bukti yang bisa diperiksa sebelum mendaftar",
+          "paragraphs": [
+            "Halaman program mencantumkan tugas, tools, dan empat fase belajar. Audit serta perbaikan website berada pada minggu ketiga sampai kelima.",
+            "Penyusunan laporan dimulai sekitar minggu kedelapan. Jadwalnya menyesuaikan durasi magang dari kampusmu."
+          ]
+        }
+      ],
+      "schemaDescription": "Konfirmasikan data yang boleh dikutip, periode perbandingan, hak akses, penyamaran angka, dan format laporan."
+    }
+  ],
+  "faqId": "faq-magang-technical-seo",
+  "faqHeading": "FAQ magang technical SEO",
+  "faqIntro": "Pertanyaan yang sering muncul dari mahasiswa Informatika dan Sistem Informasi sebelum memilih bidang ini.",
+  "faqs": [
+    [
+      "Apa saja tugas magang technical SEO?",
+      "Tugasnya memeriksa status indeks, sitemap, canonical, dan data terstruktur. Kamu juga membaca data Search Console serta mengecek kecepatan halaman. Setiap temuan ditulis bersama bukti dan usulan perbaikannya. Pembimbing memeriksa usulan itu lebih dahulu. Setelah disetujui, perbaikan baru diterapkan pada website perusahaan."
+    ],
+    [
+      "Apakah harus sudah paham SEO sebelum mendaftar?",
+      "Tidak harus. Dua minggu pertama berisi pengenalan arsitektur website, SEO teknis, dan Search Console. Dasar HTML akan sangat membantu karena banyak pemeriksaan dilakukan pada kode halaman. Coba buka sumber halaman sebuah website. Cari judul, deskripsi, dan canonical sebagai latihan pertama dari rumah."
+    ],
+    [
+      "Apa bedanya technical SEO dan penulisan artikel SEO?",
+      "Technical SEO memastikan halaman dapat dirayapi, dipahami, dan dibuka dengan nyaman. Penulisan artikel SEO berfokus pada topik serta jawaban untuk pembaca. Keduanya saling membutuhkan. Artikel bagus tetap sulit ditemukan bila terhalang noindex. Mahasiswa Informatika biasanya lebih dekat dengan sisi teknisnya."
+    ],
+    [
+      "Apakah topik ini bisa dipakai untuk laporan magang atau skripsi?",
+      "Bisa, selama prodi menyetujui topiknya. Contohnya audit indeks, perbaikan data terstruktur, atau otomasi laporan Search Console. Rumuskan masalah yang sempit dan bisa diukur. Mintalah izin tertulis untuk memakai data perusahaan. Bicarakan juga dengan dosen pembimbing agar metodenya sesuai pedoman kampus."
+    ],
+    [
+      "Berapa lama sampai perbaikan indeks terlihat hasilnya?",
+      "Waktunya tidak bisa dipastikan. Google menyebut pengindeksan dapat berlangsung sehari hingga satu atau dua minggu. Permintaan pengindeksan juga tidak menjamin halaman masuk. Karena itu, mulailah audit sejak awal periode magang. Catat tanggal perbaikan agar kamu punya cukup waktu untuk mengamati perubahannya."
+    ]
+  ],
+  "closingSection": {
+    "id": "langkah-berikutnya",
+    "heading": "Langkah berikutnya setelah menilai dokumentasi dampak",
+    "paragraphs": [
+      "Cocokkan tugas technical SEO dengan pedoman prodi, siapkan satu topik audit, tanyakan izin data, lalu kirim periode magang melalui formulir untuk menunggu konfirmasi admin.",
+      "Mulailah dari <a href=\"https://magang.web.id/program/informatika/\">halaman program Informatika</a>. Bila masih membandingkan bidang, lihat <a href=\"https://magang.web.id/program/\">semua pilihan program</a>.",
+      "Sudah yakin? <a href=\"https://magang.web.id/daftar/\">Isi formulir pendaftaran magang</a> dengan nama kampus, prodi, periode, dan target SKS.",
+      "Kamu juga bisa <a href=\"https://wa.me/6283153086173\" target=\"_blank\" rel=\"noopener\">bertanya soal magang technical SEO lewat WhatsApp</a>. Ceritakan topik audit yang ingin kamu kerjakan."
+    ],
+    "schemaDescription": "Cocokkan tugas dengan pedoman prodi, siapkan topik audit, tanyakan izin data, lalu kirim periode magang."
+  },
+  "related": [
+    [
+      "Program magang Informatika di Malang",
+      "/program/informatika/"
+    ],
+    [
+      "Contoh dashboard analitik SEO",
+      "/portofolio/dashboard-data-peminjaman/"
+    ],
+    [
+      "Tempat kerja praktik Informatika",
+      "/blog/tempat-kerja-praktik-informatika/"
+    ]
+  ],
+  "aboutName": "Magang technical SEO",
+  "itemList": {
+    "name": "Hal yang diperiksa sebelum memilih magang technical SEO",
+    "items": [
+      "Audit indeks",
+      "Google Search Console",
+      "Performa halaman",
+      "Prioritas perbaikan",
+      "Dokumentasi dampak"
+    ]
+  },
+  "citations": [
+    "https://support.google.com/webmasters/answer/7440203?hl=en",
+    "https://support.google.com/webmasters/answer/9012289?hl=en",
+    "https://web.dev/articles/vitals?hl=en"
+  ],
+  "relatedLinks": [
+    "https://magang.web.id/program/informatika/",
+    "https://magang.web.id/program/bdp/",
+    "https://magang.web.id/program/"
+  ]
+},
+{
   "slug": "pkl-administrasi-perusahaan",
   "category": "PKL SMK",
   "title": "PKL Administrasi Perusahaan dari Catatan Order ke Invoice",
